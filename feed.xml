@@ -6,8 +6,14 @@
   <link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
   <link href="https://ripple-focus-app.github.io/"/>
   <id>https://ripple-focus-app.github.io/</id>
-  <updated>2026-11-28T04:30:00+08:00</updated>
+  <updated>2026-12-01T22:40:00+08:00</updated>
   <author><name>Ripple developer</name></author>
+  <entry>
+    <title>Pausing your app blocker for a film or a long call without switching it off: timed pause in Ripple for Android</title>
+    <link href="https://ripple-focus-app.github.io/pause-app-blocker/"/>
+    <id>https://ripple-focus-app.github.io/pause-app-blocker/</id>
+    <updated>2026-12-01T22:40:00+08:00</updated>
+  </entry>
   <entry>
     <title>Refreshing news and forum apps all day: limiting feed apps on Android and iPhone (for yourself and for a teenager reading threads at night)</title>
     <link href="https://ripple-focus-app.github.io/news-feed-apps/"/>
