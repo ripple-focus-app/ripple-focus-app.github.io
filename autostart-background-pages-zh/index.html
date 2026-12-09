@@ -1,0 +1,52 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>关掉自启动就能关设备管理器再卸载？涟漪 v0.1.39 拦住系统的自启动和后台管控页面</title>
+<meta name="description" content="有人会先进系统设置的自启动或后台管控页面，把拦截软件的自启动关掉，再去关设备管理器、卸载。涟漪安卓 v0.1.39 在开着防卸载或自律时，拦住 vivo、OPPO、一加和小米的这些设置页，完全锁定期间也拦住 vivo 隐私空间。">
+<link rel="canonical" href="https://ripple-focus-app.github.io/autostart-background-pages-zh/">
+<link rel="alternate" hreflang="en" href="https://ripple-focus-app.github.io/autostart-background-pages/">
+<link rel="alternate" type="application/atom+xml" title="Ripple guides" href="https://ripple-focus-app.github.io/feed.xml">
+<style>body{font:17px/1.7 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:28px}h2{font-size:21px;margin-top:28px}h3{font-size:17px;margin:18px 0 4px}table{border-collapse:collapse;width:100%;font-size:15px;margin:12px 0}th,td{border:1px solid #d5dbe6;padding:6px 8px;text-align:left;vertical-align:top}th{background:#f1f4f9}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "关掉自启动就能关设备管理器再卸载？涟漪 v0.1.39 拦住系统的自启动和后台管控页面", "description": "有人会先进系统设置的自启动或后台管控页面，把拦截软件的自启动关掉，再去关设备管理器、卸载。涟漪安卓 v0.1.39 在开着防卸载或自律时，拦住 vivo、OPPO、一加和小米的这些设置页，完全锁定期间也拦住 vivo 隐私空间。", "inLanguage": "zh-CN", "url": "https://ripple-focus-app.github.io/autostart-background-pages-zh/", "mainEntityOfPage": "https://ripple-focus-app.github.io/autostart-background-pages-zh/", "author": {"@type": "Person", "name": "Ripple developer"}, "datePublished": "2026-12-09T23:50:00+08:00", "dateModified": "2026-12-09T23:50:00+08:00", "about": {"@type": "SoftwareApplication", "name": "涟漪 Ripple", "applicationCategory": "LifestyleApplication", "operatingSystem": "Android, iOS 16.0+", "url": "https://ripplefocus.github.io/", "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}</script>
+</head>
+<body>
+<h1>关掉自启动就能关设备管理器再卸载吗</h1>
+<p>我是涟漪（Ripple）的开发者，先说明一下。12 月有用户反馈，把涟漪的自启动关掉以后，就能去关设备管理器，然后把涟漪卸载掉。这篇讲这条路是怎么走的，以及安卓 v0.1.39 对它做了什么。适合想管住自己的人，也适合给孩子设手机的家长。</p>
+<h2>这条路怎么走</h2>
+<p>安卓上的拦截软件要能在后台运行。vivo、OPPO、一加、小米这些手机的系统设置里有自启动和后台管控的列表，从应用列表进去几步就到。在那里关掉拦截软件的自启动，软件不会马上消失，但之后更容易被停掉，下一步常见的就是关设备管理器，再卸载。</p>
+<h2>涟漪 v0.1.39 做了什么</h2>
+<table><thead><tr><th>情况</th><th>结果</th></tr></thead><tbody>
+<tr><td>开着防卸载或自律时，打开系统的自启动或后台管控页面</td><td>涟漪弹出说明页，提示现在不能改自启动和后台设置</td></tr>
+<tr><td>手机品牌</td><td>vivo、OPPO、一加、小米</td></tr>
+<tr><td>电池设置等其他系统页面</td><td>照常能打开，涟漪只认自启动和后台管控这几个页面</td></tr>
+<tr><td>完全锁定期间的 vivo 隐私空间</td><td>会被拦住</td></tr>
+</tbody></table>
+<h2>手机是你自己的</h2>
+<p>自己管自己的时候，晚上想放松一下，自启动页就是容易想到的地方之一。开着防卸载时这个页面进不去。要关防卸载，按你的设置要先等一会儿或者输入解锁码。</p>
+<h2>手机是孩子的</h2>
+<p>打开防卸载，解锁码家长自己留着。涟漪没有远程管理，设置要拿着孩子的手机当面做。隔一段时间看一眼防卸载还开着没有。</p>
+<h2>拦不住的情况</h2>
+<p>在最近任务里把涟漪划掉是系统手势，涟漪拦不住。开着高级保护时，涟漪被划掉后大约 1 秒会自己重新起来。v0.1.39 也让高级保护在手机重启后恢复得更快。</p>
+<h2>v0.1.39 的其他更新</h2>
+<ul>
+<li>应用内限制新增「微信 · 搜索」，开着时微信里的搜索都会退回。</li>
+<li>限制网址支持 OPPO 自带浏览器，拦截页被划走后回到浏览器也会再拦。</li>
+<li>自律模式进行中往「自律期间可用的应用」里加 App 也要等一会儿，页面上写清了什么时候生效。</li>
+<li>拦截页的倒计时返回后接着走，不再跳回开头。</li>
+<li>休息页新增「为什么会停不下来？」说明卡片，设置 › 关于里也能看。</li>
+</ul>
+<h2>iPhone</h2>
+<p>涟漪 iPhone 版是 v0.1.5，可以按时段屏蔽、防止删除应用、防改时间。拦自启动页面这一项只有安卓版有。</p>
+<h2>常见问题</h2>
+<h3>关掉自启动就能卸载涟漪吗？</h3>
+<p>这是有用户反馈过的一条路：先在系统设置里关掉涟漪的自启动，再关设备管理器，然后卸载。v0.1.39 起，开着防卸载或自律时，系统的自启动和后台管控页面会被涟漪拦住。</p>
+<h3>电池设置也会被拦吗？</h3>
+<p>不会。涟漪只认自启动和后台管控页面，电池设置和其他系统页面照常能打开。</p>
+<h3>涟漪免费吗？</h3>
+<p>免费，没有广告，不用注册账号。涟漪没有上架应用商店，安卓从官网或 GitHub 下载安装包安装。</p>
+<h2>链接</h2>
+<ul>
+<li><a href="https://ripplefocus.github.io/?ref=guides">涟漪官网</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk?ref=guides">安卓最新安装包</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/tag/v0.1.39?ref=guides">v0.1.39 更新说明</a></li>
+<li><a href="../autostart-background-pages/" lang="en">English</a></li>
+</ul>
+<p><a href="../">更多涟漪指南</a></p>
+</body></html>

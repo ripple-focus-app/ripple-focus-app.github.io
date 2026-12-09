@@ -9,6 +9,18 @@
   <updated>2026-12-02T22:50:00+08:00</updated>
   <author><name>Ripple developer</name></author>
   <entry>
+    <title>How do people get around an Android app blocker through the autostart settings? Blocking those settings pages in Ripple v0.1.39</title>
+    <link href="https://ripple-focus-app.github.io/autostart-background-pages/"/>
+    <id>https://ripple-focus-app.github.io/autostart-background-pages/</id>
+    <updated>2026-12-09T23:50:00+08:00</updated>
+  </entry>
+  <entry>
+    <title>关掉自启动就能关设备管理器再卸载？涟漪 v0.1.39 拦住系统的自启动和后台管控页面</title>
+    <link href="https://ripple-focus-app.github.io/autostart-background-pages-zh/"/>
+    <id>https://ripple-focus-app.github.io/autostart-background-pages-zh/</id>
+    <updated>2026-12-09T23:50:00+08:00</updated>
+  </entry>
+  <entry>
     <title>Can I pause an app blocker for one evening without turning it off? Timed pause in Ripple for Android</title>
     <link href="https://ripple-focus-app.github.io/pause-app-blocker/"/>
     <id>https://ripple-focus-app.github.io/pause-app-blocker/</id>
