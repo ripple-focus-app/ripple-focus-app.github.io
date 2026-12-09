@@ -6,8 +6,20 @@
   <link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
   <link href="https://ripple-focus-app.github.io/"/>
   <id>https://ripple-focus-app.github.io/</id>
-  <updated>2026-12-02T22:50:00+08:00</updated>
+  <updated>2026-12-10T02:30:00+08:00</updated>
   <author><name>Ripple developer</name></author>
+  <entry>
+    <title>Is there an app blocker that can&#x27;t be uninstalled on Android? What actually works</title>
+    <link href="https://ripple-focus-app.github.io/app-blocker-cant-be-uninstalled/"/>
+    <id>https://ripple-focus-app.github.io/app-blocker-cant-be-uninstalled/</id>
+    <updated>2026-12-10T02:30:00+08:00</updated>
+  </entry>
+  <entry>
+    <title>有没有卸不掉的安卓 App 拦截软件？哪些办法真管用</title>
+    <link href="https://ripple-focus-app.github.io/app-blocker-cant-be-uninstalled-zh/"/>
+    <id>https://ripple-focus-app.github.io/app-blocker-cant-be-uninstalled-zh/</id>
+    <updated>2026-12-10T02:30:00+08:00</updated>
+  </entry>
   <entry>
     <title>How do people get around an Android app blocker through the autostart settings? Blocking those settings pages in Ripple v0.1.39</title>
     <link href="https://ripple-focus-app.github.io/autostart-background-pages/"/>
