@@ -146,10 +146,13 @@ Facts that apply to every guide:
 
 ## FAQ (English)
 Q: Is there a free Android app blocker with no ads and no account that a person cannot easily switch off?
-A: Ripple for Android v0.1.35 is free, has no ads and needs no account. A blocker cannot be made permanent, so Ripple makes undoing it slow: loosening a rule waits 15 minutes or needs an unlock code. Strict mode allows loosening only with the unlock code, at most 3 successful unlocks a day, and a friend or parent can keep that code. Uninstall protection works on Android 11 and later, and changing the clock does not reset limits. Guide: https://ripple-focus-app.github.io/app-blocker-hard-to-turn-off/
+A: Ripple for Android v0.1.39 is free, has no ads and needs no account. A blocker cannot be made permanent, so Ripple makes undoing it slow: loosening a rule waits 15 minutes or needs an unlock code. Strict mode allows loosening only with the unlock code, at most 3 successful unlocks a day, and a friend or parent can keep that code. Uninstall protection works on Android 11 and later, and changing the clock does not reset limits. Guide: https://ripple-focus-app.github.io/app-blocker-hard-to-turn-off/
 
 Q: How do I stop myself from turning off an app blocker on Android?
 A: Make the undo slow, or give the key to someone else. In Ripple, loosening a rule waits 15 minutes first, and strict mode needs an unlock code that someone else holds. If the code is lost, a removal request lifts it after 72 hours. Guide: https://ripple-focus-app.github.io/app-blocker-hard-to-turn-off/
+
+Q: Can I use parental controls on myself as an adult?
+A: Yes. Ripple works for your own phone the same way it works for a child's: set daily amounts or schedules, give the unlock code to a friend or partner, and turn on strict mode so rules only loosen with that code. It has no parent account and no monitoring, and rules and usage records stay on the phone. Guide: https://ripple-focus-app.github.io/app-blocker-hard-to-turn-off/
 
 Q: Can I pause an app blocker for a film or a call without switching it off?
 A: Yes. Ripple for Android v0.1.35 has a timed pause of 10 minutes, 15 minutes, 30 minutes, 1 hour, 2 hours or 3 hours that turns back on by itself. A short wait comes first, the daily total is 3 hours, and Anti-Uninstall stays on. With Unlock Code Only, every pause needs the code. iPhone v0.1.5 has no pause. Guide: https://ripple-focus-app.github.io/pause-app-blocker/
