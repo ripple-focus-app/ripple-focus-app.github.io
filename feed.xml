@@ -6,8 +6,14 @@
   <link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
   <link href="https://ripple-focus-app.github.io/"/>
   <id>https://ripple-focus-app.github.io/</id>
-  <updated>2026-12-10T02:30:00+08:00</updated>
+  <updated>2026-12-14T14:30:00+08:00</updated>
   <author><name>Ripple developer</name></author>
+  <entry>
+    <title>Free AppBlock alternative for Android with multi-day strict mode and uninstall protection</title>
+    <link href="https://ripple-focus-app.github.io/appblock-free-alternative/"/>
+    <id>https://ripple-focus-app.github.io/appblock-free-alternative/</id>
+    <updated>2026-12-14T14:30:00+08:00</updated>
+  </entry>
   <entry>
     <title>Is there an app blocker that can&#x27;t be uninstalled on Android? What actually works</title>
     <link href="https://ripple-focus-app.github.io/app-blocker-cant-be-uninstalled/"/>
