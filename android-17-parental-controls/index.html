@@ -1,23 +1,135 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Android 17 parental controls without Family Link, and what to use on older phones</title>
-<meta name="description" content="Android 17 adds Parental controls in Settings with a PIN: daily limit, downtime, app limits and blocked apps, no Google account needed. How it works, what it leaves out, and a free option for phones on Android 8 to 16 or for your own phone.">
+<meta name="description" content="Android 17 adds on-device Parental controls in Settings with a PIN and no Google account. Compare Android 17 built-in controls, Google Family Link, and Ripple for Android (v0.1.43) for phones on Android 8 to 16 or for managing your own phone.">
 <link rel="canonical" href="https://ripple-focus-app.github.io/android-17-parental-controls/">
-<link rel="alternate" hreflang="zh-Hans" href="https://ripple-focus-app.github.io/android-17-parental-controls-zh/">
+<link rel="alternate" hreflang="zh-CN" href="https://ripple-focus-app.github.io/android-17-parental-controls-zh/">
 <link rel="alternate" type="application/atom+xml" title="Ripple guides" href="https://ripple-focus-app.github.io/feed.xml">
-<style>body{font:17px/1.6 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:28px}h2{font-size:21px;margin-top:28px}</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Android 17 parental controls without Family Link, and what to use on older phones", "description": "Android 17 adds Parental controls in Settings with a PIN: daily limit, downtime, app limits and blocked apps, no Google account needed. How it works, what it leaves out, and a free option for phones on Android 8 to 16 or for your own phone.", "inLanguage": "en", "url": "https://ripple-focus-app.github.io/android-17-parental-controls/", "mainEntityOfPage": "https://ripple-focus-app.github.io/android-17-parental-controls/", "author": {"@type": "Person", "name": "Ripple developer"}, "datePublished": "2026-11-21T07:53:22+08:00", "dateModified": "2026-11-21T07:53:22+08:00", "about": {"@type": "SoftwareApplication", "name": "Ripple", "applicationCategory": "LifestyleApplication", "operatingSystem": "Android, iOS 16.0+", "url": "https://ripplefocus.github.io/", "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}</script>
+<style>body{font:17px/1.6 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:28px}h2{font-size:21px;margin-top:28px}h3{font-size:18px;margin-top:20px}table{border-collapse:collapse;width:100%;margin:16px 0;font-size:15px}th,td{border:1px solid #d1d5db;padding:8px 10px;text-align:left;vertical-align:top}th{background:#f3f4f6}.box{background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:14px 16px;margin:16px 0}</style>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Android 17 parental controls without Family Link, and what to use on older phones",
+      "description": "Android 17 adds on-device Parental controls in Settings with a PIN and no Google account. Compare Android 17 built-in controls, Google Family Link, and Ripple for Android (v0.1.43) for phones on Android 8 to 16 or for managing your own phone.",
+      "inLanguage": "en",
+      "url": "https://ripple-focus-app.github.io/android-17-parental-controls/",
+      "mainEntityOfPage": "https://ripple-focus-app.github.io/android-17-parental-controls/",
+      "author": {"@type": "Person", "name": "Ripple developer"},
+      "datePublished": "2026-11-21T07:53:22+08:00",
+      "dateModified": "2026-12-24T00:20:00+08:00",
+      "about": {
+        "@type": "SoftwareApplication",
+        "name": "Ripple",
+        "softwareVersion": "0.1.43",
+        "applicationCategory": "LifestyleApplication",
+        "operatingSystem": "Android 8.0+, iOS 16.0+",
+        "url": "https://ripplefocus.github.io/en/?ref=guides",
+        "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/tag/v0.1.43?ref=guides",
+        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can you set up Android 17 parental controls without Google Family Link or a Google account?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. On Android 17 or later, Settings includes an on-device Parental controls menu protected by a PIN of at least 4 digits. It covers whole-device daily limits, downtime, per-app limits, blocked apps, Chrome and Google app web filters, and store age filters without signing in to a Google account."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What can you use for on-device app limits on Android 8 to 16 without Family Link?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ripple for Android (v0.1.43) runs on Android 8.0 or later with no account, no ads, and no subscription. You set rules directly on the phone with per-app daily minutes, shared daily totals, open counts, schedules, a 15 to 120 minute wait or unlock code to loosen rules, and uninstall protection on Android 11 or later."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Ripple offer remote parental management, GPS location, or web content filtering?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Ripple runs locally on the phone. It has no parent companion app, no remote rule changes, no location tracking, no activity reports sent to another device, no adult content filtering, and no in-app purchase blocking. You change rules while holding the phone."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can adults use Android 17 parental controls or Ripple to limit their own phone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Android 17 parental controls lock the whole device at the daily limit and require someone else to hold the PIN. Ripple works for self-control per app or per short-video feed, with a configurable 15 to 120 minute wait period, Complete Lock, or Strict Mode where a friend or family member holds the unlock code."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can Ripple be bypassed or uninstalled on Android?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "With Strict Mode and Anti-Uninstall enabled (Android 11+), Ripple uses Device Administrator, blocks system Settings by default during active limits and locks, covers floating windows and split-screen halves, and blocks Reset app preferences dialogs. It is hard to undo on impulse, though Android Safe Mode, factory reset, and ADB uninstall from a computer can still remove any non-root blocker."
+          }
+        }
+      ]
+    }
+  ]
+}</script>
 </head><body>
 <h1>Android 17 parental controls without Family Link, and what to use on older phones</h1>
-<p>I am the developer of Ripple, a free app blocker, so keep that in mind. The facts about Android 17 below come from Google's help page <a href="https://support.google.com/android/answer/16766047?hl=en">Set up parental controls on an Android device</a>, read in November 2026.</p>
+<p>Disclosure: I am the developer of Ripple, a free app blocker. The Android 17 details below come from Google's help page <a href="https://support.google.com/android/answer/16766047?hl=en">Set up parental controls on an Android device</a>, checked in November 2026.</p>
+
+<div class="box">
+<strong>Short answer:</strong> If the phone already runs Android 17, use the built-in Parental controls in Settings first. It uses a local PIN and needs no Google account or Family Link. If the phone is on Android 8 to 16, or if you want per-app limits and short-video blocking on your own phone, Ripple for Android (v0.1.43) is free, offline, and needs no account. It protects rules with a wait period or unlock code, blocks Settings and floating windows during locks, and adds uninstall protection on Android 11+.
+</div>
+
 <h2>What Android 17 added</h2>
-<p>On Android 17 or later there is a Parental controls entry in Settings. You set a PIN of at least 4 digits and can add a recovery email. After that you can set a daily limit for the whole phone, downtime hours, a time limit per app, blocked apps, web filters for Chrome and the Google app, and age filters for app stores. When the limit or downtime starts the phone locks, and entering the PIN adds bonus time. Changing the date and time, adding users and factory reset also ask for the PIN. No Google account has to be signed in for this, so it works for a child who has no account of their own.</p>
-<h2>What to know before you rely on it</h2>
-<p>It needs Android 17. Many phones in use today, including a lot of Xiaomi, Oppo, vivo and Samsung models, are still on Android 14 to 16 and may not get it soon. If you forget the PIN and never set a recovery email, Google says the only way out is a factory reset. It cannot be turned on if the phone has a work profile or private space. Rules are changed on the phone itself; for remote changes Google points you to Family Link.</p>
+<p>On Android 17 or later, Settings includes a Parental controls entry. You create a PIN of at least 4 digits and can add a recovery email. From there you can set a daily time limit for the whole phone, downtime hours, per-app limits, blocked apps, web filters for Chrome and the Google app, and age filters for app stores. When the daily limit or downtime starts, the phone locks, and entering the PIN adds bonus time. Changing the date and time, adding users, and running a factory reset also require the PIN. No Google account needs to be signed in, so it works for a child without an account.</p>
+
+<h2>Limits to know before you rely on Android 17</h2>
+<ul>
+<li><strong>Version requirement:</strong> Many phones in daily use from Xiaomi, OPPO, vivo, Honor, and Samsung are still on Android 14 to 16 and may wait months for Android 17.</li>
+<li><strong>Forgotten PIN:</strong> Google notes that if you forget the PIN and never added a recovery email, the only way out is a factory reset.</li>
+<li><strong>Profile conflicts:</strong> It cannot be turned on if the phone has a work profile or private space.</li>
+<li><strong>Local only:</strong> Changes happen on the phone itself. For remote management, Google points to Family Link.</li>
+</ul>
+
+<h2>Comparison: Android 17 built-in, Google Family Link, and Ripple (v0.1.43)</h2>
+<table>
+<thead><tr><th>Feature</th><th>Android 17 Parental controls</th><th>Google Family Link</th><th>Ripple for Android (v0.1.43)</th></tr></thead>
+<tbody>
+<tr><td>Price and account</td><td>Built in, free, no Google account</td><td>Free, requires Google accounts</td><td>Free, no ads, no account, runs locally</td></tr>
+<tr><td>Supported Android versions</td><td>Android 17+</td><td>Android 5.0+ (varies by device)</td><td>Android 8.0+ (Anti-Uninstall on 11+)</td></tr>
+<tr><td>Remote management</td><td>No, on-device PIN</td><td>Yes, from parent device</td><td>No, set rules while holding the phone</td></tr>
+<tr><td>Per-app limits &amp; schedules</td><td>Whole-device limit, downtime, per-app limit</td><td>Daily limit, downtime, per-app limit</td><td>Per-app daily minutes (0 min = all day), shared daily total, open counts, usage windows, schedules, local 7-day suggestions</td></tr>
+<tr><td>Short-video feeds &amp; domains</td><td>Chrome/Google web filters</td><td>Chrome/Search filters</td><td>Blocks Instagram Reels, YouTube Shorts, WeChat Channels/Moments, QQ Channels, and Chrome domains</td></tr>
+<tr><td>Rule &amp; Settings protection</td><td>System PIN for time, users, factory reset</td><td>Parent approval on linked account</td><td>15 to 120 min wait, unlock code, Strict Mode (up to 3 code uses/day, 72h reset), Complete Lock, blocks Settings during limits/locks, covers split-screen and floating windows</td></tr>
+<tr><td>What it does not do</td><td>No remote control; unavailable on Android 8 to 16</td><td>Requires Google services and child Google account</td><td>No remote parent app, no GPS location, no reports, no adult content filter, no in-app purchase block, no cloud sync</td></tr>
+</tbody>
+</table>
+
 <h2>For a child's phone</h2>
-<p>If the phone already runs Android 17, try the built in controls first. They cost nothing and are part of the system. If the phone is older, Family Link needs a Google account for the child, and many families would rather not set that up. Ripple runs on Android 8.0 or later with no account. In v0.1.21 each app gets its own daily minutes, and 0 minutes keeps a game closed all day. You can block Shorts or Reels inside an app and leave the rest of it working. Loosening a rule or removing Ripple needs a 15 minute wait or the unlock code, and in strict mode only the code works and the app cannot be uninstalled on Android 11 or later. Keep the code yourself. Ripple has no parent app, no location and no reports, so you set rules while holding the phone.</p>
-<h2>For your own phone</h2>
-<p>Android 17's controls are built around a PIN that a parent knows. You can use them on your own phone if someone else sets the PIN, but they lock the whole phone at the limit. If you only want 20 minutes of Instagram a day, or a cap of 10 opens, Ripple works per app and per open. Give the strict mode code to a friend if you tend to undo your own limits.</p>
+<p>If the child's phone already runs Android 17, start with the system Parental controls. They are built into the OS and cover store age filters and factory-reset PIN protection that third-party apps cannot match.</p>
+<p>If the phone runs Android 8 to 16 and you want to avoid creating a Google account for Family Link, Ripple (v0.1.43) handles on-device limits without sign-in:</p>
+<ul>
+<li>Set daily minutes per app (0 minutes keeps a game closed all day), group several apps under one shared daily total, cap daily opens, or set homework and bedtime schedules.</li>
+<li>Block Instagram Reels, YouTube Shorts, WeChat Channels and Moments, or QQ Channels while leaving messaging usable, and block chosen domains in Chrome.</li>
+<li>Tightening a rule takes effect immediately. Loosening a rule requires a 15 to 120 minute wait or an unlock code. In Strict Mode, only the unlock code works (capped at 3 uses per day with a 72-hour reset), and Anti-Uninstall (Android 11+) enables Device Administrator and blocks Reset app preferences dialogs.</li>
+<li>During active limits, schedules, Complete Lock, and rest breaks, Ripple blocks system Settings by default (while keeping temporary access when Ripple opens permission setup, Advanced Protection, or Accessibility recovery), covers restricted apps in split-screen halves, floating windows, external dual screens, and app-drawn overlays with audio paused, and rechecks windows right after Accessibility reconnects.</li>
+<li>Keep the unlock code yourself. Ripple has no parent companion app, no location tracking, no remote reports, no adult content filter, and no in-app purchase blocking, so you adjust rules on the child's phone in person.</li>
+</ul>
+
+<h2>For your own phone (adult self-control)</h2>
+<p>Android 17's controls are built around a parent holding a PIN, and hitting the daily limit locks the whole device. If you want to keep calls, maps, and work apps open while limiting social feeds to 20 minutes a day or 10 opens, Ripple works per app and per feed. You can use the 15 to 120 minute wait period on your own, use Timed Pause (10 minutes to 3 hours, daily cap, unavailable during Complete Lock) for planned exceptions, or hand the Strict Mode unlock code to a friend or partner. On the Limits tab, v0.1.43 also calculates local limit and schedule suggestions from your past 7 days of usage without loosening existing rules.</p>
+
+<h2>Honest limitations</h2>
+<p>Ripple makes it hard to undo limits on impulse, though it cannot block every technical escape route. Android Safe Mode, factory reset, and ADB uninstall from a computer can still remove any non-root app blocker. Ripple is free and offline, is not open source, and is not listed on Google Play or F-Droid because it uses Accessibility Service and Device Administrator permissions. It has no cloud sync, no desktop version, and no remote parent console.</p>
+
 <h2>iPhone</h2>
-<p>On iPhone, Screen Time in Settings already does most of this for free. Ripple for iPhone is v0.1.5 and only blocks apps by schedule, stops apps being deleted, protects the clock and uses an unlock code. It has no daily minutes yet.</p>
-<p>Android: <a href="https://ripplefocus.github.io/dl/ripple-latest.apk">latest APK</a> or <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest">latest release on GitHub</a> · iPhone: <a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa">v0.1.5 (.ipa)</a> · <a href="https://ripplefocus.github.io/en/">Ripple website</a> · 中文版：<a href="../android-17-parental-controls-zh/">安卓 17 自带家长控制</a></p>
+<p>On iPhone, Apple's built-in Screen Time in Settings already handles most parental and self-control limits for free. Ripple for iPhone is at v0.1.5 and only supports blocking apps by schedule, preventing app deletion, protecting date and time settings, and unlock codes. It does not have daily minute limits yet.</p>
+
+<h2>Download</h2>
+<p>Android (v0.1.43): <a href="https://ripplefocus.github.io/dl/ripple-v0.1.43.apk?ref=guides">direct APK</a> or <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/tag/v0.1.43?ref=guides">GitHub Release (with SHA-256)</a> · iPhone: <a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa?ref=guides">v0.1.5 (.ipa)</a> · <a href="https://ripplefocus.github.io/en/?ref=guides">Ripple website</a> · 中文版：<a href="../android-17-parental-controls-zh/">安卓 17 自带家长控制</a></p>
 <p><a href="../">More guides</a></p>
 </body></html>

@@ -1,23 +1,135 @@
-<!doctype html><html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>安卓 17 自带的家长控制怎么用，旧手机和大人自己用怎么办</title>
-<meta name="description" content="安卓 17 在设置里加了家长控制：设一个 PIN 就能限制整机每日时长、停用时段、单个 App 时长和屏蔽 App，不用谷歌账号。它的限制在哪里，安卓 8 到 16 的手机或者大人给自己设限可以用什么免费工具。">
+<meta name="description" content="安卓 17 在设置里加了本机家长控制，设一个 PIN 就能限制整机每日时长、停用时段、单个 App 时长和屏蔽 App，不用谷歌账号。对比安卓 17 自带控制、Google Family Link 与涟漪安卓版（v0.1.43），说明安卓 8 到 16 旧手机和大人自律的免费方案。">
 <link rel="canonical" href="https://ripple-focus-app.github.io/android-17-parental-controls-zh/">
 <link rel="alternate" hreflang="en" href="https://ripple-focus-app.github.io/android-17-parental-controls/">
 <link rel="alternate" type="application/atom+xml" title="Ripple guides" href="https://ripple-focus-app.github.io/feed.xml">
-<style>body{font:17px/1.7 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:27px}h2{font-size:21px;margin-top:28px}</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "安卓 17 自带的家长控制怎么用，旧手机和大人自己用怎么办", "description": "安卓 17 在设置里加了家长控制：设一个 PIN 就能限制整机每日时长、停用时段、单个 App 时长和屏蔽 App，不用谷歌账号。它的限制在哪里，安卓 8 到 16 的手机或者大人给自己设限可以用什么免费工具。", "inLanguage": "zh-CN", "url": "https://ripple-focus-app.github.io/android-17-parental-controls-zh/", "mainEntityOfPage": "https://ripple-focus-app.github.io/android-17-parental-controls-zh/", "author": {"@type": "Person", "name": "Ripple developer"}, "datePublished": "2026-11-21T07:53:22+08:00", "dateModified": "2026-11-21T07:53:22+08:00", "about": {"@type": "SoftwareApplication", "name": "涟漪 Ripple", "applicationCategory": "LifestyleApplication", "operatingSystem": "Android, iOS 16.0+", "url": "https://ripplefocus.github.io/", "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}</script>
+<style>body{font:17px/1.7 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:27px}h2{font-size:21px;margin-top:28px}h3{font-size:18px;margin-top:20px}table{border-collapse:collapse;width:100%;margin:16px 0;font-size:15px}th,td{border:1px solid #d1d5db;padding:8px 10px;text-align:left;vertical-align:top}th{background:#f3f4f6}.box{background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:14px 16px;margin:16px 0}</style>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "安卓 17 自带的家长控制怎么用，旧手机和大人自己用怎么办",
+      "description": "安卓 17 在设置里加了本机家长控制，设一个 PIN 就能限制整机每日时长、停用时段、单个 App 时长和屏蔽 App，不用谷歌账号。对比安卓 17 自带控制、Google Family Link 与涟漪安卓版（v0.1.43），说明安卓 8 到 16 旧手机和大人自律的免费方案。",
+      "inLanguage": "zh-CN",
+      "url": "https://ripple-focus-app.github.io/android-17-parental-controls-zh/",
+      "mainEntityOfPage": "https://ripple-focus-app.github.io/android-17-parental-controls-zh/",
+      "author": {"@type": "Person", "name": "Ripple developer"},
+      "datePublished": "2026-11-21T07:53:22+08:00",
+      "dateModified": "2026-12-24T00:20:00+08:00",
+      "about": {
+        "@type": "SoftwareApplication",
+        "name": "涟漪 Ripple",
+        "softwareVersion": "0.1.43",
+        "applicationCategory": "LifestyleApplication",
+        "operatingSystem": "Android 8.0+, iOS 16.0+",
+        "url": "https://ripplefocus.github.io/?ref=guides",
+        "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/tag/v0.1.43?ref=guides",
+        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "安卓 17 自带家长控制不用谷歌账号和 Family Link 也能开吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以。安卓 17 及以上在系统设置里提供本机「家长控制」，设至少 4 位 PIN 码即可限制整机每日时长、停用时段、单个 App 时长、屏蔽 App、Chrome 与谷歌 App 网页过滤和应用商店年龄分级，无需登录谷歌账号。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "安卓 8 到 16 的旧手机想不用账号设限，可以用什么？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以用涟漪安卓版（v0.1.43），免费、无广告、不用注册账号、本地运行。支持单 App 每日分钟数、多 App 共用每天总时长、打开次数、自律时段，放松规则需等 15 分钟到 2 小时或输解锁码，安卓 11 及以上支持防卸载。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "涟漪支持家长远程管理、定位或拦截应用内购买吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不支持。涟漪只在当前手机本地运行，没有家长端、没有远程修改规则、没有定位或使用报告、没有成人内容过滤，也不拦截应用内购买，需要拿着手机当面设置。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "大人自己用手机，适合开安卓 17 家长控制还是用涟漪？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "安卓 17 家长控制到点会锁住整台手机且需要别人保管 PIN。如果只想限制短视频、游戏或特定 App 的时长与打开次数，同时保留电话和工作应用，涟漪更贴合大人自律，可设等待期、完全锁定或把严格模式解锁码交给家人朋友。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "开了严格模式和防卸载就完全绕不过去了吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "安卓 v0.1.43 在严格模式和防卸载开启后会启用设备管理器，受限和锁定期间默认拦截系统设置，遮罩分屏与小窗并拦截重置应用偏好设置确认框，一时冲动很难绕过。但安卓安全模式、恢复出厂设置和电脑端 ADB 卸载仍可移除所有非 root 拦截软件。"
+          }
+        }
+      ]
+    }
+  ]
+}</script>
 </head><body>
 <h1>安卓 17 自带的家长控制怎么用，旧手机和大人自己用怎么办</h1>
-<p>我是涟漪的开发者，涟漪是一个免费的手机限制 App，下面的内容请带着这一点来看。安卓 17 的部分来自谷歌帮助页面<a href="https://support.google.com/android/answer/16766047?hl=zh-Hans">在 Android 设备上设置家长控制</a>，2026 年 11 月查看。</p>
+<p>先说明身份：我是免费应用拦截软件涟漪（Ripple）的开发者，下面的内容请带着这一点来看。安卓 17 的部分来自谷歌帮助页面<a href="https://support.google.com/android/answer/16766047?hl=zh-Hans">在 Android 设备上设置家长控制</a>，2026 年 11 月查看。</p>
+
+<div class="box">
+<strong>先说结论：</strong>如果手机已经升到安卓 17，优先试用系统设置里自带的「家长控制」，免费、只用本机 PIN，不用谷歌账号或 Family Link。如果手机还在安卓 8 到 16，或者大人想按单个 App 和短视频流给自己设限，可以用涟漪安卓版（v0.1.43，免费、无广告、不用账号、离线运行），支持等待期或解锁码防反悔、受限期间拦截系统设置与小窗分屏，以及安卓 11 及以上的防卸载。
+</div>
+
 <h2>安卓 17 加了什么</h2>
-<p>安卓 17 及以上的设置里有「家长控制」。先设一个至少 4 位的 PIN，可以再填一个找回用的邮箱。之后能设整台手机的每日时长、停用时段、单个 App 的时长、屏蔽 App、Chrome 和谷歌 App 的网页过滤，以及应用商店的年龄分级。到了时长或停用时段手机会锁住，输入 PIN 可以加时间。改日期时间、添加用户和恢复出厂设置也要输 PIN。整个过程不需要登录谷歌账号，孩子没有自己的账号也能用。</p>
-<h2>用之前要知道的</h2>
-<p>必须是安卓 17。现在大量在用的手机，包括不少小米、OPPO、vivo、三星机型，还停在安卓 14 到 16，不一定很快能升级，国内品牌的系统里这个入口叫什么、有没有也要看厂商。忘了 PIN 又没设找回邮箱，谷歌写明只能恢复出厂。手机里有工作资料或私密空间时开不了。规则只能在这台手机上改，想远程改要用 Family Link，而 Family Link 在国内基本用不了。</p>
-<h2>给孩子的手机</h2>
-<p>孩子手机已经是安卓 17 的话，先试系统自带的，免费，而且是系统的一部分。手机版本更低，可以看看涟漪。涟漪支持安卓 8.0 及以上，不用注册账号。v0.1.21 里每个 App 单独设每天几分钟，设 0 分钟就是某个游戏整天打不开；也可以只拦微信视频号、朋友圈，聊天照常。放松规则或卸载涟漪要等 15 分钟或者输解锁码；开了严格模式只能用解锁码，安卓 11 及以上开着时卸不掉。解锁码家长自己收好。涟漪没有家长端、没有定位、没有报告，规则要拿着孩子手机设置。</p>
-<h2>大人给自己设限</h2>
-<p>安卓 17 的家长控制是按「家长知道 PIN」设计的，大人自己用得请别人设 PIN，而且到点是整台手机锁住。如果只是想每天刷 20 分钟短视频、某个 App 一天最多打开 10 次，涟漪可以按单个 App 和打开次数来限。怕自己反悔，就把严格模式的解锁码交给家人或朋友保管。</p>
+<p>安卓 17 及以上的系统设置里有「家长控制」。先设一个至少 4 位的 PIN，可以再填一个找回用的邮箱。之后能设整台手机的每日时长、停用时段、单个 App 的时长、屏蔽 App、Chrome 和谷歌 App 的网页过滤，以及应用商店的年龄分级。到了时长或停用时段手机会锁住，输入 PIN 可以加时间。改日期时间、添加用户和恢复出厂设置也要输 PIN。整个过程不需要登录谷歌账号，孩子没有自己的账号也能用。</p>
+
+<h2>用之前要知道的限制</h2>
+<ul>
+<li><strong>系统版本要求：</strong>大量在用的小米、OPPO、vivo、荣耀、三星手机还停在安卓 14 到 16，不一定很快收到升级；国内品牌定制系统里入口叫什么、是否完整保留也要看厂商。</li>
+<li><strong>忘记 PIN 码：</strong>谷歌页面写明，如果忘了 PIN 又没填找回邮箱，只能恢复出厂设置。</li>
+<li><strong>空间冲突：</strong>手机里有工作资料或私密空间时无法开启。</li>
+<li><strong>仅限本机：</strong>规则只能在这台手机上改；想远程改要用 Google Family Link，而 Family Link 在国内基本用不了。</li>
+</ul>
+
+<h2>方案对比：安卓 17 自带控制、Family Link 与涟漪（v0.1.43）</h2>
+<table>
+<thead><tr><th>项目</th><th>安卓 17 家长控制</th><th>Google Family Link</th><th>涟漪安卓版（v0.1.43）</th></tr></thead>
+<tbody>
+<tr><td>费用与账号</td><td>系统自带，免费，无需谷歌账号</td><td>免费，需家长与孩子谷歌账号</td><td>免费，无广告，不用账号，本地离线</td></tr>
+<tr><td>支持系统</td><td>安卓 17 及以上</td><td>安卓 5.0 及以上（依赖谷歌服务）</td><td>安卓 8.0 及以上（防卸载需安卓 11+）</td></tr>
+<tr><td>远程管理</td><td>不支持，本机 PIN 修改</td><td>支持家长手机远程改规则</td><td>不支持，需拿着手机当面设置</td></tr>
+<tr><td>限额与时段</td><td>整机时长、停用时段、单 App 时长</td><td>每日时长、停用时段、单 App 时长</td><td>单 App 每日分钟数（0 分钟全天禁用）、多 App 共用每天总时长、打开次数、用一会儿歇一会儿、定时屏蔽、近 7 天本地限额与时段建议</td></tr>
+<tr><td>短视频与网页</td><td>Chrome / 谷歌 App 网页过滤</td><td>Chrome 与搜索过滤</td><td>拦截微信视频号与朋友圈、QQ 频道、Instagram Reels、YouTube Shorts 及 Chrome 指定域名</td></tr>
+<tr><td>防反悔与防绕过</td><td>改时间、加用户、恢复出厂需 PIN</td><td>需家长端批准</td><td>改严立刻生效，放松需等 15 分钟到 2 小时或输解锁码；严格模式仅解锁码（每日最多 3 次、72 小时重置）；完全锁定；受限期间默认拦截系统设置；分屏/小窗/悬浮层遮罩并暂停音频；拦截重置应用偏好设置确认框</td></tr>
+<tr><td>做不到的地方</td><td>无远程控制；安卓 8 到 16 用不了</td><td>依赖谷歌服务与账号，国内基本不可用</td><td>无家长远程端、无定位、无使用报告、无成人内容过滤、不拦应用内购买、无云同步</td></tr>
+</tbody>
+</table>
+
+<h2>给孩子的手机怎么选</h2>
+<p>孩子手机已经是安卓 17 且厂商保留了该入口，先试系统自带的。它免费，而且恢复出厂设置和商店分级这类系统级控制是第三方 App 替代不了的。</p>
+<p>如果手机停在安卓 8 到 16，或者不想折腾谷歌账号，可以看涟漪安卓版（v0.1.43）：</p>
+<ul>
+<li>每个 App 单独设每天几分钟（设 0 分钟就是某个游戏整天打不开），也可以把几款娱乐 App 合并成共用每天总时长，或设作业和睡前定时屏蔽。</li>
+<li>可以只拦微信视频号、朋友圈、QQ 频道、Instagram Reels 或 YouTube Shorts，聊天照常；也能在 Chrome 里拦指定域名。</li>
+<li>改严立刻生效，放松规则或关闭保护需要等 15 分钟到 2 小时或者输解锁码；开启严格模式后只能用解锁码（每日最多 3 次、72 小时重置），安卓 11 及以上开启防卸载会启用设备管理器并拦截「重置应用偏好设置 / 恢复默认设置」确认框，同时带防改时间。</li>
+<li>受限、定时屏蔽、完全锁定和整机休息期间，v0.1.43 默认拦截系统「设置」（保留从涟漪内部进入权限引导、高级保护和无障碍恢复时的临时放行），对分屏半窗、悬浮小窗、外接双屏和受限应用自绘悬浮层加遮罩并暂停音频，无障碍重连后立刻补扫窗口。</li>
+<li>解锁码由家长自己收好。涟漪没有家长端、没有定位、没有远程报告、没有成人内容过滤，也不拦应用内购买，需要拿着孩子手机当面设置。</li>
+</ul>
+
+<h2>大人给自己设限怎么用</h2>
+<p>安卓 17 的家长控制按「家长知道 PIN」设计，大人自己用得请别人设 PIN，而且到点是锁住整台手机。如果只是想每天刷 20 分钟短视频、某个 App 一天最多打开 10 次，同时保留电话、地图和工作应用，涟漪可以按单个 App 和信息流来限。自己管自己时用等待期，临时有事可以用定时暂停（10 分钟到 3 小时，有每日上限，完全锁定期间不可暂停），怕反悔就把严格模式解锁码交给家人或朋友保管。「自律 APP」页在 v0.1.43 里还会按近 7 天本机使用习惯给出限额和时段建议，且只收紧不放松现有规则。</p>
+
+<h2>坦诚说明做不到的地方</h2>
+<p>涟漪可以让一时冲动很难绕过限制，但无法堵死所有系统级手段：安卓安全模式、恢复出厂设置以及电脑端 ADB 卸载仍可移除所有非 root 拦截软件。涟漪免费、无广告、离线运行，目前未开源，因为需要无障碍和设备管理器权限，未上架 Google Play 或 F-Droid，也没有云同步、桌面端和远程家长后台。</p>
+
 <h2>iPhone</h2>
-<p>iPhone 自带的屏幕使用时间已经能做大部分事情，而且免费。涟漪 iPhone 版目前是 v0.1.5，只有按时段屏蔽 App、防止删除 App、防改时间和解锁码，还没有每日时长。</p>
-<p>安卓：<a href="https://ripplefocus.github.io/dl/ripple-latest.apk">最新安装包</a> 或 <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest">GitHub 最新版本</a> · iPhone：<a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa">v0.1.5（.ipa）</a> · <a href="https://ripplefocus.github.io/">涟漪官网</a> · English: <a href="../android-17-parental-controls/">Android 17 parental controls</a></p>
+<p>iPhone 自带的「屏幕使用时间」已经能做大部分家长和自律限制，而且免费。涟漪 iPhone 版目前是 v0.1.5，只有按时段屏蔽 App、防止删除 App、防改时间和解锁码，还没有每日时长。</p>
+
+<h2>下载</h2>
+<p>安卓（v0.1.43）：<a href="https://ripplefocus.github.io/dl/ripple-v0.1.43.apk?ref=guides">官网直连安装包</a> 或 <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/tag/v0.1.43?ref=guides">GitHub Release（含 SHA-256）</a> · iPhone：<a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa?ref=guides">v0.1.5（.ipa）</a> · <a href="https://ripplefocus.github.io/?ref=guides">涟漪官网</a> · English: <a href="../android-17-parental-controls/">Android 17 parental controls</a></p>
 <p><a href="../">更多文章</a></p>
 </body></html>
