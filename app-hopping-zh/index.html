@@ -1,28 +1,65 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>限了一个 App 又去刷另一个：给所有限制的 App 设一个每天总时长</title>
-<meta name="description" content="每个 App 都限了时间，用完一个又去刷另一个。涟漪安卓 v0.1.27 的所有自律 App 共用每天总时长怎么用，大人自己和家长给孩子怎么设，iPhone v0.1.5 能做什么。">
+<meta name="description" content="每个 App 都限了时间，用完一个又去刷另一个。涟漪安卓 v0.1.43 的所有自律 App 共用每天总时长怎么设，配合拦截系统设置、分屏遮罩与防卸载怎么用，以及 iPhone v0.1.5 能做什么。">
 <link rel="canonical" href="https://ripple-focus-app.github.io/app-hopping-zh/">
 <link rel="alternate" hreflang="en" href="https://ripple-focus-app.github.io/app-hopping/">
 <link rel="alternate" type="application/atom+xml" title="Ripple guides" href="https://ripple-focus-app.github.io/feed.xml">
-<style>body{font:17px/1.8 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:26px}h2{font-size:20px;margin-top:28px}</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "限了一个 App 又去刷另一个：给所有限制的 App 设一个每天总时长", "description": "每个 App 都限了时间，用完一个又去刷另一个。涟漪安卓 v0.1.27 的所有自律 App 共用每天总时长怎么用，大人自己和家长给孩子怎么设，iPhone v0.1.5 能做什么。", "inLanguage": "zh-CN", "url": "https://ripple-focus-app.github.io/app-hopping-zh/", "mainEntityOfPage": "https://ripple-focus-app.github.io/app-hopping-zh/", "author": {"@type": "Person", "name": "Ripple developer"}, "datePublished": "2026-11-25T00:08:14+08:00", "dateModified": "2026-11-25T00:08:14+08:00", "about": {"@type": "SoftwareApplication", "name": "涟漪 Ripple", "applicationCategory": "LifestyleApplication", "operatingSystem": "Android, iOS 16.0+", "url": "https://ripplefocus.github.io/", "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}</script>
+<meta property="og:title" content="限了一个 App 又去刷另一个：给所有限制的 App 设一个每天总时长">
+<meta property="og:description" content="用涟漪安卓 v0.1.43 给所有限制的 App 设一个共用每天总时长（免费、无广告、无账号），配合拦截系统设置、分屏遮罩与防卸载，减少换软件继续刷。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ripple-focus-app.github.io/app-hopping-zh/">
+<style>body{font:17px/1.8 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:26px}h2{font-size:20px;margin-top:28px}h3{font-size:17px;margin:18px 0 4px}table{border-collapse:collapse;width:100%;font-size:15px;margin:12px 0}th,td{border:1px solid #d5dbe6;padding:6px 8px;text-align:left;vertical-align:top}th{background:#f1f4f9}.ans{background:#f1f6ff;border-left:4px solid #2563eb;padding:10px 14px;margin:14px 0}.upd{color:#5b6475;font-size:14px}</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","@id":"https://ripple-focus-app.github.io/#ripple","name":"涟漪 Ripple","alternateName":"Ripple","applicationCategory":"LifestyleApplication","operatingSystem":"Android 8.0+, iOS 16.0+","softwareVersion":"0.1.43 (Android), 0.1.5 (iPhone)","description":"涟漪是一款免费、无广告、无需账号的手机限制 App。安卓 v0.1.43 支持所有自律 App 共用每天总时长、单个 App 每日时长与打开次数限制、用一会儿歇一会儿、时段屏蔽、完全锁定、放宽规则等待或解锁码、近 7 天本地使用建议、定时暂停、分屏与悬浮小窗遮罩、拦截系统设置及防卸载。规则均保存在本机，未上架 Google Play，未开源。","url":"https://ripplefocus.github.io/","downloadUrl":"https://github.com/ripplefocus/ripplefocus.github.io/releases/latest","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Ripple developer"},"inLanguage":["zh-CN","en"]},{"@type":"Article","headline":"限了一个 App 又去刷另一个：给所有限制的 App 设一个每天总时长","description":"每个 App 都限了时间，用完一个又去刷另一个。涟漪安卓 v0.1.43 的所有自律 App 共用每天总时长怎么设，配合拦截系统设置、分屏遮罩与防卸载怎么用，以及 iPhone v0.1.5 能做什么。","inLanguage":"zh-CN","url":"https://ripple-focus-app.github.io/app-hopping-zh/","mainEntityOfPage":"https://ripple-focus-app.github.io/app-hopping-zh/","author":{"@type":"Person","name":"Ripple developer"},"datePublished":"2026-11-25T00:08:14+08:00","dateModified":"2026-12-23T16:18:00+08:00","about":{"@id":"https://ripple-focus-app.github.io/#ripple"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"共用每天总时长怎么解决「限了一个 App 又换另一个刷」？","acceptedAnswer":{"@type":"Answer","text":"单独给 5 个娱乐 App 各设 30 分钟，合起来仍有 2.5 小时。开启共用每天总时长后，所有已添加的自律 App 从同一个总预算里扣时间，总额用完后全部拦截到 0 点，换软件不会多出时间。"}},{"@type":"Question","name":"共用总时长和单个 App 的每日限额可以同时开吗？","acceptedAnswer":{"@type":"Answer","text":"可以。在涟漪安卓 v0.1.43 里，每个 App 自己的每日时长限制和每日打开次数限制照常生效，哪个先到上限就先拦截，0 点重新计算。"}},{"@type":"Question","name":"总时长用完后，怎么防止自己临时调长或进系统设置关掉？","acceptedAnswer":{"@type":"Answer","text":"把规则改严会立刻生效，改长或关闭需要等待 15 分钟至 2 小时或输入解锁码，也可以设为只能用解锁码。受限期间涟漪 v0.1.43 默认拦截系统设置，覆盖分屏半窗与悬浮小窗并暂停音频，同时提供防改时间与安卓 11+ 防卸载（含拦截重置应用偏好设置确认框）。"}},{"@type":"Question","name":"家长能用这个功能给孩子定一个每天总娱乐时长吗？","acceptedAnswer":{"@type":"Answer","text":"可以。家长拿孩子手机当面把游戏和视频 App 加进自律名单，设一个共用总时长（比如上学日 1 小时），再叠加睡觉或写作业时段，解锁码由家长保管。涟漪没有远程家长管理，调整规则需要拿手机当面操作。"}},{"@type":"Question","name":"iPhone 版涟漪有共用每天总时长吗？","acceptedAnswer":{"@type":"Answer","text":"没有。涟漪 iPhone 版目前是 v0.1.5（iOS 16 及以上），只支持按时段屏蔽 App、防卸载、防改时间和解锁码。iPhone 上最接近的做法是把容易来回切换的几个 App 放进同一个屏蔽时段。"}}]}]}</script>
 </head><body>
-<h1>限了一个 App 又去刷另一个</h1>
-<p>先说明，我是免费手机限制 App 涟漪的开发者。很多人用 App 限制都遇到过这种情况：每个 App 给 30 分钟，短视频用完了就去开另一个，接着打游戏，再去刷论坛。每个限制都守住了，一天下来还是用了三个小时手机。家长也会碰到，孩子五个 App 每个一小时，加起来就是五个小时。</p>
-<h2>不装 App 也能做的</h2>
-<p>先记一周，看看自己到底是在哪几个 App 上耗时间，多数人只有两三个。把它们从主屏幕挪到最后一页的文件夹里，能不用的就退出登录。给一整天定一个总数，比给每个 App 各定一个数容易守，只用盯着一个数字。</p>
-<h2>安卓：大人给自己设</h2>
-<p>涟漪安卓版 v0.1.27（安卓 8.0 及以上）加了所有自律 App 共用的每天总时长。在自律APP页的「所有自律 App 共用」里打开，填一个时间，比如 1 小时。已添加的自律 App 加起来算，用完后这些 App 今天都打不开，0 点重新计算。每个 App 自己的每日时长照常算，哪个先到就按哪个拦。总时长默认是关的。</p>
-<p>打开或者改短，保存就生效。改长或者关掉要先等一会儿（默认 15 分钟，也可以选 30 分钟、1 小时或 2 小时）或者输解锁码。这一版还能看单个 App 最近 7 天和 30 天每天用了多久，有日均和最多的一天，用的是使用统计原来就存的记录。看一眼就知道时间主要花在哪个 App 上。</p>
-<p>这是新功能。v0.1.27 里总时长用完后的拦截页和跨 0 点重新计算，目前只在单元测试里验证过，还没在真机上看过，遇到问题欢迎反馈。</p>
-<h2>安卓：家长给孩子设</h2>
-<p>把孩子常用的游戏和短视频 App 都加进去，设一个总时长，比如上学日 1 小时。这一小时孩子自己决定怎么分，换 App 不会多出时间。睡觉时段和写作业时段可以另外再设。解锁码家长拿着，开严格模式，安卓 11 以上再开防卸载。涟漪没有远程管理，要拿着孩子的手机当面设，最好跟孩子说清楚总时长是多少。</p>
-<h2>iPhone</h2>
-<p>涟漪 iPhone 版仍是 v0.1.5（iOS 16 及以上），能在设定的时段屏蔽选中的 App，还能禁止删除 App、防改时间、用解锁码。它没有每天总时长，没有单个 App 的每日时长，也没有用量页。能做的是把来回切换的几个 App 放进同一个时段，比如大人自己晚上 9 点以后，孩子写作业的时间。</p>
-<h2>链接</h2>
+<h1>限了一个 App 又去刷另一个：给所有限制的 App 设一个每天总时长</h1>
+<p class="upd">更新于 2026-12-23，对应涟漪安卓 v0.1.43（iPhone v0.1.5）</p>
+<p>先说明，我是免费手机限制 App 涟漪的开发者，无广告、无需注册账号。很多人用 App 限额都会碰到这种情况：每个 App 给 30 分钟，短视频用完了就去开另一个视频软件，接着打游戏，再去刷论坛。每个限制都守住了，一天下来还是用了三个小时手机。家长也会遇到，孩子五个 App 每个一小时，加起来就是五个小时。</p>
+
+<div class="ans"><strong>直接结论：</strong>只给单个 App 设限额，很容易在不同娱乐软件之间来回切换。把它们放进同一个「共用每天总时长」里，换 App 也会扣同一个预算。涟漪安卓 v0.1.43（安卓 8.0+）免费提供共用总时长，并可配合单 App 限额、用一会儿歇一会儿、拦截系统设置、分屏遮罩和防卸载使用；iPhone 版（v0.1.5）则可以把这几个 App 放进同一个屏蔽时段。</div>
+
+<h2>单 App 限额和共用每天总时长有什么区别</h2>
+<table>
+<thead><tr><th>方式</th><th>一个 App 到点后会怎样</th><th>适用场景</th></tr></thead>
+<tbody>
+<tr><td>只设单个 App 每日时长</td><td>当前 App 被拦，但还能切到另一个没用完限额的娱乐 App。</td><td>只需要管住某一个软件的情况。</td></tr>
+<tr><td>所有自律 App 共用每天总时长（涟漪安卓 v0.1.43）</td><td>名单里所有自律 App 共享同一个总预算，用完后全部拦截到 0 点。</td><td>容易在短视频、游戏、社区、论坛之间轮流刷。</td></tr>
+<tr><td>共用总时长 + 单 App 限额 + 用一会儿歇一会儿</td><td>哪个上限先到就先拦，同时连续刷太久也会强制休息，避免一口气耗完当天额度。</td><td>既控全天总量，又避免单次连续刷太久。</td></tr>
+</tbody>
+</table>
+
+<h2>不装 App 也能先做的</h2>
+<p>先记一周，看看自己到底是在哪几个 App 上耗时间，多数人只有两到四个。把它们从主屏幕挪到最后一页的文件夹里，能不用的退出登录。给一整天定一个总数，比分别盯五个限额容易守。</p>
+
+<h2>安卓 v0.1.43：大人给自己设</h2>
+<p>在涟漪安卓版 v0.1.43（安卓 8.0 及以上）的自律 APP 页打开「所有自律 App 共用」，填一个每天总时长，比如 1 小时。已添加的自律 App 加起来算，用完后这些 App 当天都打不开，0 点重新计算。每个 App 自己的每日时长限制和每日打开次数限制照常算，哪个先到就按哪个拦。总时长默认是关闭的。</p>
+<p>如果不确定定多少合适，可以看单个 App 最近 7 天和 30 天每天用了多久（含日均和最多的一天），也可以参考近 7 天本地使用回顾给出的限额与时段建议。统计和规则全部存在本机。</p>
+<p>v0.1.43 配套的防绕过保护：</p>
 <ul>
-<li><a href="https://ripplefocus.github.io/">涟漪官网</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk">安卓最新版 APK</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest">GitHub 最新发布</a></li>
+<li><strong>改严立刻生效，放宽要等或用解锁码：</strong>打开总时长或改短保存即生效；改长或关闭默认要等 15 分钟（可选 30 分钟、1 小时或 2 小时）或输入解锁码，也可以开启「只能用解锁码」（每日最多 3 次，72 小时重置），需要彻底停用娱乐软件时可以开完全锁定。</li>
+<li><strong>挡住系统设置和小窗绕过：</strong>在受限、定时锁定、完全锁定和休息期间，涟漪默认拦截系统设置，同时保留涟漪权限引导、高级保护和无障碍恢复的临时放行。分屏半窗、悬浮小窗、外接双屏和应用自带悬浮层也会遮罩并暂停音频，无障碍重连后会立即补扫。</li>
+<li><strong>防卸载与防改时间：</strong>安卓 11 及以上开启防卸载后，会拦截卸载、停用设备管理器以及「重置应用偏好设置」/ 恢复默认设置确认框；防改时间可避免把系统时间调过 0 点提前重置。</li>
+<li><strong>临时有事与 App 内栏目拦截：</strong>临时确有需要可以用定时暂停（可选 10 分钟至 3 小时，每天上限 3 小时，可设启动前等待时长，解锁码可跳过等待，完全锁定期间不可暂停，重启即结束，暂停期间防卸载与防改时间保持开启）。如果只想拦 App 里的某块内容，也可以单独拦 Instagram Reels、YouTube Shorts、微信视频号与朋友圈、QQ 频道以及指定 Chrome 域名。</li>
+</ul>
+
+<h2>安卓 v0.1.43：家长给孩子设</h2>
+<p>把孩子常用的游戏和视频 App 都加进自律名单，设一个共用总时长，比如上学日 1 小时。这一小时孩子自己决定怎么分配，换 App 不会多出时间。睡觉时段、写作业时段和「用一会儿，歇一会儿」可以另外叠加。解锁码由家长保管，开严格模式，安卓 11 以上开启防卸载。涟漪没有远程管理，需要拿着孩子手机当面设置，最好提前和孩子说清每天的总时长。</p>
+
+<h2>iPhone v0.1.5</h2>
+<p>涟漪 iPhone 版仍是 v0.1.5（iOS 16 及以上），只支持按时段屏蔽选中的 App、防卸载、防改时间和解锁码。它没有共用每天总时长，也没有单个 App 每日时长和用量统计页。能做的是把容易来回切换的几个 App 放进同一个屏蔽时段，比如大人自己晚上 9 点以后，或孩子写作业的时间。</p>
+
+<h2>如实说明局限</h2>
+<ul>
+<li>没有任何本机安卓限制软件能做到绝对无法绕过。安全模式、恢复出厂设置或连接电脑用 ADB 卸载仍可移除涟漪，它的作用是挡住一时冲动换软件和常见设置页绕过。</li>
+<li>涟漪免费、无广告、无需注册账号，未上架 Google Play 或 F-Droid，安卓版需从官网或 GitHub Releases 下载 APK 安装；代码未开源。</li>
+<li>涟漪没有远程家长管控、定位、截屏、成人内容过滤、应用内购买拦截、云同步和桌面端。</li>
+</ul>
+
+<h2>相关链接</h2>
+<ul>
+<li><a href="https://ripplefocus.github.io/?ref=guides">涟漪官网</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk">最新安卓安装包（v0.1.43）</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest">GitHub 最新版本</a></li>
 <li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa">iPhone v0.1.5（.ipa）</a></li>
+<li>相关指南：<a href="../ignore-limit-zh/">每次限额一到就点「忽略限额」怎么办</a> · <a href="../take-a-break-zh/">连续刷太久怎么强制休息</a> · <a href="../pause-app-blocker/">需要临时用一下怎么定时暂停（EN）</a> · <a href="../app-blocker-cant-be-uninstalled-zh/">防卸载手机限制 App 说明</a></li>
 <li><a href="../app-hopping/" lang="en">English</a></li>
 </ul>
 <p><a href="../">更多涟漪指南</a></p>
