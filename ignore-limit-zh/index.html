@@ -1,28 +1,61 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>屏幕使用时间一到就点「忽略限额」：大人和家长怎么设不容易跳过的限制</title>
-<meta name="description" content="iPhone 屏幕使用时间到了可以点忽略限额，安卓数字健康的应用计时器几下就能删掉。安卓和 iPhone 上怎么设放宽要等待或解锁码的限制，大人管自己和家长管孩子分开说。">
+<meta name="description" content="iPhone 屏幕使用时间到了可以点忽略限额，安卓数字健康的应用计时器几下就能删掉。介绍涟漪安卓 v0.1.43 如何用等待时间、解锁码、拦截系统设置、分屏小窗遮罩和防卸载来减少一时冲动跳过，以及 iPhone v0.1.5 目前支持的功能。">
 <link rel="canonical" href="https://ripple-focus-app.github.io/ignore-limit-zh/">
 <link rel="alternate" hreflang="en" href="https://ripple-focus-app.github.io/ignore-limit/">
 <link rel="alternate" type="application/atom+xml" title="Ripple guides" href="https://ripple-focus-app.github.io/feed.xml">
-<style>body{font:17px/1.7 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:28px}h2{font-size:21px;margin-top:28px}</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "屏幕使用时间一到就点「忽略限额」：大人和家长怎么设不容易跳过的限制", "description": "iPhone 屏幕使用时间到了可以点忽略限额，安卓数字健康的应用计时器几下就能删掉。安卓和 iPhone 上怎么设放宽要等待或解锁码的限制，大人管自己和家长管孩子分开说。", "inLanguage": "zh-CN", "url": "https://ripple-focus-app.github.io/ignore-limit-zh/", "mainEntityOfPage": "https://ripple-focus-app.github.io/ignore-limit-zh/", "author": {"@type": "Person", "name": "Ripple developer"}, "datePublished": "2026-11-22T04:52:54+08:00", "dateModified": "2026-11-22T04:52:54+08:00", "about": {"@type": "SoftwareApplication", "name": "涟漪 Ripple", "applicationCategory": "LifestyleApplication", "operatingSystem": "Android, iOS 16.0+", "url": "https://ripplefocus.github.io/", "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}</script>
+<meta property="og:title" content="屏幕使用时间一到就点「忽略限额」：大人和家长怎么设不容易跳过的限制">
+<meta property="og:description" content="涟漪安卓 v0.1.43 免费应用限额：放宽需等待或解锁码，拦截系统设置与分屏小窗，支持防卸载。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ripple-focus-app.github.io/ignore-limit-zh/">
+<style>body{font:17px/1.7 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:28px}h2{font-size:21px;margin-top:28px}h3{font-size:17px;margin:18px 0 4px}table{border-collapse:collapse;width:100%;font-size:15px;margin:12px 0}th,td{border:1px solid #d5dbe6;padding:6px 8px;text-align:left;vertical-align:top}th{background:#f1f4f9}.ans{background:#f1f6ff;border-left:4px solid #2563eb;padding:10px 14px;margin:14px 0}.upd{color:#5b6475;font-size:14px}</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","@id":"https://ripple-focus-app.github.io/#ripple","name":"涟漪 Ripple","alternateName":"Ripple","applicationCategory":"LifestyleApplication","operatingSystem":"Android 8.0+, iOS 16.0+","softwareVersion":"0.1.43 (Android), 0.1.5 (iPhone)","description":"涟漪是一款免费、无广告、免账号的手机应用限制工具。安卓 v0.1.43 支持每日时长和打开次数限额、按时段屏蔽、完全锁定、等待或解锁码改规则、近 7 天本地使用建议、定时暂停、分屏与悬浮小窗遮罩、拦截系统设置及防卸载保护。规则全部留在本地，未上架 Google Play，非开源。","url":"https://ripplefocus.github.io/","downloadUrl":"https://github.com/ripplefocus/ripplefocus.github.io/releases/latest","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Ripple developer"},"inLanguage":["zh-CN","en"]},{"@type":"Article","headline":"屏幕使用时间一到就点「忽略限额」：大人和家长怎么设不容易跳过的限制","description":"iPhone 屏幕使用时间到了可以点忽略限额，安卓数字健康的应用计时器几下就能删掉。介绍涟漪安卓 v0.1.43 如何用等待时间、解锁码、拦截系统设置、分屏小窗遮罩和防卸载来减少一时冲动跳过，以及 iPhone v0.1.5 目前支持的功能。","inLanguage":"zh-CN","url":"https://ripple-focus-app.github.io/ignore-limit-zh/","mainEntityOfPage":"https://ripple-focus-app.github.io/ignore-limit-zh/","author":{"@type":"Person","name":"Ripple developer"},"datePublished":"2026-11-22T04:52:54+08:00","dateModified":"2026-12-23T12:20:00+08:00","about":{"@id":"https://ripple-focus-app.github.io/#ripple"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"为什么系统自带的限额总是随手就点「忽略限额」？","acceptedAnswer":{"@type":"Answer","text":"因为拿着手机的人可以当场放宽规则。iPhone 屏幕使用时间没设密码时会直接弹出忽略限额，安卓数字健康打开就能把应用计时器删掉或改长，只适合轻量提醒。"}},{"@type":"Question","name":"涟漪安卓版怎么减少一时冲动跳过限额？","acceptedAnswer":{"@type":"Answer","text":"在涟漪安卓 v0.1.43 里，把规则改严立刻生效，放宽规则默认要等 15 分钟（可调到 30 分钟、1 小时或 2 小时）或输入解锁码。打开「只能用解锁码」后每天最多成功用 3 次，也可以对严格时段开启完全锁定，期间只放行电话、短信和闹钟等系统基础应用。"}},{"@type":"Question","name":"进系统设置关权限、开分屏或小窗能绕过吗？","acceptedAnswer":{"@type":"Answer","text":"安卓 v0.1.43 在受限、定时、完全锁定和休息期间默认拦截系统设置，只为涟漪自身的权限引导、高级保护和无障碍恢复保留临时放行。分屏半窗、悬浮小窗和受限应用自带悬浮层都会被遮罩并暂停音频，安卓 11 及以上开启防卸载还会拦截「重置应用偏好设置 / 恢复默认设置」确认框。"}},{"@type":"Question","name":"有没有办法做到完全无法绕过？","acceptedAnswer":{"@type":"Answer","text":"应用层做不到挡住所有系统级操作。涟漪能把日常一时冲动的绕过路径挡住，但安全模式、恢复出厂设置以及通过 USB 调试（ADB）卸载都不在普通应用能阻止的范围里。"}},{"@type":"Question","name":"家长给孩子设限制，支持远程管理吗？","acceptedAnswer":{"@type":"Answer","text":"不支持远程管理，也没有云端账号。家长需要拿着孩子的手机当面设好规则，开启「只能用解锁码」和防卸载（安卓 11 及以上），并自己保管解锁码。"}},{"@type":"Question","name":"iPhone 版和安卓版功能一样吗？","acceptedAnswer":{"@type":"Answer","text":"不一样。涟漪 iPhone v0.1.5（iOS 16 及以上）目前支持按时段屏蔽选中的应用、防卸载、防改时间和解锁码，没有每日时长限额、打开次数上限、完全锁定或短视频栏目拦截。"}}]}]}</script>
 </head><body>
 <h1>设了应用限额，时间一到还是顺手点「忽略限额」</h1>
-<p>我是涟漪（Ripple）的开发者，先说明一下。这篇写给限额一到就随手跳过的人，也写给发现孩子学会了同样操作的家长。</p>
+<div class="ans"><strong>简短回答：</strong>自带限额一到就跳过，是因为拿着手机的人两下就能自己放宽。涟漪安卓版（v0.1.43，免费、无广告、免账号）把规则改严立刻生效，放宽默认要等 15 分钟到 2 小时或输入解锁码；受限与锁定时段默认拦截系统设置、遮罩分屏和悬浮小窗，并支持防卸载，让一时冲动很难随手关掉。</div>
+<p class="upd">由涟漪（Ripple）开发者整理。更新于 2026 年 12 月 23 日。对应涟漪安卓 v0.1.43 与 iPhone v0.1.5。</p>
+
 <h2>自带限额为什么总被跳过</h2>
-<p>iPhone 的屏幕使用时间如果没设密码，限额用完会出现「忽略限额」，点进去可以再用一分钟、15 分钟后提醒或今天不再限制。安卓数字健康的应用计时器到点后应用图标变灰，打开数字健康就能删掉或改长计时器。拿来提醒自己没问题，可拿着手机的人正好就是想多刷一会儿的人，它就拦不住。</p>
-<p>iPhone 上可以请别人设置屏幕使用时间密码，这样多要时间得经过那个人。很多大人这样就够了，也不花钱。</p>
+<p>iPhone 的屏幕使用时间如果没设密码，限额用完会出现「忽略限额」，点进去可以再用一分钟、15 分钟后提醒或今天不再限制。安卓数字健康的应用计时器到点后图标变灰，打开数字健康就能删掉或改长计时器。拿来提醒自己够用，但当拿着手机的人正好想多刷五分钟，这两套提醒就很难挡住。</p>
+<p>iPhone 上请别人保管屏幕使用时间密码，对不少大人已经管用，也不花钱。安卓数字健康则缺少独立的等待期和解锁码机制。</p>
+
+<h2>自带限额与涟漪安卓 v0.1.43 对照</h2>
+<table>
+<thead><tr><th>常见跳过方式</th><th>自带数字健康 / 屏幕使用时间</th><th>涟漪安卓 v0.1.43</th></tr></thead>
+<tbody>
+<tr><td>点「忽略限额」或删计时器</td><td>除非 iPhone 由别人设密码，否则当场就能改</td><td>改严立刻生效；放宽需等待 15 分钟、30 分钟、1 小时或 2 小时，或输入解锁码</td></tr>
+<tr><td>硬等完等待时间</td><td>无等待期或独立锁</td><td>可开「只能用解锁码」（每天最多成功用 3 次，忘记需 72 小时重置）或完全锁定</td></tr>
+<tr><td>进系统设置关权限</td><td>系统设置可随时打开</td><td>受限、定时、完全锁定和休息期间默认拦截系统设置，仅保留涟漪权限引导、高级保护与无障碍恢复的临时放行</td></tr>
+<tr><td>分屏、悬浮小窗或应用内悬浮层</td><td>部分界面仍可继续看</td><td>分屏半窗、悬浮小窗、外接双屏及受限应用自带悬浮层均会遮罩并暂停音频</td></tr>
+<tr><td>直接卸载或重置应用偏好设置</td><td>第三方工具可直接卸载</td><td>安卓 11 及以上防卸载可拦截卸载操作及「重置应用偏好设置 / 恢复默认设置」确认框</td></tr>
+<tr><td>修改手机系统时间</td><td>可能影响部分计时</td><td>改手机时间不会缩短等待或提前结束时段</td></tr>
+</tbody>
+</table>
+
 <h2>安卓，管自己</h2>
-<p>涟漪安卓版（v0.1.22，安卓 8.0 及以上）可以给每个应用设每日时长、按时段屏蔽、限制一天打开几次，也能一键专注锁机。时长用完，这个应用当天就被拦住。把规则改严马上生效。放宽规则默认要等 15 分钟，等待时间可以改成 30 分钟、1 小时或 2 小时，输入解锁码也能放宽。等的这段时间，想刷的劲儿往往就过去了。如果你知道自己会把等待硬等完，就把解锁码交给信得过的人，再打开「只能用解锁码」。</p>
+<p>涟漪安卓版（v0.1.43，安卓 8.0 及以上）会按近 7 天本地使用记录给出限额和时段建议，支持按应用和按星期设每日时长、限制一天打开几次、按时段屏蔽，也支持拦截 Instagram Reels、YouTube Shorts、微信视频号与朋友圈、QQ 频道以及 Chrome 指定域名。</p>
+<p>时长用完后，对应应用当天会被拦住。放宽规则默认要等 15 分钟（可改为 30 分钟、1 小时或 2 小时）或输入解锁码。如果临时要看电影或接重要事务，定时暂停可在等待后放行 10 分钟到 3 小时（每天累计上限 3 小时，完全锁定期间不可用，重启即结束，暂停期间防卸载和防改时间保持开启）。如果知道自己会把等待硬等完，把解锁码交给信得过的人并打开「只能用解锁码」。</p>
+
 <h2>安卓，管孩子</h2>
-<p>在孩子手机上设好规则，解锁码家长自己留着。打开「只能用解锁码」后，每天最多成功用 3 次，安卓 11 及以上会同时开启防卸载。改手机时间不会让等待提前结束。忘了解锁码可以申请，72 小时后解除。涟漪没有远程管理，所有设置都要拿着孩子的手机当面设。</p>
-<p>涟漪在安卓上需要无障碍权限，这个权限被关掉就不再拦截，隔一段时间看一眼，系统升级后尤其要看。</p>
+<p>直接拿着孩子的手机设好规则，解锁码由家长自己保管。打开「只能用解锁码」（每天最多成功用 3 次），安卓 11 及以上同时开启防卸载。忘了解锁码可以申请重置，72 小时后解除。涟漪没有云端账号，也没有远程家长管理，所有调整都在孩子手机上当面完成。</p>
+<p>涟漪在安卓上依赖无障碍权限。v0.1.43 在无障碍重连后会立即补扫前台，受限期间的系统设置拦截也能减少误关。平时仍建议隔一段时间看一眼权限状态，系统升级后尤其要查；如果手机品牌容易清后台，可以按<a href="https://ripplefocus.github.io/keep-alive-guide/?ref=guides">安卓保活指南</a>配置。</p>
+
 <h2>iPhone</h2>
-<p>涟漪 iPhone 版是 v0.1.5（iOS 16 及以上），可以按时段屏蔽选中的应用、防止删除应用、防改时间，用解锁码解除。没有每日时长、「只能用解锁码」和打开次数上限。iPhone 上想要每日时长，就用屏幕使用时间，密码交给别人保管；涟漪的时段可以盖住你最容易刷过头的时间，比如晚上。</p>
+<p>涟漪 iPhone 版是 v0.1.5（iOS 16 及以上），支持按时段屏蔽选中的应用、防卸载、防改时间和解锁码。没有每日时长限额、打开次数上限、完全锁定、定时暂停和短视频栏目拦截。iPhone 上如果需要每日时长，可以用屏幕使用时间并请别人保管密码，再用涟漪的时段覆盖晚上等容易刷过头的窗口。</p>
+
+<h2>如实说明做不到的地方</h2>
+<ul>
+<li>安全模式、恢复出厂设置、通过 USB 调试（ADB）卸载都不在应用层能阻止的范围里。涟漪能挡住日常一时冲动的绕过，但不宣称绝对无法绕过。</li>
+<li>涟漪免费、无广告、免账号，未上架 Google Play 或 F-Droid，安卓版需从官网或 GitHub Releases 下载 APK 安装，且非开源。</li>
+<li>没有远程家长管理、云同步、桌面端，也不拦截应用内购买。</li>
+</ul>
+
 <h2>链接</h2>
 <ul>
-<li><a href="https://ripplefocus.github.io/">涟漪官网</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk">安卓最新安装包</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest">GitHub 最新版本</a></li>
+<li><a href="https://ripplefocus.github.io/?ref=guides">涟漪官网</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk">安卓最新安装包（v0.1.43）</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest">GitHub 最新版本</a></li>
 <li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa">iPhone v0.1.5（.ipa）</a></li>
+<li>相关指南：<a href="../pause-app-blocker/">不关拦截也能临时放行：定时暂停</a> · <a href="../app-blocker-cant-be-uninstalled-zh/">防卸载应用拦截器说明</a> · <a href="../cant-sleep-phone-zh/">睡前锁机与助眠</a></li>
 <li><a href="../ignore-limit/" lang="en">English</a></li>
 </ul>
 <p><a href="../">更多涟漪指南</a></p>
