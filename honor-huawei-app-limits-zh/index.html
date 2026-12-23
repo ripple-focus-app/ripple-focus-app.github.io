@@ -1,31 +1,143 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>华为、荣耀手机限制 App 时间总被自己延长怎么办：自己用和给孩子用</title>
-<meta name="description" content="华为、荣耀手机（EMUI、HarmonyOS 4 及更早、MagicOS）怎么给抖音、游戏设每天时长，让放松限制要先等一会儿或输解锁码。分成年人自律和家长管孩子两部分，写了应用启动管理怎么设、纯血鸿蒙装不了 APK，以及 iPhone 能做到哪些。">
+<title>华为、荣耀手机限制 App 时间总被自己延长怎么办（EMUI / HarmonyOS 4 / MagicOS）</title>
+<meta name="description" content="华为、荣耀手机自带健康使用手机的限额知道密码就能秒延长。对比健康使用手机、Google Family Link 与涟漪安卓 v0.1.43：改严立刻生效、放宽等待或解锁码、拦截系统设置与悬浮小窗、应用启动管理设置，以及纯血鸿蒙装不了 APK 和 iPhone 现状。">
 <link rel="canonical" href="https://ripple-focus-app.github.io/honor-huawei-app-limits-zh/">
 <link rel="alternate" hreflang="en" href="https://ripple-focus-app.github.io/honor-huawei-app-limits/">
 <link rel="alternate" type="application/atom+xml" title="Ripple guides" href="https://ripple-focus-app.github.io/feed.xml">
-<style>body{font:17px/1.7 system-ui,"PingFang SC","Noto Sans CJK SC",sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:28px}h2{font-size:21px;margin-top:28px}</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "华为、荣耀手机限制 App 时间总被自己延长怎么办：自己用和给孩子用", "description": "华为、荣耀手机（EMUI、HarmonyOS 4 及更早、MagicOS）怎么给抖音、游戏设每天时长，让放松限制要先等一会儿或输解锁码。分成年人自律和家长管孩子两部分，写了应用启动管理怎么设、纯血鸿蒙装不了 APK，以及 iPhone 能做到哪些。", "inLanguage": "zh-CN", "url": "https://ripple-focus-app.github.io/honor-huawei-app-limits-zh/", "mainEntityOfPage": "https://ripple-focus-app.github.io/honor-huawei-app-limits-zh/", "author": {"@type": "Person", "name": "Ripple developer"}, "datePublished": "2026-11-25T15:06:15+08:00", "dateModified": "2026-11-25T15:06:15+08:00", "about": {"@type": "SoftwareApplication", "name": "涟漪 Ripple", "applicationCategory": "LifestyleApplication", "operatingSystem": "Android, iOS 16.0+", "url": "https://ripplefocus.github.io/", "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}</script>
+<style>body{font:17px/1.7 system-ui,"PingFang SC","Noto Sans CJK SC",sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:28px}h2{font-size:21px;margin-top:28px}h3{font-size:18px;margin-top:20px}table{border-collapse:collapse;width:100%;margin:16px 0;font-size:15px}th,td{border:1px solid #d1d5db;padding:8px 10px;text-align:left;vertical-align:top}th{background:#f3f4f6}.box{background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:14px 16px;margin:16px 0}</style>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "华为、荣耀手机限制 App 时间总被自己延长怎么办（EMUI / HarmonyOS 4 / MagicOS）",
+      "description": "华为、荣耀手机自带健康使用手机的限额知道密码就能秒延长。对比健康使用手机、Google Family Link 与涟漪安卓 v0.1.43：改严立刻生效、放宽等待或解锁码、拦截系统设置与悬浮小窗、应用启动管理设置，以及纯血鸿蒙装不了 APK 和 iPhone 现状。",
+      "inLanguage": "zh-CN",
+      "url": "https://ripple-focus-app.github.io/honor-huawei-app-limits-zh/",
+      "mainEntityOfPage": "https://ripple-focus-app.github.io/honor-huawei-app-limits-zh/",
+      "author": {"@type": "Person", "name": "Ripple developer"},
+      "datePublished": "2026-11-25T15:06:15+08:00",
+      "dateModified": "2026-12-23T22:20:00+08:00",
+      "about": {
+        "@type": "SoftwareApplication",
+        "name": "涟漪 Ripple",
+        "softwareVersion": "0.1.43",
+        "applicationCategory": "LifestyleApplication",
+        "operatingSystem": "Android 8.0+, iOS 16.0+",
+        "url": "https://ripplefocus.github.io/?ref=guides",
+        "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/tag/v0.1.43?ref=guides",
+        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "纯血鸿蒙（HarmonyOS NEXT / HarmonyOS 5）能装涟漪吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不能。涟漪是安卓 APK，支持荣耀 MagicOS 以及华为 EMUI、HarmonyOS 4 及更早版本。已经升级到 HarmonyOS NEXT（HarmonyOS 5）的华为手机无法安装安卓 APK。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "为什么华为、荣耀自带的健康使用手机容易被自己关掉？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "健康使用手机靠密码验证，成年人自己设的密码自己知道，时间到了输入密码就能立刻延长或关闭限额，没有强制等待门槛。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "涟漪在华为、荣耀上能防进系统设置和开悬浮小窗绕过吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以。安卓 v0.1.43 在受限、定时、完全锁定和休息期间默认拦截系统设置，同时为涟漪权限引导、高级保护和无障碍恢复保留临时放行；分屏半窗、悬浮小窗、外接双屏和受限应用自带悬浮层都会覆盖遮罩并暂停音频。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "华为、荣耀手机要怎么设后台保活？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "打开设置 > 应用和服务 > 应用启动管理，找到涟漪，关闭自动管理，打开允许自启动、关联启动和后台活动；再到最近任务里把涟漪卡片下拉加锁。如果无障碍开关变灰，先在应用详情右上角菜单点允许受限设置。"
+          }
+        }
+      ]
+    }
+  ]
+}</script>
 </head><body>
 <h1>华为、荣耀手机怎么限制 App 时间</h1>
-<p>我是涟漪（Ripple）的开发者，涟漪是一个免费的限制 App 工具，下面的内容请带着这一点来看。这一页写给用华为或荣耀手机、想少刷一点的人，也写给孩子用华为或荣耀手机的家长。</p>
+<p>我是<a href="https://ripplefocus.github.io/?ref=guides">涟漪（Ripple）</a>的开发者，涟漪是一款免费的限制 App 工具，下面的内容请带着这一点来看。这一页写给用华为或荣耀手机（EMUI、HarmonyOS 4 及更早、MagicOS）、想少刷手机的成年人，也写给当面帮孩子设置手机的家长。</p>
+
+<div class="box">
+<strong>简短回答：</strong>华为和荣耀自带的「健康使用手机」靠密码控制，成年人自己知道密码就能几秒钟延长时长。涟漪安卓 v0.1.43（免费、无广告、不用注册账号）让收紧规则立刻生效，放宽规则要先等 15 分钟到 2 小时或输入解锁码，锁定期间默认拦截系统设置并遮罩分屏和悬浮小窗，同时带防卸载和防改时间。支持 MagicOS、EMUI 和 HarmonyOS 4 及更早版本，纯血鸿蒙（HarmonyOS NEXT / 5）装不了 APK。
+</div>
+
 <h2>先看手机是什么系统</h2>
-<p>涟漪是安卓 App，用 APK 安装。荣耀的 MagicOS、华为的 EMUI 和 HarmonyOS 4 及更早的版本都能装。已经升级到 HarmonyOS NEXT（也就是 HarmonyOS 5，常说的纯血鸿蒙）的华为手机装不了安卓 APK，涟漪也装不上。</p>
-<h2>系统自带的功能</h2>
-<p>华为和荣耀在设置里有「健康使用手机」，能看每个 App 用了多久，也能给 App 设限额和密码。密码要是自己知道，时间到了点一下就能延长。如果这对你不是问题，用系统自带的就够了。</p>
-<h2>手机是自己的</h2>
-<p>涟漪安卓 v0.1.28（安卓 8.0 及以上）可以给每个 App 设每天时长，1 分钟到 12 小时；可以限制一天打开几次，按时段屏蔽，也可以一键专注。v0.1.27 起还能让所有限制的 App 共用一份每天总时长，关了抖音去刷别的，时间照样往下扣。收紧规则马上生效。放松规则默认要先等 15 分钟，或者输入解锁码。要是你会老老实实等完这 15 分钟再去刷，就把解锁码交给朋友，再打开严格模式，这样只有解锁码能放松规则。某个 App 设成 0 分钟，一整天都打不开。</p>
-<h2>手机是孩子的</h2>
-<p>在孩子手机上设好规则，解锁码家长自己留着。建一个 21:30 到 7:00 的睡觉时段，再建工作日晚上的写作业时段，把游戏和短视频放进去，电话和微信照常能用。开了严格模式，只有解锁码能放松规则，同时会打开防卸载。孩子把手机时间往回调，限制不会重置，等待也不会提前结束。涟漪没有远程管理，改规则要拿着孩子的手机操作。</p>
-<h2>华为、荣耀上要设的地方</h2>
-<p>这两个牌子关后台关得比较狠。给涟漪开好无障碍以后，到「设置 › 应用和服务 › 应用启动管理」找到涟漪，关掉自动管理，勾选允许自启动、关联启动和后台活动。再到最近任务里把涟漪的卡片往下拉，出现小锁就行。无障碍开关是灰色的话，先到涟漪的应用详情，点右上角菜单里的「允许受限设置」。不同系统版本菜单名字会有点出入。我自己主要在 OPPO 手机和安卓模拟器上测，华为、荣耀上遇到奇怪的情况可以发邮件给我，邮箱在官网上。</p>
-<h2>iPhone</h2>
-<p>涟漪 iPhone 版是 v0.1.5（iOS 16 及以上），可以按时段屏蔽选中的 App、禁止删除 App、防改时间，也有解锁码。没有每日时长、共用总时长、0 分钟、打开次数和严格模式。</p>
-<h2>链接</h2>
+<p>涟漪是安卓 App，通过 APK 安装（要求安卓 8.0 及以上）。荣耀的 MagicOS、华为的 EMUI 以及 HarmonyOS 4 和更早版本都能正常安装。已经升级到 HarmonyOS NEXT（也就是 HarmonyOS 5，常说的纯血鸿蒙）的华为手机不能安装安卓 APK，涟漪也装不上。</p>
+
+<h2>华为、荣耀上的常见方案对比</h2>
+<table>
+<thead><tr><th>方案</th><th>放宽门槛</th><th>防设置与窗口绕过</th><th>适用场景与取舍</th></tr></thead>
+<tbody>
+<tr><td><strong>健康使用手机（系统自带）</strong></td><td>仅密码验证，自己知道密码时几秒就能延长或删掉</td><td>对成年人自己不拦系统设置，也不防小窗绕过</td><td>只需要轻度提醒时够用，冲动时容易直接关掉</td></tr>
+<tr><td><strong>Google Family Link</strong></td><td>家长在另一台设备远程管</td><td>通过受监管儿童 Google 账号管理</td><td>适合需要远程家长管控且自带 Google 服务的海外版荣耀机型；无 GMS 的华为机用不了，也不适合成年人管自己</td></tr>
+<tr><td><strong>涟漪（安卓 v0.1.43）</strong></td><td>收紧立刻生效；放宽需等待 15 分钟至 2 小时或输入解锁码（严格模式只认解锁码，每日最多 3 次，72 小时重置）</td><td>受限、定时、完全锁定和休息期间默认拦截系统设置（保留权限引导、高级保护和无障碍恢复临时放行）；分屏半窗、悬浮小窗、外接双屏和应用自带悬浮层均覆盖遮罩并暂停音频；带防卸载与防改时间</td><td>免费、无广告、无需账号、纯本地运行；需官网或 GitHub 下载 APK（未上架应用市场）；无远程家长管理；不支持纯血鸿蒙</td></tr>
+</tbody>
+</table>
+
+<h2>涟漪安卓 v0.1.43 能做什么</h2>
 <ul>
-<li><a href="https://ripplefocus.github.io/huawei-honor/">涟漪官网的华为荣耀页面</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk">安卓最新版 APK</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest">GitHub 最新版</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa">iPhone v0.1.5（.ipa）</a></li>
-<li><a href="../honor-huawei-app-limits/" lang="en">English version</a></li>
+<li><strong>多种限制与本地建议：</strong>可给单个 App 设每天 1 分钟到 12 小时时长、让多个受限 App 共用一份每天总时长、设成 0 分钟全天禁用、限制每天打开次数、按时段屏蔽或开启一键完全锁定；根据近 7 天本地用量给出限额与时段建议。</li>
+<li><strong>减少冲动放宽：</strong>改严规则马上生效，放宽规则要先等 15 分钟到 2 小时，或者输入解锁码。打开严格模式后只有解锁码能放宽（每日最多 3 次，72 小时重置）。</li>
+<li><strong>确实要用时可定时暂停：</strong>支持 10 分钟到 3 小时定时暂停，启动前有等待时长，每天累计上限 3 小时，可选解锁码跳过等待或仅解锁码可暂停；完全锁定期间不能暂停，重启手机会自动结束暂停，暂停期间防卸载和防改时间保持开启。</li>
+<li><strong>系统设置、多窗口与防卸载保护：</strong>受限、定时、完全锁定或整机休息期间默认拦截系统设置，同时为涟漪权限引导、高级保护和无障碍恢复留出临时放行通道。分屏半窗、悬浮小窗、外接双屏和受限应用自带悬浮层会被遮罩并暂停音频。无障碍服务重连后会立刻补扫当前窗口；防卸载同时拦截「重置应用偏好设置」确认框，也防把系统时间往回调。</li>
+<li><strong>短视频信息流与域名拦截：</strong>支持单独拦截微信视频号和朋友圈、QQ 频道、Instagram Reels、YouTube Shorts，以及 Chrome 里的指定域名，不必把整个 App 封死。</li>
 </ul>
-<p><a href="../">更多涟漪指南</a></p>
+
+<h2>成年人自律与家长当面设置</h2>
+<p><strong>手机是自己的：</strong>先给最容易刷停不下来的短视频、游戏或社媒设每天时长或共用总时长，放宽等待设成 15 分钟以上。如果你还是会硬等完再刷，把解锁码交给朋友并打开严格模式。</p>
+<p><strong>手机是孩子的：</strong>在孩子手机上当面设好规则，解锁码由家长保管。建一个 21:30 到 7:00 的睡觉时段和工作日晚上的写作业时段，把娱乐和游戏放进去，电话和常用联系照常能用。打开严格模式和防卸载后，改系统时间或卸载应用不会清空规则。涟漪没有远程管理，改规则要拿着孩子的手机操作。</p>
+
+<h2>华为、荣耀后台保活核对项</h2>
+<p>EMUI、HarmonyOS 4 和 MagicOS 清理后台比较积极。给涟漪开好无障碍服务后，按下面几步核对：</p>
+<ol>
+<li>到<strong>设置 &gt; 应用和服务 &gt; 应用启动管理</strong>找到涟漪，关闭<strong>自动管理</strong>，打开<strong>允许自启动</strong>、<strong>允许关联启动</strong>和<strong>允许后台活动</strong>。</li>
+<li>打开最近任务列表，把涟漪的卡片往下拉，出现小锁图标。</li>
+<li>如果较新系统上无障碍开关是灰色的，先到涟漪的<strong>应用详情</strong>，点右上角菜单里的<strong>允许受限设置</strong>。</li>
+<li>系统大版本更新后重新核对一次上述开关。</li>
+</ol>
+<p>不同系统版本的菜单名字会略有出入。我平时主要在 OPPO 手机和安卓模拟器上测试，华为或荣耀上遇到异常情况可以发邮件给我，邮箱在官网页面上。</p>
+
+<h2>如实说明局限</h2>
+<ul>
+<li><strong>做不到绝对无法绕过：</strong>进入安卓安全模式、恢复出厂设置或连接电脑用 ADB 卸载依然可以绕过涟漪。它主要挡住一时冲动顺手关掉限制的情况。</li>
+<li><strong>纯血鸿蒙不支持：</strong>升级到 HarmonyOS NEXT（HarmonyOS 5）的华为手机无法安装安卓 APK。</li>
+<li><strong>下载方式：</strong>目前在官网和 GitHub Releases 免费提供 APK，未上架华为应用市场、荣耀应用市场、Google Play 或 F-Droid，也没有开源。</li>
+<li><strong>没有云端和远程功能：</strong>没有远程家长管理后台、没有跨设备云同步、没有桌面端，也不拦截应用内购买。</li>
+</ul>
+
+<h2>iPhone 版现状（v0.1.5）</h2>
+<p>涟漪 iPhone 版是 v0.1.5（iOS 16 及以上），支持按时段屏蔽选中的 App、禁止删除 App、防改时间和解锁码。没有每日时长、共用总时长、0 分钟禁用、打开次数限制和严格模式。</p>
+
+<h2>常见问题</h2>
+<h3>纯血鸿蒙（HarmonyOS NEXT / 5）能装涟漪吗？</h3>
+<p>不能。涟漪是安卓 APK，仅支持荣耀 MagicOS 及华为 EMUI、HarmonyOS 4 及更早版本。</p>
+<h3>为什么华为、荣耀自带的健康使用手机容易被自己关掉？</h3>
+<p>系统自带功能靠密码验证，自己设的密码自己知道，到点输入密码就能立刻延长，没有强制等待门槛。</p>
+<h3>涟漪在华为、荣耀上能防进系统设置和悬浮小窗绕过吗？</h3>
+<p>可以。安卓 v0.1.43 在受限、定时、完全锁定和休息期间默认拦截系统设置（保留权限引导、高级保护与无障碍恢复临时放行），对分屏半窗、悬浮小窗、外接双屏和应用自带悬浮层也会覆盖遮罩并暂停音频。</p>
+<h3>涟漪收费吗？</h3>
+<p>免费，无广告，不用注册账号。直接从官网或 GitHub Releases 下载安卓 APK 即可。</p>
+
+<h2>获取涟漪</h2>
+<ul>
+<li><a href="https://ripplefocus.github.io/huawei-honor/?ref=guides">涟漪官网华为荣耀页面</a> · <a href="https://ripplefocus.github.io/faq/?ref=guides">完整常见问题</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk?ref=guides">安卓最新版 APK</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/tag/v0.1.43?ref=guides">v0.1.43 更新说明</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa?ref=guides">iPhone v0.1.5（.ipa）</a></li>
+<li><a href="../honor-huawei-app-limits/" lang="en">English version</a> · <a href="../">更多涟漪指南</a></li>
+</ul>
 </body></html>
