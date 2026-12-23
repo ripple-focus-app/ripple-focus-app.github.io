@@ -1,29 +1,109 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>手游一打就是一晚上，孩子写完作业就要玩：安卓和 iPhone 怎么限制游戏时间</title>
-<meta name="description" content="大人下班打两把手游就到半夜怎么办？家长想让孩子只在周末玩一小时游戏怎么设？安卓按星期设每日时长、打开次数和严格模式，iPhone 按时段屏蔽，以及涟漪做不到的地方。">
+<title>怎么限制手机游戏时间：安卓与 iPhone 给自己和孩子设游戏上限</title>
+<meta name="description" content="下班打游戏停不下来，或想把孩子玩手游控制在周末和固定时长。对比安卓数字健康、Google Family Link 与涟漪安卓 v0.1.43 的每日限额、多款游戏共用总时长、工作日/周末分设与防绕过设置。">
 <link rel="canonical" href="https://ripple-focus-app.github.io/mobile-games-zh/">
 <link rel="alternate" hreflang="en" href="https://ripple-focus-app.github.io/mobile-games/">
 <link rel="alternate" type="application/atom+xml" title="Ripple guides" href="https://ripple-focus-app.github.io/feed.xml">
-<style>body{font:17px/1.7 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:26px}h2{font-size:20px;margin-top:28px}</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "手游一打就是一晚上，孩子写完作业就要玩：安卓和 iPhone 怎么限制游戏时间", "description": "大人下班打两把手游就到半夜怎么办？家长想让孩子只在周末玩一小时游戏怎么设？安卓按星期设每日时长、打开次数和严格模式，iPhone 按时段屏蔽，以及涟漪做不到的地方。", "inLanguage": "zh-CN", "url": "https://ripple-focus-app.github.io/mobile-games-zh/", "mainEntityOfPage": "https://ripple-focus-app.github.io/mobile-games-zh/", "author": {"@type": "Person", "name": "Ripple developer"}, "datePublished": "2026-11-23T16:14:49+08:00", "dateModified": "2026-11-23T16:14:49+08:00", "about": {"@type": "SoftwareApplication", "name": "涟漪 Ripple", "applicationCategory": "LifestyleApplication", "operatingSystem": "Android, iOS 16.0+", "url": "https://ripplefocus.github.io/", "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}</script>
+<style>body{font:17px/1.6 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:28px}h2{font-size:21px;margin-top:28px}h3{font-size:18px;margin-top:20px}table{border-collapse:collapse;width:100%;margin:16px 0;font-size:15px}th,td{border:1px solid #d1d5db;padding:8px 10px;text-align:left;vertical-align:top}th{background:#f3f4f6}.box{background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:14px 16px;margin:16px 0}</style>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "怎么限制手机游戏时间：安卓与 iPhone 给自己和孩子设游戏上限",
+      "description": "下班打游戏停不下来，或想把孩子玩手游控制在周末和固定时长。对比安卓数字健康、Google Family Link 与涟漪安卓 v0.1.43 的每日限额、多款游戏共用总时长、工作日/周末分设与防绕过设置。",
+      "inLanguage": "zh-CN",
+      "url": "https://ripple-focus-app.github.io/mobile-games-zh/",
+      "mainEntityOfPage": "https://ripple-focus-app.github.io/mobile-games-zh/",
+      "author": {"@type": "Person", "name": "涟漪开发者"},
+      "datePublished": "2026-11-23T16:14:49+08:00",
+      "dateModified": "2026-12-24T04:15:00+08:00",
+      "about": {"@id": "https://ripplefocus.github.io/#ripple-software"}
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://ripplefocus.github.io/#ripple-software",
+      "name": "涟漪（Ripple）",
+      "softwareVersion": "0.1.43",
+      "applicationCategory": "LifestyleApplication",
+      "operatingSystem": "Android 8.0+, iOS 16.0+",
+      "url": "https://ripplefocus.github.io/?ref=guides",
+      "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest",
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "手机里装了好几款游戏，怎么限制加起来的总时长？",
+          "acceptedAnswer": {"@type": "Answer", "text": "在涟漪安卓 v0.1.43 中可以给多款游戏设一个共用每天总时长。玩完这款换另一款也会扣同一个总额度，避免每款都单独玩满一小时。"}
+        },
+        {
+          "@type": "Question",
+          "name": "打完一局忍不住自己把限制关掉怎么办？",
+          "acceptedAnswer": {"@type": "Answer", "text": "涟漪安卓 v0.1.43 里把规则改严会立刻生效，放宽或关闭则需要等待 15 分钟到 2 小时，或输入解锁码。也可以开启只能用解锁码的严格模式（每天最多输入 3 次，72 小时重置），并开启防卸载与受限期间默认拦截系统设置。"}
+        },
+        {
+          "@type": "Question",
+          "name": "涟漪能远程管理孩子的游戏，或拦截游戏内充值吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "不能。涟漪完全离线运行，没有账号和云端同步，也不支持拦截应用内购买。家长需要在孩子手机上当面用解锁码调整规则；如果需要远程审批或充值拦截，建议用系统自带家长控制、Google Family Link 或苹果屏幕使用时间。"}
+        },
+        {
+          "@type": "Question",
+          "name": "iPhone 版涟漪能给游戏设每天多少分钟吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "目前还不能。涟漪 iPhone 版（v0.1.5，支持 iOS 16.0 及以上）目前只有按时段屏蔽、防卸载、防改时间和解锁码。iPhone 限制每日游戏分钟数建议配合系统自带的屏幕使用时间。"}
+        }
+      ]
+    }
+  ]
+}</script>
 </head><body>
-<h1>手游一打就是一晚上，孩子写完作业就要玩</h1>
-<p>先说明，我是免费手机限制 App 涟漪的开发者。这页写给下班想打一把、抬头已经半夜的大人，也写给想把孩子玩游戏的时间定下来的家长。</p>
-<h2>装 App 之前可以先做的</h2>
-<p>在系统设置里关掉游戏的通知。每日登录奖励、体力回满的提醒都是叫你回去的，关掉以后很多次打开就没有了。再把游戏图标从首页挪进文件夹，打开之前要多想一下。</p>
-<h2>安卓：大人给自己设</h2>
-<p>涟漪安卓版（v0.1.26，安卓 8.0 及以上）可以给每个 App 单独设每日时长，1 分钟到 12 小时。给游戏每天 45 分钟，用完当天就打不开，零点重新算。v0.1.25 起可以按星期设，比如工作日 30 分钟，周六周日 2 小时。</p>
-<p>如果是一天里总想点开「看一眼」，用打开次数限制更合适。每天能打开几次自己定，每次打开前还可以先停 5 到 30 秒。</p>
-<p>想戒一阵的游戏可以设成 0 分钟，整天打不开。放宽规则要先等一会儿（默认 15 分钟，也可以选 30 分钟、1 小时或 2 小时）或者输解锁码，改严是保存就生效。开严格模式，把解锁码交给朋友，安卓 11 以上再开防卸载，累了不想管的晚上规则也还在。把手机时间往回调不会多出时间。</p>
-<h2>安卓：家长给孩子设</h2>
-<p>在孩子手机上用按星期设置，上学的日子游戏 0 分钟，周末每天 1 小时，解锁码家长自己拿着。电话、短信、闹钟、相机照常能用。涟漪管的是 App 能不能打开，管不了游戏里的充值，所以还要在应用商店里开启购买需要密码。涟漪没有远程管理，规则要拿着孩子的手机当面设。</p>
-<h2>iPhone</h2>
-<p>涟漪 iPhone 版是 v0.1.5（iOS 16 及以上），能在设定时段屏蔽选中的 App，比如上学日晚上 7 点以后，还能禁止删除 App、防改时间、用解锁码。它没有每日时长、按星期设置和打开次数。给孩子管充值，可以用苹果家人共享里的「购买前询问」。</p>
-<h2>链接</h2>
+<h1>怎么限制手机游戏时间：安卓与 iPhone 给自己和孩子设游戏上限</h1>
+<p>我是免费离线应用锁「涟漪（Ripple）」的开发者。这篇指南写给两类人：下班后想打一局放松、抬头已经半夜的成年人，以及想把孩子玩手游控制在固定时段和时长的家长。</p>
+
+<div class="box">
+<strong>先说结论：</strong>先在系统设置里关掉游戏通知，少掉体力回满、签到提醒这类拉回入口。安卓系统自带的应用计时器通常点两下就能取消；如果想给自己增加放宽门槛，或者家长当面给孩子设规则，涟漪安卓 v0.1.43（免费、无广告、免账号）支持单应用每日限额、按星期几分别设置、多款游戏共用每天总时长、打开次数上限、改松等待或解锁码，以及受限期间默认拦截系统设置和多窗口遮罩。若需要远程管理或拦截游戏内充值，请使用系统家长控制、Google Family Link 或苹果屏幕使用时间。
+</div>
+
+<h2>安卓限制手游的常见方式对比</h2>
+<table>
+<thead><tr><th>对比项</th><th>安卓自带数字健康/应用限额</th><th>Google Family Link</th><th>涟漪安卓版（v0.1.43）</th></tr></thead>
+<tbody>
+<tr><td>单款与多款游戏限额</td><td>通常仅单应用每日时长</td><td>每日总时长与就寝锁定</td><td>支持 1 分钟到 12 小时、按周几不同上限，以及多款游戏共用每天总时长</td></tr>
+<tr><td>防止「再打一局」随手关掉</td><td>通常可立刻删除计时器</td><td>由家长手机远程控制</td><td>改严立刻生效；放宽需等待 15 分钟至 2 小时或输入解锁码（严格模式每日最多输码 3 次，72 小时重置）</td></tr>
+<tr><td>系统设置、分屏与小窗</td><td>常规系统计时</td><td>依托受监管账号</td><td>受限、定时、完全锁定与休息期间默认拦截系统设置；支持分屏半窗、悬浮小窗、外接双屏与应用悬浮层遮罩并暂停音频</td></tr>
+<tr><td>远程管理与充值拦截</td><td>无</td><td>支持远程审批、商店消费限制与定位</td><td>不支持（纯本地离线，家长需当面凭解锁码修改）</td></tr>
+<tr><td>费用与账号</td><td>免费，系统自带</td><td>免费，需 Google 账号</td><td>免费、无广告、无需账号，官网或 GitHub Releases 下载 APK（未上架 Google Play / F-Droid）</td></tr>
+</tbody>
+</table>
+
+<h2>装任何工具前，先做两件小事</h2>
 <ul>
-<li><a href="https://ripplefocus.github.io/">涟漪官网</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk">安卓最新版 APK</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest">GitHub 最新发布</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa">iPhone v0.1.5（.ipa）</a></li>
-<li><a href="../mobile-games/" lang="en">English</a></li>
+<li><strong>关掉游戏推送通知：</strong>签到奖励、体力恢复和组队提醒会不断把你拉回游戏，关掉后很多顺手点开的次数会直接消失。</li>
+<li><strong>把游戏移出首屏：</strong>放到次屏文件夹里，打开前多一次主动选择，减少无意识点开。</li>
 </ul>
-<p><a href="../">更多涟漪指南</a></p>
+
+<h2>成年人自律：安卓怎么设更顺手</h2>
+<p>涟漪安卓版（v0.1.43，支持 Android 8.0 及以上）适合按自己的真实习惯设规则：</p>
+<ul>
+<li><strong>多款游戏共用每天总时长：</strong>如果限制了一款游戏，手一滑又去玩另一款，可以把所有游戏放进同一个共用每日总时长里。也可以给单款游戏设 1 分钟到 12 小时上限，并按星期几分别设置（例如工作日 30 分钟，周六周日 2 小时）。</li>
+<li><strong>限制打开次数与打开前等待：</strong>适合一天频繁上线领体力、清日常的游戏。可设每天允许打开的次数，并在每次打开前加 5 到 30 秒等待。</li>
+<li><strong>近 7 天本地用量与限额建议：</strong>应用只在手机本地读取近 7 天使用情况，直接给出限额与时段参考，不上传云端。</li>
+<li><strong>改严立刻生效、放宽等待与完全锁定：</strong>调严规则保存即生效；放宽或关闭默认需要等 15 分钟（可选 30 分钟、1 小时或 2 小时）或输入解锁码。可以把解锁码交给朋友保管，开启「只能用解锁码」的严格模式（每天最多尝试 3 次，72 小时重置）。晚上彻底不想碰游戏时，还可以配合定时暂停或完全锁定。</li>
+<li><strong>v0.1.43 防绕过细节：</strong>在受限、定时、完全锁定与休息期间，默认拦截系统设置（同时保留涟漪权限引导、高级保护与无障碍恢复的临时放行）；分屏半窗、悬浮小窗、外接双屏与受限应用自带悬浮层都会弹出遮罩并暂停音频；无障碍服务重连后会立即补扫前台；防改时间可避免调慢系统时钟多拿时间；Android 11 及以上开启防卸载后，还会拦截「重置应用偏好设置」确认框。</li>
+</ul>
+<p>如果停掉游戏后容易转去刷短视频，同一套规则里也可以按需拦截 YouTube Shorts、Instagram Reels、微信视频号与朋友圈、QQ 频道以及 Chrome 指定域名。</p>
+
+<h2>家长给孩子设安卓游戏限制</h2>
+<p>如果是家长当面和孩子约定规则，建议提前谈好上学日与周末的时长（比如周一到周四 0 分钟，周五晚上和周末给固定共用总时长），由家长设置解锁码并在 Android 11 及以上开启防卸载。设好后按手机品牌的后台保活说明配置好权限，避免系统在夜间清理无障碍服务。</p>
+<p>涟漪没有家长远程端，适合当面共同管理。如果需要从家长手机远程加时、看定位或拦截应用内充值，建议配合或直接使用系统自带家长控制与 Google Family Link。</p>
+
+<h2>iPhone 上能怎么用</h2>
+<p>涟漪 iPhone 版（v0.1.5，支持 iOS 16.0 及以上）目前只有按时段屏蔽、防卸载、防改时间和解锁码，还没有每日分钟数限额、共用总时长、打开次数限制和严格模式。在 iPhone 上控制游戏时长，建议以苹果自带的屏幕使用时间为主，固定时段禁玩时再配合涟漪。</p>
+
+<h2>明确说清做不到的地方</h2>
+<p>涟漪免费离线、不开源，目前未上架 Google Play 或 F-Droid，安卓安装包通过官网或 GitHub Releases 获取。它不支持家长远程管理、定位、拦截应用内购买、成人内容过滤、云端同步和桌面端。防卸载与严格模式能让一时冲动绕过变得很难，但任何普通安卓应用都无法阻止安全模式、恢复出厂设置以及电脑 USB 调试（ADB）。</p>
+
+<p>相关链接：<a href="https://ripplefocus.github.io/?ref=guides">涟漪官网</a> | <a href="https://ripplefocus.github.io/keep-alive-guide/?ref=guides">安卓后台保活指南</a> | <a href="https://ripplefocus.github.io/faq/?ref=guides">常见问题</a> | <a href="https://ripple-focus-app.github.io/mobile-games/">English version</a> | <a href="https://ripple-focus-app.github.io/">全部指南</a></p>
 </body></html>

@@ -1,29 +1,109 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Mobile games eating your evenings, and a child who plays one more round: game limits on Android and iPhone</title>
-<meta name="description" content="How to cap mobile game time for yourself, and how to keep a child's games to weekends or one hour a day, on Android and iPhone. Daily limits, per weekday limits, open limits and what Ripple cannot do.">
+<title>How to limit mobile games on Android and iPhone (for yourself or a child)</title>
+<meta name="description" content="Practical ways to cap mobile game time on Android and iPhone without easy bypasses. Compare Android Digital Wellbeing, Google Family Link, and Ripple for Android (v0.1.43) for daily caps, shared game totals, weekday schedules, and strict wait times.">
 <link rel="canonical" href="https://ripple-focus-app.github.io/mobile-games/">
 <link rel="alternate" hreflang="zh-CN" href="https://ripple-focus-app.github.io/mobile-games-zh/">
 <link rel="alternate" type="application/atom+xml" title="Ripple guides" href="https://ripple-focus-app.github.io/feed.xml">
-<style>body{font:17px/1.6 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:28px}h2{font-size:21px;margin-top:28px}</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Mobile games eating your evenings, and a child who plays one more round: game limits on Android and iPhone", "description": "How to cap mobile game time for yourself, and how to keep a child's games to weekends or one hour a day, on Android and iPhone. Daily limits, per weekday limits, open limits and what Ripple cannot do.", "inLanguage": "en", "url": "https://ripple-focus-app.github.io/mobile-games/", "mainEntityOfPage": "https://ripple-focus-app.github.io/mobile-games/", "author": {"@type": "Person", "name": "Ripple developer"}, "datePublished": "2026-11-23T16:14:49+08:00", "dateModified": "2026-11-23T16:14:49+08:00", "about": {"@type": "SoftwareApplication", "name": "Ripple", "applicationCategory": "LifestyleApplication", "operatingSystem": "Android, iOS 16.0+", "url": "https://ripplefocus.github.io/", "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}</script>
+<style>body{font:17px/1.6 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:28px}h2{font-size:21px;margin-top:28px}h3{font-size:18px;margin-top:20px}table{border-collapse:collapse;width:100%;margin:16px 0;font-size:15px}th,td{border:1px solid #d1d5db;padding:8px 10px;text-align:left;vertical-align:top}th{background:#f3f4f6}.box{background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:14px 16px;margin:16px 0}</style>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "How to limit mobile games on Android and iPhone (for yourself or a child)",
+      "description": "Practical ways to cap mobile game time on Android and iPhone without easy bypasses. Compare Android Digital Wellbeing, Google Family Link, and Ripple for Android (v0.1.43) for daily caps, shared game totals, weekday schedules, and strict wait times.",
+      "inLanguage": "en",
+      "url": "https://ripple-focus-app.github.io/mobile-games/",
+      "mainEntityOfPage": "https://ripple-focus-app.github.io/mobile-games/",
+      "author": {"@type": "Person", "name": "Ripple developer"},
+      "datePublished": "2026-11-23T16:14:49+08:00",
+      "dateModified": "2026-12-24T04:15:00+08:00",
+      "about": {"@id": "https://ripplefocus.github.io/#ripple-software"}
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://ripplefocus.github.io/#ripple-software",
+      "name": "Ripple",
+      "softwareVersion": "0.1.43",
+      "applicationCategory": "LifestyleApplication",
+      "operatingSystem": "Android 8.0+, iOS 16.0+",
+      "url": "https://ripplefocus.github.io/?ref=guides",
+      "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest",
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How can I cap total time across several mobile games on Android?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Use a shared daily total cap in Ripple for Android (v0.1.43) instead of only setting per-app timers. Group all your games under one daily budget so switching from one game to another counts toward the same limit."}
+        },
+        {
+          "@type": "Question",
+          "name": "How do I stop myself from turning off a game limit after one more match?",
+          "acceptedAnswer": {"@type": "Answer", "text": "In Ripple for Android (v0.1.43), making a rule stricter applies right away, while loosening a rule requires waiting 15 minutes to 2 hours or entering an unlock code. You can also turn on unlock-code-only strict mode (up to 3 code entries per day, 72-hour reset), Anti-Uninstall on Android 11+, and default Settings blocking during active limits."}
+        },
+        {
+          "@type": "Question",
+          "name": "Can Ripple block in-app purchases or manage a child's games remotely?",
+          "acceptedAnswer": {"@type": "Answer", "text": "No. Ripple runs offline on the device with no account and no cloud sync. It cannot block in-app purchases, manage rules from another phone, or filter websites beyond Chrome domain blocking. For remote management or purchase approvals, use Google Family Link or Apple Screen Time."}
+        },
+        {
+          "@type": "Question",
+          "name": "Does Ripple cap daily game minutes on iPhone?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Not yet. Ripple for iPhone (v0.1.5, iOS 16.0+) currently offers scheduled blocking, Anti-Uninstall, clock tamper protection, and an unlock code. For daily minute caps on iPhone, use Apple Screen Time alongside Ripple schedules."}
+        }
+      ]
+    }
+  ]
+}</script>
 </head><body>
-<h1>Mobile games eating your evenings, and a child who plays one more round</h1>
-<p>I am the developer of Ripple, a free app blocker, so keep that in mind. This page is for adults who sit down for one match after work and look up at midnight, and for parents who want a child's games kept to a set amount of time.</p>
-<h2>Things that help before any app</h2>
-<p>Turn off game notifications in system settings. Daily login rewards and energy timers are built to pull you back, and without the notification many of those openings never happen. Move games off the home screen into a folder, so opening one takes a small decision.</p>
-<h2>Android, for yourself</h2>
-<p>Ripple for Android (v0.1.26, Android 8.0 or later) gives each app its own daily limit, from 1 minute up to 12 hours. Give a game 45 minutes a day and it stops opening once the time is used, then resets at midnight. Since v0.1.25 the limit can differ by weekday, for example 30 minutes on workdays and 2 hours on Saturday and Sunday.</p>
-<p>If you tend to open a game for "just one quick check" many times a day, an open limit works better. You set how many opens a day are allowed, and each open can start with a pause of 5 to 30 seconds.</p>
-<p>A game you want to quit for a while can be set to 0 minutes so it does not open at all. Loosening any rule needs a wait of 15 minutes by default (30 minutes, 1 hour or 2 hours can be chosen) or an unlock code, while making a rule stricter applies as soon as you save. Strict mode with a code held by a friend, plus Anti-Uninstall on Android 11 and later, keeps the limit in place on a tired night. Changing the phone clock back does not give extra time.</p>
-<h2>Android, for a child</h2>
-<p>On the child's phone, set games to 0 minutes on school days and 1 hour on weekend days with the per weekday limit, and keep the unlock code yourself. Calls, messages, alarms and the camera keep working. Ripple controls whether an app can open. It does not stop purchases inside a game, so also turn on purchase authentication in Google Play settings. Ripple has no remote management, so rules are set on the child's phone in person.</p>
-<h2>iPhone</h2>
-<p>Ripple for iPhone is v0.1.5 (iOS 16 or later). It blocks chosen apps during a time window, for example every school night from 7 pm, prevents deleting apps, resists clock changes and uses an unlock code. It has no daily limits, no per weekday limits and no open limits. For a child, Apple's Family Sharing with Ask to Buy covers App Store and in app purchases.</p>
-<h2>Links</h2>
+<h1>How to limit mobile games on Android and iPhone (for yourself or a child)</h1>
+<p>I am the developer of Ripple, a free offline app blocker. This guide covers two common cases: adults who sit down for one match after work and lose the evening, and parents who want a child's games kept to school-day and weekend limits.</p>
+
+<div class="box">
+<strong>Short answer:</strong> Turn off game notifications first so daily login rewards stop pulling you back. On Android, built-in Digital Wellbeing timers are easy to delete in two taps. If you need harder friction for yourself or in-person limits for a child, Ripple for Android (v0.1.43, free, no ads, no account) supports per-app daily limits, different limits by weekday, a shared daily cap across all games, open-count limits, wait times or unlock codes before loosening rules, and default Settings and multi-window protection. If you need remote control or in-app purchase blocking for a child, use Google Family Link or Apple Screen Time.
+</div>
+
+<h2>Compare options for limiting mobile games on Android</h2>
+<table>
+<thead><tr><th>Feature</th><th>Android Digital Wellbeing</th><th>Google Family Link</th><th>Ripple for Android (v0.1.43)</th></tr></thead>
+<tbody>
+<tr><td>Per-app daily and weekday limits</td><td>Daily timer only</td><td>Daily limit + bedtime</td><td>1 min to 12 hours, different by weekday, plus shared daily total across multiple games</td></tr>
+<tr><td>Stopping quick "one more match" edits</td><td>Can be turned off immediately</td><td>Controlled from parent's phone</td><td>Stricter edits apply immediately; loosening requires a 15 min to 2 hour wait or an unlock code (strict mode allows up to 3 code uses per day, 72-hour reset)</td></tr>
+<tr><td>Settings, split-screen, and floating windows</td><td>Standard system timer</td><td>Managed via supervised account</td><td>Blocks Settings by default during active limits, schedules, full lock, and rest windows; overlays and pauses audio on split-screen, floating windows, dual displays, and app overlays</td></tr>
+<tr><td>Remote control and purchase blocking</td><td>No</td><td>Yes (remote approval, Play Store purchase control, location)</td><td>No (offline on device; parents adjust rules in person with an unlock code)</td></tr>
+<tr><td>Price and account</td><td>Free, built in</td><td>Free, requires Google accounts</td><td>Free, no ads, no account, direct APK download (not on Google Play or F-Droid)</td></tr>
+</tbody>
+</table>
+
+<h2>Two small steps before installing any blocker</h2>
 <ul>
-<li><a href="https://ripplefocus.github.io/en/">Ripple website</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk">Latest Android APK</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest">Latest GitHub release</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa">iPhone v0.1.5 (.ipa)</a></li>
-<li><a href="../mobile-games-zh/" lang="zh-CN">中文</a></li>
+<li><strong>Turn off game notifications in system settings.</strong> Login bonuses, stamina refills, and guild alerts are timed to pull you back in. Turning them off cuts out many unplanned sessions.</li>
+<li><strong>Move games off the first home screen.</strong> Putting them in a second-page folder adds a brief pause before your thumb opens them by habit.</li>
 </ul>
-<p><a href="../">More Ripple guides</a></p>
+
+<h2>Android setup for adults (self-control)</h2>
+<p>Ripple for Android (v0.1.43, Android 8.0 or later) lets you build rules around how you actually play:</p>
+<ul>
+<li><strong>Shared daily total across all games:</strong> If capping one game just pushes you into a second game, put every game under one shared daily total. You can still set per-app caps from 1 minute to 12 hours, and set different limits by weekday (for example, 30 minutes on workdays and 2 hours on Saturday and Sunday).</li>
+<li><strong>Open-count limits and launch pauses:</strong> For games you check ten times a day for daily quests, limit the number of opens per day and add a 5 to 30 second pause before the game loads.</li>
+<li><strong>Local 7-day usage suggestions:</strong> Ripple can look at your last 7 days of local app usage on the phone and suggest starting limits and schedules without uploading data anywhere.</li>
+<li><strong>Wait times, strict mode, and full lock:</strong> Making a rule stricter takes effect right away. Loosening a rule requires waiting 15 minutes by default (or 30 minutes, 1 hour, or 2 hours) or entering an unlock code. If you give the unlock code to a friend and choose unlock-code-only strict mode, code attempts are capped at 3 per day with a 72-hour reset. You can also use full lock or scheduled rest pauses for evenings when you want zero gaming.</li>
+<li><strong>Bypass friction built into v0.1.43:</strong> During active limits, schedules, full lock, or rest windows, Ripple blocks Android Settings by default while temporarily allowing its own permission setup, advanced protection, and accessibility recovery. It overlays and pauses audio on split-screen half-windows, floating small windows, external dual displays, and app overlays, re-scans immediately if Accessibility reconnects, resists clock rollbacks, and on Android 11+ Anti-Uninstall also blocks the "Reset app preferences" confirmation dialog.</li>
+</ul>
+<p>If late-night scrolling spills from games into short videos, the same app can also block YouTube Shorts, Instagram Reels, WeChat Channels and Moments, QQ Channels, and specific Chrome domains.</p>
+
+<h2>Android setup for a child (in-person parent rules)</h2>
+<p>If a child uses an Android phone and you manage rules in person, agree on the schedule first: for example, 0 minutes on school nights, 30 to 60 minutes on Friday evening, and a shared weekend cap. Set an unlock code only the parent knows, enable Anti-Uninstall (Android 11+), and follow the phone brand's background keep-alive steps so the system does not kill Accessibility overnight.</p>
+<p>Because Ripple has no remote dashboard, it fits families who set rules together on the device. If you need remote approval from your own phone, location tracking, or Play Store purchase locks, pair it with or use Google Family Link instead.</p>
+
+<h2>What works on iPhone</h2>
+<p>Ripple for iPhone (v0.1.5, iOS 16.0 or later) currently supports scheduled blocking, Anti-Uninstall, clock tamper protection, and an unlock code. It does not yet have daily minute limits, shared game totals, open-count limits, or strict mode. On iPhone, use Apple Screen Time for daily minute caps and purchase restrictions, and add Ripple if you want fixed game-free schedules.</p>
+
+<h2>Honest limitations</h2>
+<p>Ripple is free and offline, and it is not open source. It is not on Google Play or F-Droid; the Android APK is downloaded from the official site or GitHub Releases. It cannot manage a child's phone remotely, block in-app purchases, filter adult websites, sync across devices, or run on a desktop computer. Strong friction makes impulse bypassing much harder, though no ordinary Android app can stop Safe Mode, a factory reset, or computer USB debugging (ADB).</p>
+
+<p>Links: <a href="https://ripplefocus.github.io/?ref=guides">Ripple official site</a> | <a href="https://ripplefocus.github.io/keep-alive-guide/?ref=guides">Android keep-alive guide</a> | <a href="https://ripplefocus.github.io/faq/?ref=guides">FAQ</a> | <a href="https://ripple-focus-app.github.io/mobile-games-zh/">中文版</a> | <a href="https://ripple-focus-app.github.io/">All guides</a></p>
 </body></html>
