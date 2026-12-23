@@ -1,32 +1,139 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>vivo、iQOO 手机的应用限时总被关掉：大人和家长怎么设不容易放松的限制</title>
-<meta name="description" content="vivo、iQOO 手机（OriginOS 和 Funtouch OS）自带的应用限时，拿着手机的人很容易关掉。安卓上怎么设放松要等待或解锁码的限制，大人管自己和家长管孩子分开说，后台设置要注意什么，iPhone 能做到哪些。">
+<title>vivo 和 iQOO 应用限时总被自己关掉：更难随手解除的安卓方案（OriginOS / Funtouch OS）</title>
+<meta name="description" content="vivo 与 iQOO 手机自带应用限时几秒就能在设置里延长或取消。对比系统自带限时、Google Family Link 与涟漪安卓 v0.1.43 的防绕过能力、OriginOS 后台保活设置和诚实局限。">
 <link rel="canonical" href="https://ripple-focus-app.github.io/vivo-app-limits-zh/">
 <link rel="alternate" hreflang="en" href="https://ripple-focus-app.github.io/vivo-app-limits/">
 <link rel="alternate" type="application/atom+xml" title="Ripple guides" href="https://ripple-focus-app.github.io/feed.xml">
-<style>body{font:17px/1.7 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:28px}h2{font-size:21px;margin-top:28px}</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "vivo、iQOO 手机的应用限时总被关掉：大人和家长怎么设不容易放松的限制", "description": "vivo、iQOO 手机（OriginOS 和 Funtouch OS）自带的应用限时，拿着手机的人很容易关掉。安卓上怎么设放松要等待或解锁码的限制，大人管自己和家长管孩子分开说，后台设置要注意什么，iPhone 能做到哪些。", "inLanguage": "zh-CN", "url": "https://ripple-focus-app.github.io/vivo-app-limits-zh/", "mainEntityOfPage": "https://ripple-focus-app.github.io/vivo-app-limits-zh/", "author": {"@type": "Person", "name": "Ripple developer"}, "datePublished": "2026-11-22T03:50:29+08:00", "dateModified": "2026-11-22T03:50:29+08:00", "about": {"@type": "SoftwareApplication", "name": "涟漪 Ripple", "applicationCategory": "LifestyleApplication", "operatingSystem": "Android, iOS 16.0+", "url": "https://ripplefocus.github.io/", "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}</script>
+<style>body{font:17px/1.6 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:28px}h2{font-size:21px;margin-top:28px}h3{font-size:18px;margin-top:20px}table{border-collapse:collapse;width:100%;margin:16px 0;font-size:15px}th,td{border:1px solid #d1d5db;padding:8px 10px;text-align:left;vertical-align:top}th{background:#f3f4f6}.box{background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:14px 16px;margin:16px 0}</style>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "vivo 和 iQOO 应用限时总被自己关掉：更难随手解除的安卓方案（OriginOS / Funtouch OS）",
+      "description": "vivo 与 iQOO 手机自带应用限时几秒就能在设置里延长或取消。对比系统自带限时、Google Family Link 与涟漪安卓 v0.1.43 的防绕过能力、OriginOS 后台保活设置和诚实局限。",
+      "inLanguage": "zh-CN",
+      "url": "https://ripple-focus-app.github.io/vivo-app-limits-zh/",
+      "mainEntityOfPage": "https://ripple-focus-app.github.io/vivo-app-limits-zh/",
+      "author": {"@type": "Person", "name": "Ripple developer"},
+      "datePublished": "2026-11-22T03:50:29+08:00",
+      "dateModified": "2026-12-23T20:15:00+08:00",
+      "about": {
+        "@type": "SoftwareApplication",
+        "name": "涟漪 (Ripple)",
+        "softwareVersion": "0.1.43",
+        "applicationCategory": "LifestyleApplication",
+        "operatingSystem": "Android 8.0+, iOS 16.0+",
+        "url": "https://ripplefocus.github.io/?ref=guides",
+        "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/tag/v0.1.43?ref=guides",
+        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CNY"}
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "为什么 vivo 和 iQOO 自带的应用限时一关就没了？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "OriginOS、Funtouch OS 自带的应用限时对成年人没有等待期，也没有独立的解锁码。时间到了之后，打开系统设置延长或取消限时只需要几秒。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "涟漪在 vivo 手机上会拦截系统设置吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "会的。安卓 v0.1.43 在受限、定时、完全锁定和休息期间默认拦截系统设置，同时保留涟漪权限引导、高级保护和无障碍恢复时的临时放行，也可以在应用选择列表里手动放行设置或单独设限额。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "OriginOS 和 Funtouch OS 的悬浮小窗、分屏能拦住吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以。安卓 v0.1.43 会对分屏半窗、悬浮小窗、外接双屏和受限应用自带悬浮层加遮罩并暂停音频，无障碍服务重连后也会立刻补扫窗口。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "vivo 手机上要开哪些后台设置才能避免涟漪被清理？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "在应用设置里允许涟漪自启动、允许后台高耗电（电池不限制），在最近任务页把涟漪加锁，并保持无障碍权限开启。系统升级后建议再检查一次。"
+          }
+        }
+      ]
+    }
+  ]
+}</script>
 </head><body>
-<h1>vivo、iQOO 手机的应用限时总被关掉怎么办</h1>
-<p>我是涟漪（Ripple）的开发者，先说明一下。之前有 vivo 用户给我反馈过拦截问题，这篇把我知道的情况整理在一起。适合用 OriginOS 或 Funtouch OS 的人，一种是想管住自己，一种是把这类手机给孩子用的家长。</p>
-<h2>手机自带的功能</h2>
-<p>vivo 和 iQOO 的设置里有屏幕使用时间类的功能，能看每个应用用了多久，也能给应用设使用时长。自带的限制对你有用的话，继续用就好。</p>
-<p>常听到的问题是限制很容易绕开。时间到了可以再要一点时间，也可以去设置里关掉。对手机熟的孩子很多也会。</p>
-<h2>手机是你自己的</h2>
-<p>涟漪安卓版（v0.1.22，安卓 8.0 及以上）可以给每个应用设每日时长、按时段屏蔽、限制一天打开几次，也能一键专注锁机。把规则改严马上生效。放宽规则默认要等 15 分钟，等待时间可以改成 30 分钟、1 小时或 2 小时，输入解锁码也能放宽。如果你知道自己会把等待硬等完，就把解锁码交给信得过的人，再打开「只能用解锁码」。每日时长设成 0 分钟，这个应用一整天都打不开。</p>
-<h2>手机是孩子的</h2>
-<p>在孩子手机上设好规则，解锁码家长自己留着。打开「只能用解锁码」后，每天最多成功用 3 次，安卓 11 及以上会同时开启防卸载。改手机时间不会让等待提前结束。忘了解锁码可以申请，72 小时后解除。</p>
-<p>涟漪没有远程管理，所有设置都要拿着孩子的手机当面设。</p>
-<h2>OriginOS 和 Funtouch OS 上要检查的设置</h2>
-<p>vivo 对后台应用管得比较严。在应用设置里找到涟漪，允许自启动，允许后台高耗电，省电模式里不要限制它。不同系统版本菜单名字会有差别。涟漪还需要无障碍权限，这个权限被关掉就不再拦截，隔一段时间看一眼，系统升级后尤其要看。</p>
-<p>涟漪没有上架 vivo 应用商店，从官网下载安装包安装，手机会提示允许安装来源。</p>
-<h2>iPhone</h2>
-<p>涟漪 iPhone 版是 v0.1.5（iOS 16 及以上），可以按时段屏蔽选中的应用、防止删除应用、防改时间，用解锁码解除。没有每日时长、0 分钟、「只能用解锁码」和打开次数上限。每日时长可以用苹果自带的屏幕使用时间，密码自己保管。</p>
-<h2>链接</h2>
+<h1>vivo 和 iQOO 手机上的应用限时，为什么总被自己关掉</h1>
+<p>我是免费自律应用<a href="https://ripplefocus.github.io/?ref=guides">涟漪（Ripple）</a>的开发者，阅读时请留意这一背景。这篇内容面向使用 vivo 或 iQOO（OriginOS / Funtouch OS）想管住自己刷手机的成年人，也面向需要给孩子当面设规则的家长。</p>
+
+<div class="box">
+<strong>简短回答：</strong>vivo 系统自带的应用限时对手机持有人没有强制等待期，也没有独立解锁码，到点后进设置几秒就能关掉。如果你需要更难一时冲动解除的限制，涟漪安卓版（v0.1.43，免费、无广告、免注册）改严立刻生效，放宽需要等待 15 分钟到 2 小时或输入解锁码，锁定期间默认拦截系统设置和悬浮小窗，并提供防卸载保护。
+</div>
+
+<h2>vivo 和 iQOO 上常见方案对比</h2>
+<table>
+<thead><tr><th>方案</th><th>解除或放宽门槛</th><th>系统设置与小窗防绕过</th><th>适合人群与取舍</th></tr></thead>
+<tbody>
+<tr><td><strong>系统自带屏幕使用时间 / 应用限时</strong></td><td>成年人自己使用时无门槛，进设置即可延长或删除</td><td>不拦系统设置，也不拦小窗绕过</td><td>适合只需要轻提醒的人，防不住一时冲动手动关掉</td></tr>
+<tr><td><strong>Google Family Link</strong></td><td>由家长在另一台设备上管理</td><td>依赖受监管的儿童 Google 账号</td><td>适合海外版机型且需要家长远程管理的情况；需要 Google 账号，不适合成年人自律</td></tr>
+<tr><td><strong>涟漪安卓版（v0.1.43）</strong></td><td>等待 15 分钟至 2 小时、解锁码，或严格模式（仅解锁码，每日最多 3 次，忘码 72 小时重置）</td><td>锁定期间默认拦截系统设置；分屏半窗、悬浮小窗、外接双屏与应用自带悬浮层加遮罩并暂停音频</td><td>免费、无广告、纯本地运行。需从官网或 GitHub 下载安装包（未上架 vivo 应用商店或 Google Play），无远程家长管理</td></tr>
+</tbody>
+</table>
+
+<h2>涟漪安卓 v0.1.43 的核心功能</h2>
 <ul>
-<li><a href="https://ripplefocus.github.io/">涟漪官网</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk">安卓最新安装包</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest">GitHub 最新版本</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa">iPhone v0.1.5（.ipa）</a></li>
-<li><a href="../vivo-app-limits/" lang="en">English</a></li>
+<li><strong>近 7 天本地用量与建议：</strong>「自律 APP」页可根据近 7 天使用习惯自动推荐每日限额与自律时段，在本机直接计算，不上传，且只收紧不放松现有规则。</li>
+<li><strong>多种限制方式：</strong>支持单应用每日时长（含 0 分钟全天禁开）、共用每日总时长、每日打开次数上限、按时段锁定、定时暂停和一键完全锁定。</li>
+<li><strong>改严立刻生效，放宽有门槛：</strong>调严规则马上生效；放宽规则默认等待 15 分钟（可选 30 分钟、1 小时或 2 小时）或输入解锁码。开启严格模式后只能用解锁码（每天最多成功用 3 次，忘码申请后需等 72 小时解除）。</li>
+<li><strong>系统设置与小窗拦截：</strong>在受限、定时、完全锁定和整机休息期间默认拦截系统设置，同时保留涟漪发起的权限引导、高级保护和无障碍恢复临时放行。分屏半窗、OriginOS 悬浮小窗、外接双屏和受限应用自带悬浮层都会加遮罩并暂停音频，无障碍重连后立刻补扫窗口。</li>
+<li><strong>防卸载与防改时间：</strong>通过设备管理器拦截卸载流程，并拦截设置和权限管理页里的「重置应用偏好设置 / 恢复默认设置」确认框；手动改系统时间不会让等待或锁定提前结束。</li>
+<li><strong>短视频与浏览器域名拦截：</strong>支持拦截 Instagram Reels、YouTube Shorts、微信视频号、朋友圈、QQ 频道以及 Chrome 指定域名。</li>
 </ul>
-<p><a href="../">更多涟漪指南</a></p>
+
+<h2>自己用与给孩子用的区别</h2>
+<p><strong>手机是自己的：</strong>建议先用 15 分钟或 30 分钟等待期，给自己留出冷静时间。如果明知等完还是会放宽，可以开启严格模式，把解锁码交给信任的人保管。</p>
+<p><strong>手机是孩子的：</strong>家长拿着孩子手机当面设好规则，解锁码自己保管。开启严格模式后（安卓 11 及以上会同时开启防卸载），每天最多用 3 次解锁码。涟漪没有远程管理功能，所有调整都需要在孩子手机上当面操作。</p>
+
+<h2>OriginOS 和 Funtouch OS 后台保活检查</h2>
+<p>vivo 和 iQOO 对后台进程清理较严，安装后建议逐项确认（不同系统版本菜单名略有差异）：</p>
+<ul>
+<li>在应用设置里允许涟漪<strong>自启动</strong>。</li>
+<li>允许<strong>后台高耗电</strong>（或将电池管理设为不限制）。</li>
+<li>在最近任务列表里把涟漪<strong>加锁</strong>，减少一键清理误杀。</li>
+<li>保持<strong>无障碍权限</strong>开启，系统更新后建议再看一眼。</li>
+</ul>
+
+<h2>诚实局限说明</h2>
+<ul>
+<li><strong>无法保证绝对绕不过：</strong>常规安卓应用拦截工具做不到「无法绕过」。进入系统安全模式、恢复出厂设置或连接电脑用 ADB 卸载仍可移除涟漪。</li>
+<li><strong>安装渠道：</strong>目前未上架 Google Play、vivo 应用商店或 F-Droid，需从官网或 GitHub Releases 下载安装包（可配合 Obtainium 自动更新）。目前为非开源软件。</li>
+<li><strong>没有的功能：</strong>没有远程家长管理、云同步、定位、截屏监控、成人内容过滤、应用内购买拦截，也没有桌面端。</li>
+</ul>
+
+<h2>iPhone 版本说明</h2>
+<p>涟漪 iPhone 版是 v0.1.5（iOS 16 及以上），支持按时段屏蔽选中的应用、防止删除应用、防改时间，用解锁码解除。没有每日时长、0 分钟、严格模式和打开次数上限。每日时长可以用苹果自带的屏幕使用时间，密码自己保管。</p>
+
+<h2>常见问题</h2>
+<h3>为什么 vivo 和 iQOO 自带的应用限时一关就没了？</h3>
+<p>OriginOS 和 Funtouch OS 自带限时对成年人没有等待期，也没有独立的解锁码，时间到了进设置延长或删掉只需要几秒。</p>
+<h3>涟漪在 vivo 手机上会拦系统设置吗？</h3>
+<p>会的。v0.1.43 在受限、定时、完全锁定和休息期间默认拦截系统设置，同时保留涟漪权限引导、高级保护和无障碍恢复时的临时放行，也可以在应用列表里手动调整设置权限。</p>
+<h3>OriginOS 的悬浮小窗和分屏能拦住吗？</h3>
+<p>可以。v0.1.43 会对分屏半窗、悬浮小窗、外接双屏和受限应用自带悬浮层加遮罩并暂停音频。</p>
+<h3>涟漪收费吗？</h3>
+<p>免费，无广告，不需要注册账号。可以从官网或 GitHub Releases 下载安卓安装包。</p>
+
+<h2>获取涟漪</h2>
+<ul>
+<li><a href="https://ripplefocus.github.io/?ref=guides">涟漪官网</a> · <a href="https://ripplefocus.github.io/faq/?ref=guides">完整常见问题</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk?ref=guides">安卓最新安装包</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/tag/v0.1.43?ref=guides">v0.1.43 更新说明</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa?ref=guides">iPhone v0.1.5（.ipa）</a></li>
+<li><a href="../vivo-app-limits/" lang="en">English</a> · <a href="../">更多涟漪指南</a></li>
+</ul>
 </body></html>

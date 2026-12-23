@@ -1,32 +1,139 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>vivo and iQOO app limits that hold: for yourself or a child</title>
-<meta name="description" content="App timers on vivo and iQOO phones (OriginOS and Funtouch OS) can be switched off by whoever holds the phone. How to set Android limits that take a wait or an unlock code to loosen, for adults and for a child, the background settings to check, and what iPhone can do.">
+<title>vivo and iQOO app limits keep getting lifted: stricter Android limits (OriginOS / Funtouch OS)</title>
+<meta name="description" content="Built-in app timers on vivo and iQOO phones (OriginOS and Funtouch OS) can be turned off in seconds. Compare vivo Screen Time, Google Family Link, and Ripple for Android (v0.1.43) for limits backed by a waiting period or unlock code, plus vivo background settings.">
 <link rel="canonical" href="https://ripple-focus-app.github.io/vivo-app-limits/">
 <link rel="alternate" hreflang="zh-CN" href="https://ripple-focus-app.github.io/vivo-app-limits-zh/">
 <link rel="alternate" type="application/atom+xml" title="Ripple guides" href="https://ripple-focus-app.github.io/feed.xml">
-<style>body{font:17px/1.6 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:28px}h2{font-size:21px;margin-top:28px}</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "vivo and iQOO app limits that hold: for yourself or a child", "description": "App timers on vivo and iQOO phones (OriginOS and Funtouch OS) can be switched off by whoever holds the phone. How to set Android limits that take a wait or an unlock code to loosen, for adults and for a child, the background settings to check, and what iPhone can do.", "inLanguage": "en", "url": "https://ripple-focus-app.github.io/vivo-app-limits/", "mainEntityOfPage": "https://ripple-focus-app.github.io/vivo-app-limits/", "author": {"@type": "Person", "name": "Ripple developer"}, "datePublished": "2026-11-22T03:50:29+08:00", "dateModified": "2026-11-22T03:50:29+08:00", "about": {"@type": "SoftwareApplication", "name": "Ripple", "applicationCategory": "LifestyleApplication", "operatingSystem": "Android, iOS 16.0+", "url": "https://ripplefocus.github.io/", "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}</script>
+<style>body{font:17px/1.6 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:28px}h2{font-size:21px;margin-top:28px}h3{font-size:18px;margin-top:20px}table{border-collapse:collapse;width:100%;margin:16px 0;font-size:15px}th,td{border:1px solid #d1d5db;padding:8px 10px;text-align:left;vertical-align:top}th{background:#f3f4f6}.box{background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:14px 16px;margin:16px 0}</style>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "vivo and iQOO app limits keep getting lifted: stricter Android limits (OriginOS / Funtouch OS)",
+      "description": "Built-in app timers on vivo and iQOO phones (OriginOS and Funtouch OS) can be turned off in seconds. Compare vivo Screen Time, Google Family Link, and Ripple for Android (v0.1.43) for limits backed by a waiting period or unlock code, plus vivo background settings.",
+      "inLanguage": "en",
+      "url": "https://ripple-focus-app.github.io/vivo-app-limits/",
+      "mainEntityOfPage": "https://ripple-focus-app.github.io/vivo-app-limits/",
+      "author": {"@type": "Person", "name": "Ripple developer"},
+      "datePublished": "2026-11-22T03:50:29+08:00",
+      "dateModified": "2026-12-23T20:15:00+08:00",
+      "about": {
+        "@type": "SoftwareApplication",
+        "name": "Ripple",
+        "softwareVersion": "0.1.43",
+        "applicationCategory": "LifestyleApplication",
+        "operatingSystem": "Android 8.0+, iOS 16.0+",
+        "url": "https://ripplefocus.github.io/en/?ref=guides",
+        "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/tag/v0.1.43?ref=guides",
+        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why are built-in app timers on vivo and iQOO phones easy to bypass?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Built-in timers in OriginOS, Funtouch OS, and Digital Wellbeing have no mandatory waiting period or separate unlock code for an adult using their own phone. When the timer expires, opening Settings to extend or delete it takes a few seconds."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Ripple block system Settings on vivo and iQOO phones?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. In Android v0.1.43, system Settings is blocked by default during active limits, schedules, Complete Lock, and rest breaks, while keeping temporary access for Ripple permission setup, Advanced Protection, and Accessibility recovery. You can also allow Settings or set a daily limit for it in the app list."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can Ripple stop OriginOS and Funtouch OS small windows and split-screen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Android v0.1.43 covers blocked apps opened in split-screen half-windows, floating small windows, external dual screens, and restricted apps' own overlay windows, and pauses their audio. It also rechecks open windows right after Accessibility reconnects."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which OriginOS or Funtouch OS settings keep Ripple running in the background?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Allow Autostart, allow high background power consumption (or set battery usage to unrestricted), lock Ripple in Recents so memory cleanup does not close it, and keep its Accessibility Service enabled. Check these again after system updates."
+          }
+        }
+      ]
+    }
+  ]
+}</script>
 </head><body>
 <h1>App limits on a vivo or iQOO phone that you keep switching off</h1>
-<p>I am the developer of Ripple, a free app blocker, so keep that in mind. A vivo user once reported a blocking problem to me, which is what got me looking at these phones, and this page collects what I know. It is for people on OriginOS or Funtouch OS who want to limit their own use, and for parents who give one of these phones to a child.</p>
-<h2>What the phone already gives you</h2>
-<p>vivo and iQOO phones have screen time settings where you can see how long each app was used and set a limit for it. Global models also have Digital Wellbeing and Google Family Link. If the built in limit works for you, keep using it.</p>
-<p>The usual complaint is that the limit is easy to get around. When time is up you can allow more time or turn the limit off in Settings, and a child who knows the phone can often do the same.</p>
-<h2>If the phone is yours</h2>
-<p>Ripple for Android (v0.1.22, Android 8.0 or later) lets you give each app a daily amount, block apps during set hours, cap how many times a day an app can be opened, and lock into focus with one tap. Making a rule stricter works right away. Loosening one means a wait of 15 minutes by default, which you can change to 30 minutes, 1 hour or 2 hours, or entering an unlock code. If you know you would sit out any wait, give the code to someone you trust and turn on strict mode so that only the code works. A daily amount of 0 minutes keeps an app closed for the whole day.</p>
-<h2>If the phone is your child's</h2>
-<p>Set the rules on the child's phone and keep the unlock code to yourself. In strict mode only the code loosens a rule, at most 3 successful uses a day, and on Android 11 or later Anti-Uninstall turns on as well. Changing the clock does not shorten a wait. If you lose the code, you can request a reset and it is lifted after 72 hours.</p>
-<p>Ripple has no remote control, so you set everything on the child's phone in person. If you need to change limits from your own phone, Family Link does that and Ripple does not.</p>
-<h2>Settings to check on OriginOS and Funtouch OS</h2>
-<p>vivo phones are strict about apps running in the background. In the settings for Ripple, allow it to start on its own and allow high background power use, and keep it out of battery saving. Menu names change between system versions. Ripple also needs the accessibility permission. If that permission gets switched off, blocking stops, so check it once in a while, especially after a system update.</p>
-<p>Ripple is not on Google Play or the vivo app store. You install it from the APK on its website, and the phone will ask you to allow installs from that source.</p>
-<h2>On iPhone</h2>
-<p>Ripple for iPhone is v0.1.5 (iOS 16 or later). It blocks chosen apps during set hours, stops apps from being deleted, guards against clock changes and uses an unlock code. It has no daily amounts, no 0 minute limit, no strict mode and no open count limit. For daily amounts on iPhone, Apple's Screen Time with a passcode only you know is the way to go.</p>
-<h2>Links</h2>
+<p>I am the developer of <a href="https://ripplefocus.github.io/en/?ref=guides">Ripple</a>, a free app blocker, so keep that in mind. This guide is for people on vivo or iQOO phones (OriginOS and Funtouch OS) who want app limits they cannot cancel on impulse, and for parents setting up one of these phones for a child in person.</p>
+
+<div class="box">
+<strong>Short answer:</strong> vivo's built-in screen time timers have no waiting period or separate unlock code for an adult user, so you can raise or delete a limit in seconds. If you need friction that holds, Ripple for Android (v0.1.43, free, no ads, no account) lets tightening take effect immediately while loosening requires a 15-minute to 2-hour wait or an unlock code, blocks system Settings and floating small windows during locks, and adds uninstall protection.
+</div>
+
+<h2>Compare your options on vivo and iQOO</h2>
+<table>
+<thead><tr><th>Option</th><th>Loosening friction</th><th>Settings &amp; window bypass protection</th><th>Best fit &amp; trade-offs</th></tr></thead>
+<tbody>
+<tr><td><strong>vivo Screen Time / Digital Wellbeing</strong></td><td>None for an adult owner; delete or extend in Settings right away</td><td>Does not block Settings or small-window workarounds</td><td>Good if a gentle reminder is enough; weak against impulse overrides</td></tr>
+<tr><td><strong>Google Family Link</strong></td><td>Parent controls from a separate device</td><td>Managed through a supervised child Google account</td><td>Best if you need remote parent management on a global ROM; requires Google accounts and does not fit adult self-control</td></tr>
+<tr><td><strong>Ripple for Android (v0.1.43)</strong></td><td>15 min to 2 h wait, unlock code, or Strict Mode (code only, max 3 uses/day, 72 h reset)</td><td>Blocks Settings by default during locks; covers split-screen halves, floating small windows, external dual screens, and app overlays with audio pause</td><td>Free, no ads, local only. Sideloaded APK (not on Google Play or vivo App Store); no remote parent control</td></tr>
+</tbody>
+</table>
+
+<h2>What Ripple for Android (v0.1.43) adds</h2>
 <ul>
-<li><a href="https://ripplefocus.github.io/en/">Ripple website</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk">Latest Android APK</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest">Latest release on GitHub</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa">iPhone v0.1.5 (.ipa)</a></li>
-<li><a href="../vivo-app-limits-zh/" lang="zh-CN">中文版</a></li>
+<li><strong>Local 7-day usage suggestions:</strong> The Limits tab can suggest daily limits and focus schedules from your past 7 days of usage. Calculations stay on the phone and never loosen existing rules.</li>
+<li><strong>Daily limits, schedules, and Complete Lock:</strong> Set per-app daily limits (including 0 minutes), shared daily totals, open-count caps, scheduled blocks, timed pauses, or one-tap Complete Lock.</li>
+<li><strong>Friction against impulse changes:</strong> Making a rule stricter applies right away. Loosening it requires a wait (15 minutes by default, up to 2 hours) or an unlock code. In Strict Mode, only the unlock code works (up to 3 successful uses per day; forgotten codes take 72 hours to reset).</li>
+<li><strong>System Settings and window protection:</strong> During active limits, schedules, Complete Lock, or whole-phone rest breaks, v0.1.43 blocks system Settings by default while keeping temporary access for Ripple permission setup, Advanced Protection, and Accessibility recovery. Split-screen half-windows, floating small windows, external dual screens, and restricted apps' own overlay windows are covered with audio paused, and windows are rechecked right after Accessibility reconnects.</li>
+<li><strong>Anti-Uninstall and anti-time-change:</strong> Device Administrator protection blocks uninstall prompts and the Reset app preferences / Restore defaults confirmation dialog in Settings. Changing the system clock does not end a wait or lock early.</li>
+<li><strong>Short-video and browser domain blocking:</strong> Supports blocking Instagram Reels, YouTube Shorts, WeChat Channels and Moments, QQ Channels, and selected domains in Chrome.</li>
 </ul>
-<p><a href="../">More Ripple guides</a></p>
+
+<h2>For your own phone vs. a child's phone</h2>
+<p><strong>If the phone is yours:</strong> Start with a 15-minute or 30-minute wait for loosening rules so you have time to cool off. If you know you will wait out a timer, turn on Strict Mode and let someone you trust keep the unlock code.</p>
+<p><strong>If the phone is your child's:</strong> Set up the rules directly on the child's phone and keep the unlock code yourself. Turn on Strict Mode (which also enables uninstall protection on Android 11 and later). Ripple has no remote management, so every rule change happens in person on the device.</p>
+
+<h2>OriginOS and Funtouch OS settings to check</h2>
+<p>vivo and iQOO phones restrict background apps aggressively. After installing Ripple, check these items in system Settings (exact menu names vary by OriginOS and Funtouch OS version):</p>
+<ul>
+<li>Allow <strong>Autostart</strong> for Ripple.</li>
+<li>Allow <strong>high background power consumption</strong> (or set battery optimization to unrestricted).</li>
+<li>Lock Ripple in the <strong>Recents</strong> app switcher so memory cleanup does not close it.</li>
+<li>Keep Ripple's <strong>Accessibility Service</strong> turned on, and check it again after system updates.</li>
+</ul>
+
+<h2>Honest limitations</h2>
+<ul>
+<li><strong>Hard bypasses still exist:</strong> No standard Android app blocker is completely impossible to bypass. Android Safe Mode, a factory reset, or uninstalling via ADB from a computer can still remove Ripple.</li>
+<li><strong>Distribution:</strong> Ripple is not on Google Play, the vivo App Store, or F-Droid. Install the signed APK from the website or GitHub Releases (and optionally use Obtainium for updates). Ripple is closed-source.</li>
+<li><strong>Features Ripple does not have:</strong> No remote parental management, no cloud sync, no location tracking or screenshot monitoring, no adult content filtering, no in-app purchase blocking, and no desktop version.</li>
+</ul>
+
+<h2>iPhone note</h2>
+<p>Ripple for iPhone is v0.1.5 (iOS 16 or later). It supports scheduled app blocking, preventing app deletion, anti-time-change, and unlocking with a code. It does not have daily time limits, 0-minute limits, Strict Mode, or open-count caps. For daily limits on iPhone, use Apple's built-in Screen Time with a separate passcode.</p>
+
+<h2>Frequently asked questions</h2>
+<h3>Why are built-in app timers on vivo and iQOO phones easy to bypass?</h3>
+<p>Built-in timers in OriginOS, Funtouch OS, and Digital Wellbeing have no waiting period or separate unlock code for an adult user. When time runs out, opening Settings to extend or delete the timer takes a few seconds.</p>
+<h3>Does Ripple block system Settings on vivo and iQOO phones?</h3>
+<p>Yes. During active limits, schedules, Complete Lock, or rest breaks, v0.1.43 blocks system Settings by default while keeping temporary access for Ripple permission setup, Advanced Protection, and Accessibility recovery. You can also adjust Settings access in the app list.</p>
+<h3>Can Ripple stop OriginOS and Funtouch OS small windows and split-screen?</h3>
+<p>Yes. v0.1.43 covers blocked apps opened in split-screen half-windows, floating small windows, external dual screens, and restricted apps' own overlays, and pauses their audio.</p>
+<h3>Is Ripple free?</h3>
+<p>Yes. It is free, has no ads, and needs no account. Download the Android APK from the website or GitHub Releases.</p>
+
+<h2>Get Ripple</h2>
+<ul>
+<li><a href="https://ripplefocus.github.io/en/?ref=guides">Ripple website</a> · <a href="https://ripplefocus.github.io/en/faq/?ref=guides">Full FAQ</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk?ref=guides">Latest Android APK</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/tag/v0.1.43?ref=guides">v0.1.43 release notes</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa?ref=guides">iPhone v0.1.5 (.ipa)</a></li>
+<li><a href="../vivo-app-limits-zh/" lang="zh-CN">中文版</a> · <a href="../">More Ripple guides</a></li>
+</ul>
 </body></html>
