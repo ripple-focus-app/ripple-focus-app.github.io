@@ -1,27 +1,59 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>安卓平板怎么限制 App：孩子看视频的平板和自己睡前躺着刷的平板（附 iPhone 做法）</title>
-<meta name="description" content="平板常常是家里唯一没设规则的设备。涟漪安卓 v0.1.29 能认出联想 Y700 这类平板，时段屏蔽、每日时长、用一会儿歇一会儿和手机上一样生效。家长给孩子的平板和自己睡前用的平板怎么设，iPhone v0.1.5 能做什么。">
+<title>安卓平板免费限制 App 指南：防分屏小窗绕过、防卸载与睡前锁机（涟漪 v0.1.43）</title>
+<meta name="description" content="平板常常是家里唯一没设规则的设备。涟漪安卓 v0.1.43 支持安卓 8.0 及以上平板，支持分屏半窗与悬浮小窗遮罩并暂停音频、外接显示器双屏拦截、受限与锁定期间默认拦系统设置、防卸载拦截重置应用偏好设置，并写明真实限制与 iPhone v0.1.5 差异。">
 <link rel="canonical" href="https://ripple-focus-app.github.io/android-tablet-limits-zh/">
 <link rel="alternate" hreflang="en" href="https://ripple-focus-app.github.io/android-tablet-limits/">
 <link rel="alternate" type="application/atom+xml" title="Ripple guides" href="https://ripple-focus-app.github.io/feed.xml">
-<style>body{font:17px/1.8 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:26px}h2{font-size:20px;margin-top:28px}</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "安卓平板怎么限制 App：孩子看视频的平板和自己睡前躺着刷的平板（附 iPhone 做法）", "description": "平板常常是家里唯一没设规则的设备。涟漪安卓 v0.1.29 能认出联想 Y700 这类平板，时段屏蔽、每日时长、用一会儿歇一会儿和手机上一样生效。家长给孩子的平板和自己睡前用的平板怎么设，iPhone v0.1.5 能做什么。", "inLanguage": "zh-CN", "url": "https://ripple-focus-app.github.io/android-tablet-limits-zh/", "mainEntityOfPage": "https://ripple-focus-app.github.io/android-tablet-limits-zh/", "author": {"@type": "Person", "name": "Ripple developer"}, "datePublished": "2026-11-26T12:10:32+08:00", "dateModified": "2026-11-26T12:10:32+08:00", "about": {"@type": "SoftwareApplication", "name": "涟漪 Ripple", "applicationCategory": "LifestyleApplication", "operatingSystem": "Android, iOS 16.0+", "url": "https://ripplefocus.github.io/", "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}</script>
+<style>body{font:17px/1.8 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:26px}h2{font-size:20px;margin-top:28px}h3{font-size:17px;margin:18px 0 4px}table{border-collapse:collapse;width:100%;font-size:15px;margin:12px 0}th,td{border:1px solid #d5dbe6;padding:6px 8px;text-align:left;vertical-align:top}th{background:#f1f4f9}.ans{background:#f1f6ff;border-left:4px solid #2563eb;padding:10px 14px;margin:14px 0}.upd{color:#5b6475;font-size:14px}</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"安卓平板免费限制 App 指南：防分屏小窗绕过、防卸载与睡前锁机（涟漪 v0.1.43）","description":"平板常常是家里唯一没设规则的设备。涟漪安卓 v0.1.43 支持安卓 8.0 及以上平板，支持分屏半窗与悬浮小窗遮罩并暂停音频、外接显示器双屏拦截、受限与锁定期间默认拦系统设置、防卸载拦截重置应用偏好设置，并写明真实限制与 iPhone v0.1.5 差异。","inLanguage":"zh-CN","url":"https://ripple-focus-app.github.io/android-tablet-limits-zh/","mainEntityOfPage":"https://ripple-focus-app.github.io/android-tablet-limits-zh/","author":{"@type":"Person","name":"Ripple developer"},"datePublished":"2026-11-26T12:10:32+08:00","dateModified":"2026-12-23T08:15:00+08:00","about":{"@type":"SoftwareApplication","name":"涟漪 Ripple","applicationCategory":"LifestyleApplication","operatingSystem":"Android 8.0+, iOS 16.0+","softwareVersion":"0.1.43","url":"https://ripplefocus.github.io/?ref=guides","downloadUrl":"https://github.com/ripplefocus/ripplefocus.github.io/releases/latest","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY"}}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"在安卓平板上用分屏或悬浮小窗能绕过涟漪吗？","acceptedAnswer":{"@type":"Answer","text":"涟漪安卓 v0.1.43 会对分屏半窗和悬浮小窗里的受限 App 盖上遮罩并暂停音频播放，接外接显示器时双屏都会拦截。"}},{"@type":"Question","name":"孩子或自己冲动时去开系统设置关无障碍怎么办？","acceptedAnswer":{"@type":"Answer","text":"涟漪 v0.1.43 在受限、定时屏蔽、完全锁定和休息期间默认拦截系统设置，同时保留涟漪权限引导、高级保护和无障碍恢复时的临时放行。安卓 11 及以上开启防卸载后，还会拦截卸载确认框以及重置应用偏好设置或恢复默认设置的确认框。"}},{"@type":"Question","name":"涟漪支持家长在自己手机上远程管孩子的平板吗？","acceptedAnswer":{"@type":"Answer","text":"不支持。涟漪完全离线运行，不注册账号，没有云同步和远程管理，所有时段、限额和解锁码都在平板本机上设置。"}},{"@type":"Question","name":"哪些情况涟漪管不了？","acceptedAnswer":{"@type":"Answer","text":"进入安卓安全模式、恢复出厂设置、用电脑通过 USB 调试卸载，都超出普通 App 能管的范围。涟漪能做到一时冲动很难绕过，不能宣称绝对无法绕过。"}},{"@type":"Question","name":"iPhone 版能做什么？","acceptedAnswer":{"@type":"Answer","text":"涟漪 iPhone 版目前是 v0.1.5（需 iOS 16 及以上），只包含按时段屏蔽 App、通过屏幕使用时间防卸载、防改时间和解锁码，没有每日限额、用一会儿歇一会儿和短视频拦截，且目前只在 iPhone 上测试过。"}}]}]}</script>
 </head><body>
-<h1>给安卓平板加上限制</h1>
-<p>先说明，我是涟漪的开发者，涟漪是免费的手机限制 App，没有广告，不用注册。很多家里手机设了规则，平板没人管。孩子拿平板看动画片或者上网课，一看就是几个小时。大人也常把平板带上床，屏幕大，刷视频更舒服。</p>
-<h2>涟漪 v0.1.29 和平板</h2>
-<p>涟漪安卓版支持安卓 8.0 及以上，安卓平板也能装。v0.1.29 之前，联想 Y700 这类平板会被当成手机，页面上写「这台手机」。v0.1.29 按系统信息和整块屏幕的大小来判断，平板会显示成平板。各项限制在平板上和手机上一样。平板判断只在模拟器上验证过，还没在平板真机上试过。</p>
-<h2>孩子用的平板</h2>
-<p>建一个写作业和睡觉的时段，把视频和游戏 App 放进去。给视频 App 设每日时长，每周每天可以设得不一样，比如上学的日子少一点，周六多一点。动画片一看就停不下，可以开「用一会儿，歇一会儿」，连续看 20 分钟就关 10 分钟。解锁码家长拿着，打开严格模式。安卓 11 及以上可以开防卸载，涟漪也能防止改系统时间。涟漪没有远程管理，所有设置都在平板上完成。</p>
-<h2>自己睡前用的平板</h2>
-<p>给视频 App 设一个 23:30 到第二天 07:00 的时段。想留几分钟把一集看完，可以打开提前倒计时，开始屏蔽前几分钟提醒你。半夜想改规则要先等一会儿，默认 15 分钟，也可以选 30 分钟、1 小时、2 小时。</p>
-<h2>iPhone</h2>
-<p>涟漪 iPhone 版是 v0.1.5，需要 iOS 16 及以上。它能在设定的时段屏蔽 App，通过屏幕使用时间禁止删除 App，防改时间，用解锁码。没有每日时长，也没有「用一会儿，歇一会儿」。目前只在 iPhone 上测过。</p>
-<h2>做不到的</h2>
-<p>涟漪只管装了它的这台设备上 App 的使用时间，浏览器里的网页只拦你加进「限制网址」的网站，不按关键词过滤，也不能说防近视。</p>
+<h1>安卓平板免费限制 App：防分屏小窗绕过与睡前锁机</h1>
+<p class="upd">更新于 2026-12-23 · 安卓 v0.1.43 · iPhone v0.1.5 · 开发者声明：我是涟漪的开发者。</p>
+<div class="ans"><strong>简短回答：</strong>涟漪安卓版（v0.1.43，免费、无广告、不用注册、离线运行）支持安卓 8.0 及以上平板，能识别联想 Y700 等尺寸的平板。它对分屏半窗和悬浮小窗里的受限 App 盖遮罩并暂停音频，接外接显示器时双屏拦截，受限和锁定期间默认拦系统设置，安卓 11 及以上支持防卸载并拦截重置应用偏好设置确认框。没有远程管理，规则在平板本机设好。</div>
+
+<p>很多家里手机设了规则，平板没人管。孩子拿平板看动画片或上网课，一看就是几个小时；大人睡前也常把平板带上床刷视频。平板还有个常见问题：不少简单的限制工具拦不住分屏和悬浮小窗，开个小窗视频照样放。</p>
+
+<h2>涟漪安卓 v0.1.43 针对平板的防护</h2>
+<table>
+<thead><tr><th>平板常见绕过点或需求</th><th>涟漪 v0.1.43 的处理</th></tr></thead>
+<tbody>
+<tr><td>分屏半窗和悬浮小窗</td><td>对分屏半窗、悬浮小窗里的受限 App 盖上遮罩并暂停音频播放。</td></tr>
+<tr><td>平板接外接显示器</td><td>在受限 App 所在屏幕弹出拦截页，同时遮住另一块屏幕上的受限 App。</td></tr>
+<tr><td>去系统设置里关掉无障碍</td><td>受限、定时屏蔽、完全锁定和休息期间默认拦截系统设置，同时保留涟漪权限引导、高级保护和无障碍恢复时的临时放行。</td></tr>
+<tr><td>卸载或重置应用偏好设置</td><td>安卓 11 及以上开防卸载后，拦截卸载弹窗及重置应用偏好设置/恢复默认设置确认框，并防改系统时间。</td></tr>
+<tr><td>清理后台后无障碍重连</td><td>无障碍服务重新连上后立即补扫当前前台应用。</td></tr>
+<tr><td>刷短视频与浏览器分心</td><td>支持拦截微信视频号和朋友圈、QQ 频道、Instagram Reels、YouTube Shorts，以及你在 Chrome 里加入的域名。</td></tr>
+<tr><td>拿不准一开始设多少限额</td><td>提供近 7 天本地使用回顾，按本机记录给出限额与时段建议，不上传数据。</td></tr>
+</tbody>
+</table>
+
+<h2>孩子用的平板怎么设</h2>
+<p>建一个写作业和睡前时段，把视频和游戏 App 放进去。给娱乐 App 设每日时长，周一到周日可以分别设定，上学日少一点，周末多一点。打开「用一会儿，歇一会儿」，比如连续看 20 分钟自动休息 10 分钟。解锁码由家长保管，打开严格模式并在安卓 11 及以上开启防卸载。所有设置都在这台平板上完成。</p>
+
+<h2>自己睡前用的平板怎么设</h2>
+<p>把视频和社交 App 放进 23:30 到次日 07:00 的屏蔽时段，或者睡前直接开完全锁定。可以打开提前倒计时，屏蔽前几分钟先提醒。改规则的等待时间保持开启（默认 15 分钟，可选 30 分钟、1 小时或 2 小时），半夜一时冲动很难马上关掉。</p>
+
+<h2>真实限制（做不到的地方）</h2>
+<ul>
+<li><strong>系统级绕过：</strong>进入安卓安全模式、恢复出厂设置、用电脑开 USB 调试卸载，普通 App 都拦不住。涟漪做到的是平时冲动很难绕过。</li>
+<li><strong>安装方式：</strong>未上架 Google Play 或 F-Droid，从涟漪官网或 GitHub Releases 下载 APK 安装。</li>
+<li><strong>无云端与远程功能：</strong>没有家长远程管理、没有跨设备同步、没有桌面端。</li>
+<li><strong>过滤范围：</strong>不做关键词网页过滤、不做成人内容过滤、不拦截应用内购买。</li>
+<li><strong>iPhone v0.1.5 差异：</strong>需 iOS 16 及以上，目前只有按时段屏蔽 App、通过屏幕使用时间防卸载、防改时间和解锁码，没有每日限额、用一会儿歇一会儿和短视频拦截，且只在 iPhone 上测试过。</li>
+</ul>
+
+<h2>常见问题</h2>
+<h3>用分屏或悬浮小窗能继续看视频吗？</h3>
+<p>v0.1.43 会对分屏半窗和悬浮小窗里的受限 App 盖遮罩并暂停音频，开小窗也看不了。</p>
+<h3>平板上怎么避免无障碍服务被系统清掉？</h3>
+<p>把涟漪电池设成不受限制、允许自启动并在最近任务锁定；也可以在 App 内开启高级保护，减少被清后台后失效的概率，详细步骤见保活设置指南。</p>
+<h3>要付费或注册账号吗？</h3>
+<p>不用。安卓 v0.1.43 全部功能免费，无广告，不注册账号，离线运行。</p>
+
 <h2>链接</h2>
 <ul>
-<li><a href="https://ripplefocus.github.io/">涟漪官网</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk">安卓最新版 APK</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest">GitHub 最新发布</a></li>
+<li><a href="https://ripplefocus.github.io/?ref=guides">涟漪官网</a> · <a href="https://ripplefocus.github.io/keep-alive-guide/?ref=guides">保活设置指南</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk">安卓最新版 APK（v0.1.43）</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest">GitHub 最新发布</a></li>
 <li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa">iPhone v0.1.5（.ipa）</a></li>
 <li><a href="../android-tablet-limits/" lang="en">English</a></li>
 </ul>
