@@ -1,33 +1,75 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>OPPO、一加、真我手机的应用限时总被关掉：大人和家长怎么设不容易放松的限制</title>
-<meta name="description" content="OPPO、一加、真我手机（ColorOS 和 realme UI）自带的应用限时，拿着手机的人很容易关掉。安卓上怎么设放松要等待或解锁码的限制，大人管自己和家长管孩子分开说，后台和小窗要注意什么，iPhone 能做到哪些。">
+<meta name="description" content="OPPO、一加、真我手机（ColorOS 和 realme UI）自带的应用限时几秒就能删掉。对比自带限时、Family Link 和涟漪安卓 v0.1.43 的等待/解锁码、系统设置拦截、小窗分屏遮罩、后台保活设置，以及 iPhone v0.1.5 现状。">
 <link rel="canonical" href="https://ripple-focus-app.github.io/oppo-app-limits-zh/">
 <link rel="alternate" hreflang="en" href="https://ripple-focus-app.github.io/oppo-app-limits/">
 <link rel="alternate" type="application/atom+xml" title="Ripple guides" href="https://ripple-focus-app.github.io/feed.xml">
-<style>body{font:17px/1.7 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:28px}h2{font-size:21px;margin-top:28px}</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "OPPO、一加、真我手机的应用限时总被关掉：大人和家长怎么设不容易放松的限制", "description": "OPPO、一加、真我手机（ColorOS 和 realme UI）自带的应用限时，拿着手机的人很容易关掉。安卓上怎么设放松要等待或解锁码的限制，大人管自己和家长管孩子分开说，后台和小窗要注意什么，iPhone 能做到哪些。", "inLanguage": "zh-CN", "url": "https://ripple-focus-app.github.io/oppo-app-limits-zh/", "mainEntityOfPage": "https://ripple-focus-app.github.io/oppo-app-limits-zh/", "author": {"@type": "Person", "name": "Ripple developer"}, "datePublished": "2026-11-22T02:54:27+08:00", "dateModified": "2026-11-22T02:54:27+08:00", "about": {"@type": "SoftwareApplication", "name": "涟漪 Ripple", "applicationCategory": "LifestyleApplication", "operatingSystem": "Android, iOS 16.0+", "url": "https://ripplefocus.github.io/", "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}</script>
+<style>body{font:17px/1.7 system-ui,-apple-system,sans-serif;max-width:760px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:28px;line-height:1.25}h2{font-size:21px;margin-top:30px}h3{font-size:18px;margin-top:20px}.meta{color:#526075;font-size:14px}.box{background:#f5f7fb;border-left:4px solid #2563eb;padding:12px 16px;margin:18px 0}table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px}th,td{border:1px solid #d7dfeb;padding:8px 10px;text-align:left;vertical-align:top}th{background:#f5f7fb}</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"OPPO、一加、真我手机的应用限时总被关掉：大人和家长怎么设不容易放松的限制","description":"OPPO、一加、真我手机（ColorOS 和 realme UI）自带的应用限时几秒就能删掉。对比自带限时、Family Link 和涟漪安卓 v0.1.43 的等待/解锁码、系统设置拦截、小窗分屏遮罩、后台保活设置，以及 iPhone v0.1.5 现状。","inLanguage":"zh-CN","url":"https://ripple-focus-app.github.io/oppo-app-limits-zh/","mainEntityOfPage":"https://ripple-focus-app.github.io/oppo-app-limits-zh/","author":{"@type":"Person","name":"Ripple developer"},"datePublished":"2026-11-22T02:54:27+08:00","dateModified":"2026-12-23T18:20:00+08:00","about":{"@type":"SoftwareApplication","name":"涟漪 Ripple","softwareVersion":"0.1.43","applicationCategory":"LifestyleApplication","operatingSystem":"Android 8.0+, iOS 16.0+","url":"https://ripplefocus.github.io/","downloadUrl":"https://github.com/ripplefocus/ripplefocus.github.io/releases/tag/v0.1.43","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"为什么 OPPO、一加、真我自带的应用限时一关就没了？","acceptedAnswer":{"@type":"Answer","text":"ColorOS 和 realme UI 自带的应用限时对成年人没有等待期，也没有独立的解锁码，时间到了进设置延长或删掉只需要几秒。"}},{"@type":"Question","name":"涟漪在 OPPO、一加、真我上怎么防止随手放松限制？","acceptedAnswer":{"@type":"Answer","text":"涟漪安卓 v0.1.43 把规则改严立刻生效，放宽规则默认要等 15 分钟（短视频类默认 30 分钟，最长可调到 2 小时）或输入解锁码；打开严格模式后只能用解锁码（每天最多成功 3 次），安卓 11 及以上会同时开启防卸载。受限、定时、完全锁定和休息期间默认拦截系统设置，同时保留涟漪权限引导、高级保护和无障碍恢复时的临时放行。"}},{"@type":"Question","name":"OPPO 和真我的悬浮小窗、分屏能拦住吗？","acceptedAnswer":{"@type":"Answer","text":"可以。v0.1.43 会对分屏半窗、悬浮小窗、外接双屏和受限应用自带悬浮层加遮罩并暂停音频，无障碍重连后也会立刻补扫当前窗口。"}},{"@type":"Question","name":"家长能用涟漪远程管理孩子的 OPPO 手机吗？","acceptedAnswer":{"@type":"Answer","text":"不能。涟漪没有远程家长管理，也没有云同步，规则需要在孩子手机上当面设置，由家长保管解锁码。如果需要从家长手机远程改规则，可以考虑 Google Family Link 或系统自带的远程管控方案。"}}]}]}</script>
 </head><body>
 <h1>OPPO、一加、真我手机的应用限时总被关掉怎么办</h1>
-<p>我是涟漪（Ripple）的开发者，先说明一下。我自己的测试机就是 OPPO，所以写了这篇。适合用 ColorOS 或 realme UI 的人，一种是想管住自己，一种是把这类手机给孩子用的家长。</p>
-<h2>手机自带的功能</h2>
-<p>这几个品牌的设置里都有屏幕使用时间，能看每个应用用了多久，也能给应用设限时。自带的限时对你有用的话，继续用就好。</p>
-<p>大家常说的问题是限时很容易撤掉。时间到了可以延长，也可以去设置里关掉。对手机熟的孩子很多也会。</p>
+<p class="meta">涟漪开发者整理。2026 年 12 月 23 日更新，对应涟漪安卓 v0.1.43 与 iPhone v0.1.5。</p>
+
+<div class="box"><strong>简短结论：</strong>OPPO、一加、真我手机（ColorOS 和 realme UI）自带的应用限时没有等待期，拿着手机的人几秒就能删掉。涟漪安卓 v0.1.43（免费、无广告、免账号）要求放宽规则先等或输解锁码，在受限和锁定期默认拦截系统设置，覆盖分屏半窗和悬浮小窗并暂停音频，安卓 11 及以上支持防卸载。</div>
+
+<p>我是涟漪（Ripple）的开发者，先说明一下。这篇面向使用 OPPO、一加或真我手机的两类人：想管住自己的成年人，以及把这类手机给孩子用、需要当面设好规则的家长。</p>
+
+<h2>自带应用限时、Family Link 与涟漪（v0.1.43）对比</h2>
+<table>
+<thead><tr><th>项目</th><th>ColorOS / realme UI 自带限时</th><th>Google Family Link</th><th>涟漪安卓版（v0.1.43）</th></tr></thead>
+<tbody>
+<tr><td>费用与账号</td><td>系统自带，免额外账号</td><td>免费，需 Google 账号</td><td>免费，无广告，不需要账号</td></tr>
+<tr><td>放宽规则门槛</td><td>进设置随时可改可删</td><td>家长手机或家长密码</td><td>等待 15 分钟至 2 小时，或输解锁码；严格模式仅认解锁码（每日最多 3 次）</td></tr>
+<tr><td>系统设置防护</td><td>无</td><td>受家长账号管控</td><td>受限、定时、完全锁定、休息期间默认拦截系统设置，保留涟漪权限引导、高级保护和无障碍恢复临时放行</td></tr>
+<tr><td>分屏与悬浮小窗</td><td>部分场景仍可打开</td><td>视系统而定</td><td>分屏半窗、悬浮小窗、外接双屏和受限应用悬浮层加遮罩并暂停音频，无障碍重连立即补扫</td></tr>
+<tr><td>防卸载</td><td>系统内置</td><td>需家长授权</td><td>安卓 11 及以上支持防卸载，并拦截设置和权限管理页的重置应用偏好设置确认框</td></tr>
+<tr><td>家长远程管理</td><td>无</td><td>支持</td><td>不支持，需在孩子手机上当面设置</td></tr>
+<tr><td>获取方式</td><td>预装</td><td>Google Play</td><td>官网或 GitHub Releases 下载安装包（未上架 Google Play、OPPO 软件商店或 F-Droid）</td></tr>
+</tbody>
+</table>
+
 <h2>手机是你自己的</h2>
-<p>涟漪安卓版（v0.1.22，安卓 8.0 及以上）可以给每个应用设每日时长、按时段屏蔽、限制一天打开几次，也能一键专注锁机。把规则改严马上生效。放宽规则默认要等 15 分钟，等待时间可以改成 30 分钟、1 小时或 2 小时，输入解锁码也能放宽。如果你知道自己会把等待硬等完，就把解锁码交给信得过的人，再打开「只能用解锁码」。每日时长设成 0 分钟，这个应用一整天都打不开。</p>
+<p>涟漪安卓版（v0.1.43，安卓 8.0 及以上）支持单个应用每日时长（设成 0 分钟可全天打不开）、多个应用共用每天总时长、可跨夜的按时段屏蔽、每日打开次数上限、「用一会儿，歇一会儿」休息机制、定时暂停、一键专注锁机以及完全锁定。如果拿不准怎么设，v0.1.43 可以按最近 7 天的使用记录在本机自动推荐每日限额和自律时段，不存文件也不上传，且只收紧不放松现有规则。</p>
+<p>把规则改严立刻生效。放宽规则默认要等 15 分钟（短视频类默认 30 分钟，最长可调到 2 小时），或输入解锁码。如果你知道自己会把等待硬等完，就把解锁码交给信得过的人，再打开严格模式，只认解锁码。涟漪也支持屏蔽微信视频号与朋友圈、QQ 频道、Instagram Reels、YouTube Shorts 以及 Chrome 指定域名。</p>
+
 <h2>手机是孩子的</h2>
-<p>在孩子手机上设好规则，解锁码家长自己留着。打开「只能用解锁码」后，每天最多成功用 3 次，安卓 11 及以上会同时开启防卸载。把手机时间往后调不会让等待提前结束。忘了解锁码可以申请，72 小时后解除。</p>
-<p>涟漪没有远程管理，所有设置都要拿着孩子的手机当面设。</p>
-<h2>ColorOS 和 realme UI 上要检查的设置</h2>
-<p>这两个系统清后台比较勤。在应用设置里找到涟漪，允许自启动和后台运行，耗电管理里不要限制它。不同版本菜单名字会有差别。涟漪还需要无障碍权限，这个权限被关掉就不再拦截，隔一段时间看一眼。</p>
-<p>有一个已知的不足：被拦的应用如果开在小窗里，涟漪只能把它遮住，小窗要自己关掉。孩子可能会发现这一点，家长心里要有数。</p>
-<p>涟漪没有上架 OPPO 软件商店，从官网下载安装包安装。</p>
-<h2>iPhone</h2>
-<p>涟漪 iPhone 版是 v0.1.5（iOS 16 及以上），可以按时段屏蔽选中的应用、防止删除应用、防改时间，用解锁码解除。没有每日时长、0 分钟、「只能用解锁码」和打开次数上限。每日时长可以用苹果自带的屏幕使用时间，密码自己保管。</p>
-<h2>链接</h2>
+<p>在孩子手机上当面设好规则，解锁码由家长自己保管。打开严格模式后，只有解锁码能放宽规则（每天最多成功用 3 次），安卓 11 及以上会同时开启防卸载。把系统时间往后调不会让等待或时段提前结束。忘了解锁码可以提交重置申请，72 小时后解除。</p>
+<p>涟漪没有远程家长管理，也没有云同步、定位、截屏、应用内购买拦截和成人内容过滤。所有规则都需要在孩子手机上当面设好。如果你需要从自己的手机远程改限额，Family Link 能做到，涟漪做不到。</p>
+
+<h2>ColorOS 和 realme UI 上要检查的后台设置</h2>
+<p>OPPO、一加和真我的系统清后台比较勤，装好涟漪后建议顺手检查这几项（不同版本菜单叫法略有差异）：</p>
 <ul>
-<li><a href="https://ripplefocus.github.io/">涟漪官网</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk">安卓最新安装包</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest">GitHub 最新版本</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa">iPhone v0.1.5（.ipa）</a></li>
-<li><a href="../oppo-app-limits/" lang="en">English</a></li>
+<li><strong>自启动与后台运行：</strong>打开涟漪的应用信息页，允许自启动、允许后台运行。</li>
+<li><strong>耗电管理：</strong>把涟漪设为完全允许后台行为或不限制耗电，减少夜间被系统杀后台的可能。</li>
+<li><strong>最近任务加锁：</strong>在多任务卡片里把涟漪下拉或点击右上角加锁，避免一键清理时顺手清掉。</li>
+<li><strong>无障碍权限：</strong>保持涟漪的无障碍服务开启。一旦被系统关掉，拦截会暂停；重新连上后，v0.1.43 会立即补扫当前窗口。</li>
 </ul>
-<p><a href="../">更多涟漪指南</a></p>
+
+<h2>涟漪 v0.1.43 做不到的地方（如实说明）</h2>
+<p>涟漪的目标是让人很难一时冲动绕过，以下边界超出了普通安卓应用的权限范围：</p>
+<ul>
+<li><strong>安全模式、恢复出厂与 ADB 卸载：</strong>这些属于系统底层操作，普通应用无法阻止。</li>
+<li><strong>上架与平台：</strong>涟漪非开源，没有桌面端，目前未上架 Google Play、OPPO 软件商店或 F-Droid。</li>
+</ul>
+
+<h2>iPhone 版本说明</h2>
+<p>涟漪 iPhone 版是 v0.1.5（iOS 16 及以上），支持按时段屏蔽选中的应用、防止删除应用、防改时间，用解锁码解除。没有每日时长、0 分钟、严格模式和打开次数上限。每日时长可以用苹果自带的屏幕使用时间，密码自己保管。</p>
+
+<h2>常见问题</h2>
+<h3>为什么 OPPO、一加、真我自带的应用限时一关就没了？</h3>
+<p>系统自带限时对成年人没有等待期，也没有独立的解锁码，时间到了进设置延长或删掉只需要几秒。</p>
+<h3>涟漪在 OPPO 手机上会拦系统设置吗？</h3>
+<p>会的。v0.1.43 在受限、定时、完全锁定和休息期间默认拦截系统设置，同时保留涟漪权限引导、高级保护和无障碍恢复时的临时放行，也可以在应用列表里手动调整设置权限。</p>
+<h3>OPPO 和真我的悬浮小窗、分屏能拦住吗？</h3>
+<p>可以。v0.1.43 会对分屏半窗、悬浮小窗、外接双屏和受限应用自带悬浮层加遮罩并暂停音频。</p>
+<h3>涟漪收费吗？</h3>
+<p>免费，无广告，不需要注册账号。可以从官网或 GitHub Releases 下载安卓安装包。</p>
+
+<h2>获取涟漪</h2>
+<ul>
+<li><a href="https://ripplefocus.github.io/?ref=guides">涟漪官网</a> · <a href="https://ripplefocus.github.io/faq/?ref=guides">完整常见问题</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk?ref=guides">安卓最新安装包</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/tag/v0.1.43?ref=guides">v0.1.43 更新说明</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa?ref=guides">iPhone v0.1.5（.ipa）</a></li>
+<li><a href="../oppo-app-limits/" lang="en">English</a> · <a href="../">更多涟漪指南</a></li>
+</ul>
 </body></html>
