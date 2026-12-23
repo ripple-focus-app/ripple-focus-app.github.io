@@ -1,28 +1,113 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>A first phone for your child: rules to set on Android and iPhone before you hand it over</title>
-<meta name="description" content="Giving a child a first phone: what to agree on first, and how to set school day, weekend and bedtime limits on Android and iPhone with Ripple, plus what it cannot do.">
+<meta name="description" content="Practical rules to set before giving a child a first Android or iPhone. Compare Google Family Link, built-in Screen Time, and Ripple for Android (v0.1.43) for school-day, weekend and bedtime limits without subscriptions or accounts.">
 <link rel="canonical" href="https://ripple-focus-app.github.io/first-phone/">
 <link rel="alternate" hreflang="zh-CN" href="https://ripple-focus-app.github.io/first-phone-zh/">
 <link rel="alternate" type="application/atom+xml" title="Ripple guides" href="https://ripple-focus-app.github.io/feed.xml">
-<style>body{font:17px/1.6 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:28px}h2{font-size:21px;margin-top:28px}</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "A first phone for your child: rules to set on Android and iPhone before you hand it over", "description": "Giving a child a first phone: what to agree on first, and how to set school day, weekend and bedtime limits on Android and iPhone with Ripple, plus what it cannot do.", "inLanguage": "en", "url": "https://ripple-focus-app.github.io/first-phone/", "mainEntityOfPage": "https://ripple-focus-app.github.io/first-phone/", "author": {"@type": "Person", "name": "Ripple developer"}, "datePublished": "2026-11-23T22:08:24+08:00", "dateModified": "2026-11-23T22:08:24+08:00", "about": {"@type": "SoftwareApplication", "name": "Ripple", "applicationCategory": "LifestyleApplication", "operatingSystem": "Android, iOS 16.0+", "url": "https://ripplefocus.github.io/", "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}</script>
+<style>body{font:17px/1.6 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:28px}h2{font-size:21px;margin-top:28px}h3{font-size:18px;margin-top:20px}table{border-collapse:collapse;width:100%;margin:16px 0;font-size:15px}th,td{border:1px solid #d1d5db;padding:8px 10px;text-align:left;vertical-align:top}th{background:#f3f4f6}.box{background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:14px 16px;margin:16px 0}</style>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "A first phone for your child: rules to set on Android and iPhone before you hand it over",
+      "description": "Practical rules to set before giving a child a first Android or iPhone. Compare Google Family Link, built-in Screen Time, and Ripple for Android (v0.1.43) for school-day, weekend and bedtime limits without subscriptions or accounts.",
+      "inLanguage": "en",
+      "url": "https://ripple-focus-app.github.io/first-phone/",
+      "mainEntityOfPage": "https://ripple-focus-app.github.io/first-phone/",
+      "author": {"@type": "Person", "name": "Ripple developer"},
+      "datePublished": "2026-11-23T22:08:24+08:00",
+      "dateModified": "2026-12-24T02:20:00+08:00",
+      "about": {"@id": "https://ripplefocus.github.io/#ripple-software"}
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://ripplefocus.github.io/#ripple-software",
+      "name": "Ripple",
+      "softwareVersion": "0.1.43",
+      "applicationCategory": "LifestyleApplication",
+      "operatingSystem": "Android 8.0+, iOS 16.0+",
+      "url": "https://ripplefocus.github.io/?ref=guides",
+      "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest",
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What should parents set before handing over a child's first Android phone?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Agree on bedtime charging, school-day game and video limits, and weekend time before day one. Set up daily limits, school-hour and bedtime schedules, and uninstall protection together on the phone so the rules are clear from the start."}
+        },
+        {
+          "@type": "Question",
+          "name": "Can Ripple manage a child's phone remotely from a parent's phone?",
+          "acceptedAnswer": {"@type": "Answer", "text": "No. Ripple runs completely offline on the child's phone with no account and no cloud sync. Parents set or change rules in person using the unlock code. If you need remote approval, location tracking, or purchase control, use Google Family Link or Apple Screen Time instead."}
+        },
+        {
+          "@type": "Question",
+          "name": "How does Ripple stop a child from bypassing limits through Settings or split screen on Android?",
+          "acceptedAnswer": {"@type": "Answer", "text": "In Android v0.1.43, Ripple blocks Android Settings by default during active limits, schedules, full lock, and rest windows while temporarily allowing its own permission setup and accessibility recovery. It also overlays and pauses audio on split-screen half-windows, floating small windows, external dual displays, and app overlays, and blocks the Reset app preferences confirmation dialog when Anti-Uninstall is enabled."}
+        },
+        {
+          "@type": "Question",
+          "name": "Does Ripple work on a child's first iPhone?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Ripple for iPhone (v0.1.5, iOS 16.0+) is more limited than the Android version. It only provides scheduled app blocking, Anti-Uninstall, anti-time-change protection, and an unlock code. For daily app timers or remote parent approval on iPhone, use Apple's built-in Screen Time."}
+        },
+        {
+          "@type": "Question",
+          "name": "Can a tech-savvy child still uninstall Ripple on Android?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Anti-Uninstall (Android 11+) and Device Admin make impulsive removal much harder, and Ripple also blocks force-stop, autostart management pages, and time changes. However, no regular Android app can stop Android Safe Mode, a factory reset, or ADB commands over USB debugging."}
+        }
+      ]
+    }
+  ]
+}</script>
 </head><body>
-<h1>A first phone for your child</h1>
-<p>I am the developer of Ripple, a free app blocker, so keep that in mind. This page is for parents about to give a child a first phone, often at the start of middle school, who want some rules in place on day one. It also has a short part for parents who want to set the same kind of limits on their own phone.</p>
-<h2>Before you hand it over</h2>
-<p>Agree on a few things first and write them down: where the phone charges at night, when it stays in the school bag, and how long games and videos get on school days and at weekends. Rules agreed before the phone arrives are easier to keep than rules added after the first fight. Set up the phone together with your child, so nothing feels hidden.</p>
-<h2>Android, on the child's phone</h2>
-<p>Ripple for Android (v0.1.26, Android 8.0 or later) works on the phone itself. You can give games and short video apps 0 minutes on school days and a set time at weekends, since daily limits can differ by weekday. A school hours schedule and a bedtime schedule block chosen apps in those windows. Blocked websites covers sites opened in the browser (tested mainly in Chrome).</p>
-<p>Loosening a rule needs a wait of 15 minutes by default (30 minutes, 1 hour or 2 hours can be chosen) or the unlock code, which you keep. Strict mode and Anti-Uninstall on Android 11 and later make it harder for a child to remove the limits. Ripple has no remote management and no location or message monitoring, so rules are set in person on the child's phone. If you need to change something, sit down with the phone.</p>
-<h2>Android, for yourself</h2>
-<p>Children copy what they see. If you also want to cut back, set a daily limit or an open limit on your own video apps, with each open starting with a short pause of 5 to 30 seconds. It is easier to ask a child to keep a rule when you have one too.</p>
-<h2>iPhone</h2>
-<p>Ripple for iPhone is v0.1.5 (iOS 16 or later). On a child's iPhone it blocks chosen apps during time windows, such as school hours and bedtime, prevents deleting apps, resists clock changes and uses an unlock code. It has no daily limits, no open limits and no website blocking. Apple's own Screen Time and Family Sharing cover other parts, such as purchase approval.</p>
-<h2>Links</h2>
+<h1>A first phone for your child: rules to set before you hand it over</h1>
+<p>I am the developer of Ripple, a free offline app blocker, so keep that bias in mind. This guide is for parents preparing a child's first phone (often around the start of middle school) who want clear limits working from day one, as well as adults setting the same boundaries on their own phone.</p>
+
+<div class="box">
+<strong>Short answer:</strong> Agree on charging location, school-day limits, and bedtime before the phone arrives. On Android, Google Family Link is the right choice if you need remote management, location tracking, or Play Store purchase approval. If you prefer an offline, account-free blocker set up in person on the phone, Ripple for Android (v0.1.43) handles weekday/weekend daily limits, shared group totals, school and bedtime schedules, short-video feed blocking, and uninstall protection for free.
+</div>
+
+<h2>Before you hand over the phone</h2>
+<p>Write down three basics together before turning the phone on: where it charges overnight (ideally outside the bedroom), when it stays in the school bag, and how many minutes games and videos get on school days versus weekends. Setting rules before day one avoids turning every later adjustment into an argument. Walk through the setup together so nothing feels hidden.</p>
+
+<h2>Comparing options for a child's first phone</h2>
+<table>
+<thead>
+<tr><th>Feature</th><th>Google Family Link (Android)</th><th>Apple Screen Time (iPhone)</th><th>Ripple Android v0.1.43</th></tr>
+</thead>
+<tbody>
+<tr><td>Price and account</td><td>Free, requires Google accounts for parent and child</td><td>Free, uses Apple ID / Family Sharing</td><td>Free, no ads, no account, offline</td></tr>
+<tr><td>Remote management &amp; location</td><td>Yes, from parent's phone</td><td>Yes, via Family Sharing</td><td>No, set and changed in person on the phone</td></tr>
+<tr><td>Weekday vs. weekend limits</td><td>Daily device total and per-app limits</td><td>App Limits and Downtime schedules</td><td>Per-app daily minutes, shared group daily total, open-count limits, different rules by weekday</td></tr>
+<tr><td>Short-video feed blocking</td><td>App-level only</td><td>App-level only</td><td>Blocks Shorts/Reels/short-video feeds inside supported apps while leaving messages usable</td></tr>
+<tr><td>Bypass resistance on Android</td><td>Tied to child Google account (can be removed at age threshold)</td><td>iOS only</td><td>Wait timer (15 min to 2 hr) or unlock code, Strict Mode, Full Lock, Settings block during active limits, split-screen/floating-window overlay</td></tr>
+<tr><td>Store &amp; purchase control</td><td>Play Store app approval and purchase control</td><td>Ask to Buy in App Store</td><td>No Play Store or in-app purchase control</td></tr>
+</tbody>
+</table>
+
+<h2>Setting up a child's first Android phone with Ripple (v0.1.43)</h2>
+<p>Ripple for Android (v0.1.43, Android 8.0 or later) installs directly from the official site or GitHub Releases (it is not on Google Play or F-Droid) and runs completely on the device.</p>
 <ul>
-<li><a href="https://ripplefocus.github.io/en/">Ripple website</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk">Latest Android APK</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest">Latest GitHub release</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa">iPhone v0.1.5 (.ipa)</a></li>
-<li><a href="../first-phone-zh/" lang="zh-CN">中文</a></li>
+<li><strong>School days vs. weekends:</strong> Give games and short-video apps 0 minutes on school days and a fixed allowance on weekends. You can cap a single app's minutes, cap a shared daily total across several apps, or cap how many times an app can be opened.</li>
+<li><strong>Local usage review:</strong> After a few days, check Ripple's local 7-day usage view for suggested daily limits and schedule windows based on actual use.</li>
+<li><strong>School hours, bedtime, and breaks:</strong> Add a school-hours schedule and a bedtime schedule to block chosen apps during those hours, or use timed pause and rest rules to split sessions.</li>
+<li><strong>Short-video feeds and Chrome sites:</strong> Block in-app short-video feeds in supported apps and add distracting domains for Chrome.</li>
+<li><strong>Tightening vs. loosening rules:</strong> Making a rule stricter takes effect immediately. Loosening a rule requires waiting 15 minutes to 2 hours (15 minutes by default) or entering the unlock code that you keep. Strict Mode caps loosening changes (up to 3 times per day with a 72-hour reset), and Full Lock blocks changes until the lock window ends.</li>
+<li><strong>Settings, multi-window, and uninstall protection:</strong> During active limits, schedules, Full Lock, or rest windows, Ripple blocks Android Settings by default while temporarily allowing its own permission setup, Advanced Protection, and Accessibility recovery. It overlays and pauses audio on split-screen half-windows, floating small windows, external dual displays, and app overlays, and re-scans immediately when Accessibility reconnects. On Android 11 and later, Anti-Uninstall and Device Admin help block app removal, force-stop pages, autostart/background-control pages, time changes, and the Reset app preferences confirmation dialog.</li>
 </ul>
-<p><a href="../">More Ripple guides</a></p>
+
+<h2>Setting rules on your own phone too</h2>
+<p>Kids notice whether parents follow similar habits. If you want to cut down your own evening scrolling, set a daily cap or an open-count limit on your own video apps, with a 5 to 30 second pause before each open. Keeping one simple rule on your own phone makes family limits much easier to hold.</p>
+
+<h2>What about a child's first iPhone?</h2>
+<p>Ripple for iPhone (v0.1.5, iOS 16.0 or later) currently supports only scheduled app blocking, Anti-Uninstall, anti-time-change protection, and an unlock code. It does not yet have daily minute caps, short-video feed blocking, or Strict Mode. For a child's first iPhone, Apple's built-in Screen Time with Family Sharing covers daily limits, Downtime, and Ask to Buy, and you can pair it with Ripple only if you specifically want an extra scheduled lock.</p>
+
+<h2>Honest limitations</h2>
+<p>Ripple cannot manage a phone remotely, track location, read messages, approve app installs, block in-app purchases, or filter adult websites. On Android, it makes impulsive bypassing much harder, though no standard app can stop Android Safe Mode, a factory reset, or ADB commands over USB debugging. Always complete your phone brand's background keep-alive steps so the system does not kill the accessibility service overnight.</p>
+
+<p>Links: <a href="https://ripplefocus.github.io/?ref=guides">Ripple official site</a> | <a href="https://ripplefocus.github.io/en/keep-alive-guide/?ref=guides">Android keep-alive guide</a> | <a href="https://ripplefocus.github.io/en/faq/?ref=guides">FAQ</a> | <a href="https://ripple-focus-app.github.io/first-phone-zh/">中文版</a> | <a href="https://ripple-focus-app.github.io/">All Ripple guides</a></p>
 </body></html>
