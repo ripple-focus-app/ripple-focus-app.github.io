@@ -1,28 +1,135 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>App limits reset at midnight: stopping late night scrolling for adults and kids</title>
-<meta name="description" content="Daily app limits usually reset at midnight, so after 12 you get a full allowance again. How to cover the late night hours with an overnight schedule on Android and iPhone, for adults and for a child.">
+<title>App limits reset at midnight on Android and iPhone: how to stop late-night scrolling (adults and kids)</title>
+<meta name="description" content="Daily app limits reset at 00:00 and hand you a fresh allowance when you are most tired. See how to block apps past midnight on Android (Ripple v0.1.43) and iPhone (v0.1.5), with Settings protection, sleep sounds, and honest limits.">
 <link rel="canonical" href="https://ripple-focus-app.github.io/midnight-reset/">
 <link rel="alternate" hreflang="zh-CN" href="https://ripple-focus-app.github.io/midnight-reset-zh/">
 <link rel="alternate" type="application/atom+xml" title="Ripple guides" href="https://ripple-focus-app.github.io/feed.xml">
-<style>body{font:17px/1.6 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:28px}h2{font-size:21px;margin-top:28px}</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "App limits reset at midnight: stopping late night scrolling for adults and kids", "description": "Daily app limits usually reset at midnight, so after 12 you get a full allowance again. How to cover the late night hours with an overnight schedule on Android and iPhone, for adults and for a child.", "inLanguage": "en", "url": "https://ripple-focus-app.github.io/midnight-reset/", "mainEntityOfPage": "https://ripple-focus-app.github.io/midnight-reset/", "author": {"@type": "Person", "name": "Ripple developer"}, "datePublished": "2026-11-22T05:51:44+08:00", "dateModified": "2026-11-22T05:51:44+08:00", "about": {"@type": "SoftwareApplication", "name": "Ripple", "applicationCategory": "LifestyleApplication", "operatingSystem": "Android, iOS 16.0+", "url": "https://ripplefocus.github.io/", "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}</script>
+<style>body{font:17px/1.6 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:28px}h2{font-size:21px;margin-top:28px}h3{font-size:18px;margin-top:20px}table{border-collapse:collapse;width:100%;margin:16px 0;font-size:15px}th,td{border:1px solid #d1d5db;padding:8px 10px;text-align:left;vertical-align:top}th{background:#f3f4f6}.box{background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:14px 16px;margin:16px 0}</style>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "App limits reset at midnight on Android and iPhone: how to stop late-night scrolling (adults and kids)",
+      "description": "Daily app limits reset at 00:00 and hand you a fresh allowance when you are most tired. See how to block apps past midnight on Android (Ripple v0.1.43) and iPhone (v0.1.5), with Settings protection, sleep sounds, and honest limits.",
+      "inLanguage": "en",
+      "url": "https://ripple-focus-app.github.io/midnight-reset/",
+      "mainEntityOfPage": "https://ripple-focus-app.github.io/midnight-reset/",
+      "author": {"@type": "Person", "name": "Ripple developer"},
+      "datePublished": "2026-11-22T05:51:44+08:00",
+      "dateModified": "2026-12-24T16:15:00+08:00",
+      "about": {"@id": "https://ripplefocus.github.io/#ripple-software"}
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://ripplefocus.github.io/#ripple-software",
+      "name": "Ripple",
+      "softwareVersion": "0.1.43",
+      "applicationCategory": "LifestyleApplication",
+      "operatingSystem": "Android 8.0+, iOS 16.0+",
+      "url": "https://ripplefocus.github.io/?ref=guides",
+      "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest",
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why do daily app limits stop working right after midnight?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Daily timers count by calendar day and reset at 00:00. If you finish your quota at 23:30, the phone treats 00:05 as a new day and unlocks a full allowance when you are most tired. Covering late hours requires an overnight schedule that stays active across 00:00 regardless of remaining daily time."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I block apps past midnight on Android without losing alarms or phone calls?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In Ripple for Android (v0.1.43), create an overnight schedule such as 23:00 to 07:00 (repeat days count from the start day) and leave short-video, social, and game apps outside the allowed list. System phone, SMS, alarms, and built-in tools stay usable while blocked apps remain closed past 00:00."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What stops someone from changing the phone clock or opening Settings at 1 am?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ripple for Android v0.1.43 blocks Android Settings by default during restricted, scheduled, Complete Lock, and rest windows (with temporary passes only for Ripple permission setup, Advanced Protection, and Accessibility recovery). It also includes anti-clock-tampering and anti-uninstall protection that blocks uninstall prompts and Reset app preferences / Restore defaults dialogs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can Ripple block apps past midnight on a child's phone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, by setting the overnight schedule directly on the child's Android phone or iPhone and keeping the unlock code with the parent. Ripple has no remote parental dashboard, GPS tracking, or cloud sync, so rules must be configured in person on the device."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can an overnight app blocker on Android be bypassed completely?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No Android app blocker without root or Device Owner mode is impossible to bypass. Ripple makes impulsive midnight overrides much harder through wait times, unlock codes, Strict Mode, Settings blocking, and anti-uninstall, while Android Safe Mode, factory reset, and USB debugging remain outside what a normal app can block."
+          }
+        }
+      ]
+    }
+  ]
+}</script>
 </head><body>
-<h1>Your daily limit ran out, then midnight gave it back</h1>
-<p>I am the developer of Ripple, a free app blocker, so keep that in mind. This page is for people who use up their app limit by 11 pm and keep scrolling after midnight, and for parents who find their child on the phone at 1 am.</p>
-<h2>Why limits are weak after midnight</h2>
-<p>A daily limit counts by calendar day and starts over at 00:00. If you finish today's time at 11 pm, the phone treats 12:05 as a new day with a full allowance. Those late hours are when you are most tired and least likely to stop, so a daily limit is weakest right when you need it.</p>
-<p>The late night is easier to handle with a schedule of its own. From bedtime until the next morning the chosen apps stay closed, no matter how much daily time is left.</p>
-<h2>Android, for yourself</h2>
-<p>Ripple for Android (v0.1.22, Android 8.0 or later) lets a schedule run past midnight, for example 23:00 to 07:00, with repeat days counted from the start day. During it, short video, drama and game apps will not open, and your daytime limits still work as usual. Loosening early needs a 15 minute wait by default, which you can change to 30 minutes, 1 hour or 2 hours, or an unlock code. Overnight schedules show a sleep card on the block screen by default, with rain, ocean, fire or white noise and a slow breathing guide. Long playback with the screen off, incoming calls and unplugging headphones have not been tested on a real phone yet.</p>
-<h2>Android, for a child</h2>
-<p>On the child's phone, set a school night schedule such as 21:30 to 06:30, keep the unlock code yourself and turn on "unlock code only". On Android 11 or later this also turns on uninstall protection, and changing the phone's clock does not end the schedule early. Ripple has no remote management, so you set it up in person on the child's phone. Ripple needs the accessibility permission, so check it is still on after a system update.</p>
-<h2>iPhone</h2>
-<p>Ripple for iPhone is v0.1.5 (iOS 16 or later). It blocks chosen apps on a schedule, prevents deleting apps, resists clock changes and uses an unlock code. It has no daily time limits and no sleep sounds. If the late night is your problem, cover those hours with a Ripple schedule and leave daytime limits to Screen Time with a passcode someone else keeps.</p>
-<h2>Links</h2>
+<h1>App limits reset at midnight: how to stop late-night scrolling on Android and iPhone</h1>
+<p>I am the developer of <a href="https://ripplefocus.github.io/?ref=guides">Ripple</a>, a free app blocker with no ads and no account required, so keep that in mind. This guide is for adults who burn through their daily app limit by 11 pm and keep scrolling at 12:05 am, and for parents who find their child awake on the phone at 1 am.</p>
+
+<div class="box">
+<strong>Short answer:</strong> Daily app timers reset at 00:00 and hand back a full quota right when willpower is lowest. Pair daytime limits with a dedicated overnight schedule (for example 23:00 to 07:00) so chosen apps stay locked across midnight regardless of remaining daily time, and protect the rule with a wait period or unlock code, Settings blocking, and anti-uninstall.
+</div>
+
+<h2>Why daily limits break down at 00:00</h2>
+<p>A calendar-day limit counts from 00:00 to 23:59. When you hit your cap at 23:40, waiting twenty minutes gives you tomorrow's entire allowance. Built-in tools such as Android Digital Wellbeing also let you extend or delete a timer in a few taps inside Settings, which is easy to do when half asleep.</p>
+<p>Handling late-night hours works better when the overnight block is its own rule. From bedtime until morning, distracting apps stay closed even after the daily counter rolls over.</p>
+
+<h2>Midnight loopholes and how Ripple handles them (Android v0.1.43)</h2>
+<table>
+<thead><tr><th>Common midnight loophole</th><th>What happens with a plain daily timer</th><th>How Ripple for Android (v0.1.43) handles it</th></tr></thead>
+<tbody>
+<tr><td>Waiting until 00:01 for a fresh quota</td><td>Counter resets and unlocks a full day of time</td><td>Overnight schedules (for example 23:00 to 07:00, repeat days counted from the start day) keep blocked apps closed across 00:00</td></tr>
+<tr><td>Opening Android Settings to kill the blocker or change time</td><td>Easy to tap Force Stop, turn off Accessibility, or roll the clock forward</td><td>Android Settings is blocked by default during scheduled, restricted, Complete Lock, and rest windows (temporary pass only for Ripple permission setup, Advanced Protection, and Accessibility recovery), plus anti-clock-tampering</td></tr>
+<tr><td>Uninstalling the blocker or resetting app preferences</td><td>Uninstalling or tapping Reset app preferences clears permissions</td><td>Anti-uninstall (Android 11+) blocks uninstall prompts and Reset app preferences / Restore defaults confirmation dialogs</td></tr>
+<tr><td>Opening a blocked app in split-screen or a floating window</td><td>Some blockers miss half-screen or pop-up windows and leave audio playing</td><td>Masks split-screen, floating windows, external displays, and app overlays, and pauses playback audio</td></tr>
+<tr><td>Phone kills the Accessibility service while the screen is off</td><td>Blocker goes quiet overnight until reopened manually</td><td>Keep-alive guide for OEM battery rules plus immediate re-scan when Accessibility reconnects</td></tr>
+<tr><td>Lying awake at 1 am with nothing to do</td><td>Boredom pushes you to unlock the phone</td><td>Optional sleep sounds and slow breathing guide (3, 5, 10, 15, or 30 minute auto-stop) on the schedule and block screens, with no button back to the blocked app</td></tr>
+</tbody>
+</table>
+
+<h2>Android setup for yourself (v0.1.43)</h2>
+<p>Ripple for Android (v0.1.43, Android 8.0 or later) lets schedules cross midnight, such as 23:00 to 07:00 on weeknights and a separate window on weekends. Repeat days are counted from the start day, so a Monday-to-Friday 23:00 to 07:00 rule ends Saturday morning at 07:00.</p>
+<p>During the overnight window, short-video, social, drama, and game apps stay closed while phone calls, SMS, alarms, and built-in system tools remain available. During the day, you can stack a shared daily cap across multiple entertainment apps, open-count limits, wait-before-opening prompts, Instagram Reels and YouTube Shorts feed blocking (leaving messages and normal videos usable), and Chrome domain blocking (up to 100 custom domains). Local 7-day usage stats and limit suggestions run on the phone with no data uploaded.</p>
+<p>Making a rule stricter takes effect right away. Loosening or turning off a rule early requires a waiting period (15 minutes by default, adjustable to 30 minutes, 1 hour, or 2 hours) or an unlock code. If you know you will wait out 15 minutes at 1 am, give the unlock code to a partner, roommate, or family member and turn on Strict Mode (unlock code only, up to 3 changes per day, 72-hour reset), which also turns on anti-uninstall. You can also use one-tap Complete Lock when you want the phone locked down before bed.</p>
+<p>If you cannot fall asleep after the apps lock, the top of the schedule screen and the block screen offer rain, ocean, fireplace, white noise, and a slow breathing guide that stops automatically after 3, 5, 10, 15, or 30 minutes.</p>
+
+<h2>Android setup for a child (in-person setup)</h2>
+<p>Set school-night and weekend overnight schedules directly on the child's Android phone or tablet, leave video, social, and game apps outside the allowed list, and keep the unlock code with yourself. On Android 11 and later, turn on anti-uninstall so the app cannot be removed or stripped of permissions via Reset app preferences.</p>
+<p>Ripple has no remote parental management, remote screen reports, or GPS tracking, so every rule is set on the device in person. On Xiaomi, OPPO, OnePlus, vivo, Huawei, and Honor devices, follow the <a href="https://ripplefocus.github.io/en/keep-alive-guide/?ref=guides">keep-alive guide</a> after enabling Accessibility so overnight battery cleanup does not stop the service.</p>
+
+<h2>iPhone setup (v0.1.5)</h2>
+<p>Ripple for iPhone is currently v0.1.5 (iOS 16.0 or later). It supports scheduled blocking across midnight, anti-uninstall, anti-clock-tampering, and an unlock code.</p>
+<p>iPhone v0.1.5 does not include daily usage timers, open-count limits, Instagram Reels or YouTube Shorts feed blocking, Chrome domain blocking, Complete Lock, or built-in sleep sounds. For adults and parents who only need a clean overnight block on iOS, set the bedtime-to-morning schedule and keep the unlock code somewhere out of reach.</p>
+
+<h2>Honest limits of Ripple</h2>
 <ul>
-<li><a href="https://ripplefocus.github.io/en/">Ripple website</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk">Latest Android APK</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest">Latest GitHub release</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa">iPhone v0.1.5 (.ipa)</a></li>
-<li><a href="../midnight-reset-zh/" lang="zh-CN">中文</a></li>
+<li><strong>Not impossible to bypass:</strong> Ripple raises the friction enough to stop impulsive midnight scrolling, while Android Safe Mode, factory reset, and USB debugging (ADB) remain outside what a normal user-installed app can prevent.</li>
+<li><strong>Distribution:</strong> Ripple is not on Google Play or F-Droid. Android installs come from the <a href="https://ripplefocus.github.io/?ref=guides">official website</a> or <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest">GitHub Releases</a>.</li>
+<li><strong>Scope:</strong> Free, offline, no account, no cloud sync, no desktop app, no remote parental control, no adult-content filter, and no general web filtering beyond up to 100 custom Chrome domains on Android.</li>
 </ul>
-<p><a href="../">More Ripple guides</a></p>
+
+<h2>Related guides</h2>
+<ul>
+<li><a href="https://ripple-focus-app.github.io/sleep-early-promise/">How to stop scrolling in bed until 2am on Android and iPhone</a></li>
+<li><a href="https://ripple-focus-app.github.io/cant-sleep-phone/">How to lock your phone at night so you can't unlock it on Android</a></li>
+<li><a href="https://ripple-focus-app.github.io/app-blocker-cant-be-uninstalled/">App blocker that can't be uninstalled on Android: what actually works</a></li>
+<li><a href="https://ripplefocus.github.io/en/faq/?ref=guides">Ripple official FAQ</a></li>
+</ul>
+<p><a href="https://ripple-focus-app.github.io/">All guides</a> | <a href="https://ripple-focus-app.github.io/midnight-reset-zh/">中文版</a></p>
 </body></html>
