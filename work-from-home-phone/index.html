@@ -1,44 +1,164 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>How to block apps during certain hours on Android (free): work hours, homework time and a daily limit on top</title>
-<meta name="description" content="Free way to make an app usable only at certain hours on Android. Ripple v0.1.40 has per-app Only usable at these times windows that work together with the daily limit, plus block schedules for work hours and homework. No ads, no account. Includes what it cannot do.">
+<meta name="description" content="Free way to block distracting apps during work hours or homework time on Android. Compare Android Focus Mode, Google Family Link, and Ripple v0.1.43 with per-app usable windows, block schedules, shared daily limits, and Settings protection. No ads, no account.">
 <link rel="canonical" href="https://ripple-focus-app.github.io/work-from-home-phone/">
 <link rel="alternate" hreflang="zh-CN" href="https://ripple-focus-app.github.io/work-from-home-phone-zh/">
 <link rel="alternate" type="application/atom+xml" title="Ripple guides" href="https://ripple-focus-app.github.io/feed.xml">
-<style>body{font:17px/1.6 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:28px}h2{font-size:21px;margin-top:28px}</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How to block apps during certain hours on Android (free): work hours, homework time and a daily limit on top", "description": "Free way to make an app usable only at certain hours on Android. Ripple v0.1.40 has per-app Only usable at these times windows that work together with the daily limit, plus block schedules for work hours and homework. No ads, no account. Includes what it cannot do.", "inLanguage": "en", "url": "https://ripple-focus-app.github.io/work-from-home-phone/", "mainEntityOfPage": "https://ripple-focus-app.github.io/work-from-home-phone/", "author": {"@type": "Person", "name": "Ripple developer"}, "datePublished": "2026-11-23T18:20:28+08:00", "dateModified": "2026-12-10T21:30:00+08:00", "about": {"@type": "SoftwareApplication", "name": "Ripple", "applicationCategory": "LifestyleApplication", "operatingSystem": "Android, iOS 16.0+", "url": "https://ripplefocus.github.io/", "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "softwareVersion": "0.1.40 (Android), 0.1.5 (iPhone)"}}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I block apps during certain hours on Android?", "acceptedAnswer": {"@type": "Answer", "text": "Install a blocker that supports time windows. In Ripple for Android v0.1.40, open an app's rule and set Only usable at these times, for example 09:00 to 12:00. Outside the window the app can't be opened. You can also keep a block schedule for work hours or homework time instead."}}, {"@type": "Question", "name": "Can I combine allowed hours with a daily limit?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. In Ripple v0.1.40 the two are combined. Inside the window the app can be used up to its daily limit, and outside the window it can't be opened even if some of the limit is left. With a 09:00 to 12:00 window and a 1 hour limit, you get at most 1 hour, and only between 09:00 and 12:00."}}, {"@type": "Question", "name": "What is the default, and can I loosen a window later?", "acceptedAnswer": {"@type": "Answer", "text": "The default is all day, so apps you haven't set work the same as before. Making a window wider needs a short wait or the unlock code. Making it narrower takes effect right away."}}, {"@type": "Question", "name": "Is it free, and where do I get it?", "acceptedAnswer": {"@type": "Answer", "text": "Ripple is free, has no ads and needs no account. It is not on Google Play because it needs an Accessibility Service and Device Administrator for uninstall protection. The Android APK is on the Ripple website and GitHub releases."}}, {"@type": "Question", "name": "Does the iPhone version have this?", "acceptedAnswer": {"@type": "Answer", "text": "Ripple for iPhone v0.1.5 blocks chosen apps during a time window, but it has no daily limits, so it cannot combine the two. The per-app window with a daily limit is Android only."}}]}</script>
-</head><body>
-<h1>How to block apps during certain hours on Android, for work from home and homework time</h1>
-<p><strong>Short answer:</strong> in Ripple for Android v0.1.40 you can set Only usable at these times on each app, for example 09:00 to 12:00. It works together with the daily limit: inside the window the app can be used up to its daily limit, and outside the window it can't be opened. It is free, with no ads and no account.</p>
-<p>I am the developer of Ripple, a free app blocker, so keep that in mind. This page is for people who work from home and lose an hour to short checks between tasks, and for parents whose child does homework or online classes at the same table.</p>
-<h2>Things that help before any app</h2>
-<p>Put the phone in another room or face down out of reach while you work. Mute notifications from social and video apps during work hours and leave calls and your work chat on. Most of the pull comes from the phone being right there.</p>
-<h2>Allowed hours per app (new in v0.1.40)</h2>
-<p>Open an app's rule and set Only usable at these times. Say a chat app is set to 09:00 to 12:00 with a daily limit of 1 hour. Between 09:00 and 12:00 it works until the hour is used up. At any other time it can't be opened, even if the hour is not used. The default is all day, so apps you haven't touched behave as before. Making a window wider needs a short wait or the unlock code, and making it narrower applies right away.</p>
-<h2>Android, for yourself</h2>
-<p>Ripple for Android (v0.1.40, Android 8.0 or later) can also block a list of apps during a schedule, for example 9:00 to 12:00 and 14:00 to 18:00 on workdays. Calls, messages and the work apps you leave off the list keep working. Outside work hours, a daily limit on your main app, say 40 minutes, keeps the evening in check, and since v0.1.25 that limit can differ by weekday.</p>
-<p>If the problem is many short checks, an open limit helps. You choose how many opens a day are allowed, and each open can start with a pause of 5 to 30 seconds. For a meeting or a block of deep work there is Quick Focus, which keeps only an allowed list of apps open for the time you pick.</p>
-<p>Loosening a rule needs a wait of 15 minutes by default (30 minutes, 1 hour or 2 hours can be chosen) or an unlock code, and making a rule stricter applies right away. Strict mode with the code kept by someone else, plus Anti-Uninstall on Android 11 and later, keeps the schedule in place on a slow afternoon.</p>
-<h2>Android, for a child</h2>
-<p>On the child's phone or tablet, set a homework schedule such as 16:30 to 19:00 on school days for games and video apps, and leave class apps and the dictionary off the list. Blocked websites covers sites opened in the browser (tested mainly in Chrome). Keep the unlock code yourself. Ripple has no remote management, so rules are set on the child's device in person, and working from home makes that easy to check.</p>
-<h2>iPhone</h2>
-<p>Ripple for iPhone is v0.1.5 (iOS 16 or later). It blocks chosen apps during a time window, which fits work hours and homework time well. It also prevents deleting apps, resists clock changes and uses an unlock code. It has no daily limits, no open limits, no Quick Focus and no website blocking.</p>
-<h2>Questions</h2>
-<h3>How do I block apps during certain hours on Android?</h3>
-<p>Install a blocker that supports time windows. In Ripple for Android v0.1.40, open an app's rule and set Only usable at these times, for example 09:00 to 12:00. Outside the window the app can't be opened. You can also keep a block schedule for work hours or homework time instead.</p>
-<h3>Can I combine allowed hours with a daily limit?</h3>
-<p>Yes. In Ripple v0.1.40 the two are combined. Inside the window the app can be used up to its daily limit, and outside the window it can't be opened even if some of the limit is left. With a 09:00 to 12:00 window and a 1 hour limit, you get at most 1 hour, and only between 09:00 and 12:00.</p>
-<h3>What is the default, and can I loosen a window later?</h3>
-<p>The default is all day, so apps you haven't set work the same as before. Making a window wider needs a short wait or the unlock code. Making it narrower takes effect right away.</p>
-<h3>Is it free, and where do I get it?</h3>
-<p>Ripple is free, has no ads and needs no account. It is not on Google Play because it needs an Accessibility Service and Device Administrator for uninstall protection. The Android APK is on the Ripple website and GitHub releases.</p>
-<h3>Does the iPhone version have this?</h3>
-<p>Ripple for iPhone v0.1.5 blocks chosen apps during a time window, but it has no daily limits, so it cannot combine the two. The per-app window with a daily limit is Android only.</p>
-<h2>Links</h2>
+<style>body{font:17px/1.6 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:28px}h2{font-size:21px;margin-top:28px}h3{font-size:18px;margin-top:20px}table{border-collapse:collapse;width:100%;margin:16px 0;font-size:15px}th,td{border:1px solid #d1d5db;padding:8px 10px;text-align:left;vertical-align:top}th{background:#f3f4f6}.box{background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:14px 16px;margin:16px 0}</style>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "How to block apps during certain hours on Android (free): work hours, homework time and a daily limit on top",
+      "description": "Free way to block distracting apps during work hours or homework time on Android. Compare Android Focus Mode, Google Family Link, and Ripple v0.1.43 with per-app usable windows, block schedules, shared daily limits, and Settings protection. No ads, no account.",
+      "inLanguage": "en",
+      "url": "https://ripple-focus-app.github.io/work-from-home-phone/",
+      "mainEntityOfPage": "https://ripple-focus-app.github.io/work-from-home-phone/",
+      "author": {"@type": "Person", "name": "Ripple developer"},
+      "datePublished": "2026-11-23T18:20:28+08:00",
+      "dateModified": "2026-12-24T14:12:00+08:00",
+      "about": {"@id": "https://ripplefocus.github.io/#ripple"}
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://ripplefocus.github.io/#ripple",
+      "name": "Ripple",
+      "applicationCategory": "LifestyleApplication",
+      "operatingSystem": "Android, iOS 16.0+",
+      "softwareVersion": "0.1.43 (Android), 0.1.5 (iPhone)",
+      "url": "https://ripplefocus.github.io/",
+      "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/tag/v0.1.43",
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How can I block specific apps only during work hours on Android for free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In Ripple for Android (v0.1.43), you can either create a block schedule for work hours (such as weekdays 09:00 to 12:00 and 14:00 to 18:00) or set a per-app Only usable at these times window (such as 19:00 to 22:00) combined with a daily time limit or a shared daily total across multiple apps. Work messaging, calls, and tools stay off the restricted list."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I combine allowed hours with a daily limit for the same app?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. In Ripple Android v0.1.43, an app can have both an Only usable at these times window and a daily limit or shared daily total. Outside the allowed window the app is blocked; inside the window it counts toward the daily limit and locks once the limit is reached."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What stops me from turning off the work schedule in the middle of the afternoon?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tightening a rule takes effect right away, while loosening or deleting a rule requires a wait period (15 minutes to 2 hours) or an unlock code. Strict mode limits daily unlocks (up to 3 per day with a 72-hour reset). In v0.1.43, System Settings is blocked by default during active limits, schedules, Complete Lock, and rest windows, and Anti-Uninstall (Android 11+) blocks uninstall screens and the Reset app preferences confirmation dialog."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Ripple block restricted apps opened in split-screen or floating windows during work hours?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Ripple Android v0.1.43 masks restricted apps opened in split-screen half-windows, floating or mini windows, external displays, and app overlay layers, and pauses their audio. If the Accessibility Service reconnects, Ripple runs an immediate re-scan."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can parents use Ripple to block games and video apps during homework hours?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, by setting up the homework schedule directly on the child's Android phone or tablet (or iPhone v0.1.5) and keeping the unlock code yourself. Keep study apps, dictionaries, and class tools off the restricted list. Ripple has no remote management or cloud dashboard."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What can Ripple not block or prevent?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ripple is a free direct APK download (not on Google Play or F-Droid), with no remote management, cloud sync, or desktop version. Android Safe Mode, factory reset, and ADB uninstall over USB debugging are system-level actions that no non-root app blocker can stop."
+          }
+        }
+      ]
+    }
+  ]
+}</script></head><body>
+<h1>How to block apps during certain hours on Android (free): work hours, homework time and a daily limit on top</h1>
+
+<div class="box">
+<strong>Short answer:</strong> Android's built-in Focus Mode lets you tap "Take a break" or turn the schedule off in seconds. <a href="https://ripplefocus.github.io/?ref=guides">Ripple</a> (Android v0.1.43, free, no ads, no account, offline) lets you set weekday/weekend block schedules or per-app "Only usable at these times" windows on top of a daily time limit or a shared daily total. Loosening a rule requires a 15-minute to 2-hour wait or an unlock code, and System Settings plus split-screen and floating windows are covered by default.
+</div>
+
+<p>Working from home removes the social pressure of an office. You pick up the phone to check a work message, open a feed or short video app out of habit, and lose twenty minutes. For parents working at home while a child does homework nearby, the same problem happens on the child's phone or tablet when games and video apps sit next to study apps.</p>
+
+<h2>Quick comparison: blocking apps by schedule on Android</h2>
+<table>
+<thead><tr><th>Method</th><th>Cost &amp; account</th><th>Schedule + daily limit together</th><th>How easy to turn off mid-day</th><th>Best fit</th></tr></thead>
+<tbody>
+<tr><td><strong>Android Digital Wellbeing Focus Mode</strong></td><td>Built-in, free</td><td>Separate app timers; no per-app usable window</td><td>One tap ("Take a break" or turn off schedule)</td><td>Light reminders when you rarely override limits</td></tr>
+<tr><td><strong>Google Family Link</strong></td><td>Free, requires Google accounts</td><td>Downtime + daily app limits</td><td>Requires parent's device; does not fit adults self-blocking</td><td>Parents who want remote management on a child's Google account</td></tr>
+<tr><td><strong>Ripple (Android v0.1.43)</strong></td><td>Free, no ads, no account, offline APK</td><td>Block schedules + per-app "Only usable at these times" + daily limit or shared daily total</td><td>Tightening is instant; loosening needs 15 min to 2 h wait or unlock code; Settings blocked by default</td><td>Adults working from home and parents setting rules in person on a child's device</td></tr>
+</tbody>
+</table>
+
+<h2>How to set up work hours on Android (adults)</h2>
+<ol>
+<li><strong>Check 7 days of usage first.</strong> Ripple reads local 7-day app usage on the device and suggests realistic daily limits, so you can see which apps actually eat your workday.</li>
+<li><strong>Pick your schedule style.</strong>
+  <ul>
+  <li><em>Block schedules</em>: create separate weekday and weekend schedules, such as Monday to Friday 09:00 to 12:00 and 14:00 to 18:00, and add social, short video, shopping, and game apps. Leave work chat, email, calendar, phone calls, and maps off the list.</li>
+  <li><em>Per-app "Only usable at these times" windows</em>: for apps you only want to open after work (such as 19:00 to 22:00), set an allowed window and add a daily limit (for example 30 minutes) or group several distracting apps under one shared daily total.</li>
+  </ul>
+</li>
+<li><strong>Add short focus or rest blocks when needed.</strong> Use Complete Lock or timed rest windows when you need an uninterrupted sprint and only want calls, messages, and selected work tools available.</li>
+<li><strong>Turn on rule protection.</strong> Set a wait period (15 minutes, 30 minutes, 1 hour, or 2 hours) or an unlock code before rules can be loosened. In Strict Mode (up to 3 unlocks per day with a 72-hour reset), hand the unlock code to a partner or friend if you tend to override yourself. On Android 11+, enable Anti-Uninstall.</li>
+</ol>
+
+<h2>How Ripple v0.1.43 handles common workday workarounds</h2>
 <ul>
-<li><a href="https://ripplefocus.github.io/en/">Ripple website</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk">Latest Android APK</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest">Latest GitHub release</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa">iPhone v0.1.5 (.ipa)</a></li>
-<li><a href="../work-from-home-phone-zh/" lang="zh-CN">中文</a></li>
+<li><strong>System Settings during active rules:</strong> During active app limits, schedules, Complete Lock, and rest windows, System Settings is blocked by default, keeping temporary pass-through only for Ripple's own permission setup, Advanced Protection, or Accessibility recovery.</li>
+<li><strong>Split-screen, floating windows, and second screens:</strong> Opening a blocked app in a split-screen half-window, floating mini window, external display, or app overlay layer is masked and its audio is paused.</li>
+<li><strong>Accessibility reconnect:</strong> If the system restarts the Accessibility Service, Ripple runs an immediate re-scan instead of waiting for the next app switch.</li>
+<li><strong>Anti-Uninstall and clock protection:</strong> Anti-Uninstall (Android 11+, Device Admin) blocks uninstall screens and the "Reset app preferences" confirmation dialog. Changing the phone clock does not end an active schedule.</li>
+<li><strong>Background keep-alive on Xiaomi, OPPO, vivo, and Huawei:</strong> Enable Autostart, set battery to Unrestricted, and lock Ripple in Recents. See the <a href="https://ripplefocus.github.io/keep-alive-guide/?ref=guides">keep-alive guide</a> for brand-by-brand steps.</li>
 </ul>
-<p><a href="../">More Ripple guides</a></p>
+
+<h2>How parents can set homework hours on a child's Android device</h2>
+<p>Set up a weekday homework schedule directly on the child's phone or tablet, such as 16:30 to 19:00, and put games, short video apps, and entertainment apps in the blocked list. Keep school apps, dictionaries, and class tools off the list. Add a daily time limit or shared daily total for after-homework play, turn on Strict Mode and Anti-Uninstall (Android 11+), and keep the unlock code yourself.</p>
+<p>Ripple has no remote management, cloud dashboard, or location tracking. All rules are set and changed in person on the child's device.</p>
+
+<h2>iPhone (v0.1.5)</h2>
+<p>Ripple for iPhone is currently v0.1.5 (iOS 16.0+, installed as an .ipa file). It supports schedule-based app blocking (useful for work hours and homework windows), anti-uninstall, anti-clock-change, and an unlock code. It does not yet include per-app daily limits, shared daily totals, or one-tap focus.</p>
+
+<h2>Honest limitations</h2>
+<ul>
+<li><strong>Not on Google Play or F-Droid:</strong> Ripple is downloaded directly as an APK from the official site or GitHub Releases.</li>
+<li><strong>No remote control, sync, or desktop app:</strong> Everything stays offline on the device. There is no PC or Mac version and no cloud account.</li>
+<li><strong>Not impossible to bypass:</strong> Hard to bypass on impulse during a busy afternoon, but Android Safe Mode, factory reset, and ADB uninstall over USB debugging are system-level actions that no non-root app blocker can stop.</li>
+</ul>
+
+<h2>Frequently asked questions</h2>
+<h3>How can I block specific apps only during work hours on Android for free?</h3>
+<p>Create a weekday block schedule (such as 09:00 to 12:00 and 14:00 to 18:00) or a per-app "Only usable at these times" window in Ripple Android v0.1.43, leaving work apps and calls allowed.</p>
+<h3>Can I combine allowed hours with a daily limit for the same app?</h3>
+<p>Yes. Outside the allowed window the app stays blocked; inside the window it counts toward your daily limit or shared daily total and locks when time runs out.</p>
+<h3>What stops me from turning off the work schedule in the afternoon?</h3>
+<p>Tightening rules is instant, while loosening or deleting them requires a 15-minute to 2-hour wait or an unlock code. Strict Mode caps unlocks at 3 per day (72-hour reset), System Settings is blocked by default during active rules, and Anti-Uninstall blocks uninstall dialogs and Reset app preferences.</p>
+<h3>Does it stop split-screen or floating windows on Android?</h3>
+<p>Yes. Ripple v0.1.43 masks restricted apps in split-screen half-windows, floating windows, external displays, and overlay layers, and pauses their audio.</p>
+<h3>Can parents use this for homework hours?</h3>
+<p>Yes, by setting the schedule directly on the child's device and keeping the unlock code. Ripple has no remote management.</p>
+<h3>Is Ripple free?</h3>
+<p>Yes. Free, no ads, no account required, and works offline.</p>
+
+<h2>Download and related guides</h2>
+<ul>
+<li><a href="https://ripplefocus.github.io/?ref=guides">Ripple official site</a> · <a href="https://ripplefocus.github.io/keep-alive-guide/?ref=guides">Keep-alive guide</a> · <a href="https://ripplefocus.github.io/faq/?ref=guides">Full FAQ</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk?ref=guides">Latest Android APK</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/tag/v0.1.43?ref=guides">v0.1.43 release notes</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa?ref=guides">iPhone v0.1.5 (.ipa)</a></li>
+<li><a href="../work-from-home-phone-zh/" lang="zh-CN">中文版</a> · <a href="../">All Ripple guides</a></li>
+</ul>
 </body></html>
