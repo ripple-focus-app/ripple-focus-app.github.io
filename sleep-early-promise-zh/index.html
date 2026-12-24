@@ -1,27 +1,133 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>每天说要早睡，晚上还是刷手机到两点；孩子关灯后偷看视频：安卓和 iPhone 怎么设</title>
-<meta name="description" content="白天下决心早睡，晚上总输给再看五分钟。在安卓和 iPhone 上设一个夜里的时段，困的时候不容易改掉，大人自己用和家长给孩子设都适用。">
+<title>每天说要早睡晚上还是刷手机到两点怎么办：安卓 v0.1.43 和 iPhone 睡前锁机指南</title>
+<meta name="description" content="白天下决心早睡，晚上还是刷短视频到两点，或者孩子关灯后偷看视频？看如何用涟漪安卓 v0.1.43 和 iPhone v0.1.5 设睡前时段、防改时间、拦系统设置与分屏悬浮窗，附助眠音与诚实局限说明。">
 <link rel="canonical" href="https://ripple-focus-app.github.io/sleep-early-promise-zh/">
 <link rel="alternate" hreflang="en" href="https://ripple-focus-app.github.io/sleep-early-promise/">
 <link rel="alternate" type="application/atom+xml" title="Ripple guides" href="https://ripple-focus-app.github.io/feed.xml">
-<style>body{font:17px/1.7 system-ui,"PingFang SC","Noto Sans SC",sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:28px}h2{font-size:21px;margin-top:28px}</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "每天说要早睡，晚上还是刷手机到两点；孩子关灯后偷看视频：安卓和 iPhone 怎么设", "description": "白天下决心早睡，晚上总输给再看五分钟。在安卓和 iPhone 上设一个夜里的时段，困的时候不容易改掉，大人自己用和家长给孩子设都适用。", "inLanguage": "zh-CN", "url": "https://ripple-focus-app.github.io/sleep-early-promise-zh/", "mainEntityOfPage": "https://ripple-focus-app.github.io/sleep-early-promise-zh/", "author": {"@type": "Person", "name": "Ripple developer"}, "datePublished": "2026-11-23T08:15:00+08:00", "dateModified": "2026-11-23T08:15:00+08:00", "about": {"@type": "SoftwareApplication", "name": "涟漪 Ripple", "applicationCategory": "LifestyleApplication", "operatingSystem": "Android, iOS 16.0+", "url": "https://ripplefocus.github.io/", "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}</script>
+<style>body{font:17px/1.8 system-ui,"PingFang SC","Noto Sans SC",sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:26px}h2{font-size:20px;margin-top:28px}h3{font-size:18px;margin-top:20px}table{border-collapse:collapse;width:100%;margin:16px 0;font-size:15px}th,td{border:1px solid #d1d5db;padding:8px 10px;text-align:left;vertical-align:top}th{background:#f3f4f6}.box{background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:14px 16px;margin:16px 0}</style>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "每天说要早睡晚上还是刷手机到两点怎么办：安卓 v0.1.43 和 iPhone 睡前锁机指南",
+      "description": "白天下决心早睡，晚上还是刷短视频到两点，或者孩子关灯后偷看视频？看如何用涟漪安卓 v0.1.43 和 iPhone v0.1.5 设睡前时段、防改时间、拦系统设置与分屏悬浮窗，附助眠音与诚实局限说明。",
+      "inLanguage": "zh-CN",
+      "url": "https://ripple-focus-app.github.io/sleep-early-promise-zh/",
+      "mainEntityOfPage": "https://ripple-focus-app.github.io/sleep-early-promise-zh/",
+      "author": {"@type": "Person", "name": "涟漪开发者"},
+      "datePublished": "2026-11-23T08:15:00+08:00",
+      "dateModified": "2026-12-24T12:18:00+08:00",
+      "about": {"@id": "https://ripplefocus.github.io/#ripple-software"}
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://ripplefocus.github.io/#ripple-software",
+      "name": "涟漪 (Ripple)",
+      "softwareVersion": "0.1.43",
+      "applicationCategory": "LifestyleApplication",
+      "operatingSystem": "Android 8.0+, iOS 16.0+",
+      "url": "https://ripplefocus.github.io/?ref=guides",
+      "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest",
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "手机自带的睡眠模式和数字健康为什么拦不住半夜刷手机？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "系统自带的睡眠模式主要做灰显和静音，应用定时器点两下就能延时或关掉。半夜人已经困了，没有等待门槛或解锁码的规则很容易随手解开。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "睡前锁机后，闹钟、电话和微信还能正常用吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "在涟漪安卓 v0.1.43 里建好夜里时段（如 23:30 到 07:00）后，系统电话、短信和自带小工具默认放行，不占白名单名额；把闹钟和需要联系家人的聊天 App 放进「专注时可用」，短视频、小说、游戏不放进去即可。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "半夜进系统设置、改时间或开分屏小窗能绕过睡前锁机吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "涟漪安卓 v0.1.43 防改系统时间；受限、定时、完全锁定和休息期间默认拦截系统「设置」（仅保留权限引导、高级保护和无障碍恢复时的临时放行）；分屏半窗、悬浮小窗、外接双屏和应用悬浮层都会被遮罩并暂停音频；防卸载会拦卸载页和「重置应用偏好设置 / 恢复默认设置」确认框。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "家长怎么防止孩子关灯后在被窝里偷看视频？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "在孩子手机或平板上当面建好上学日和周末的夜里时段，只留必要工具在放行名单，家长自己保管解锁码并开启防卸载。涟漪没有远程管理，需要拿着孩子的设备完成设置。"
+          }
+        }
+      ]
+    }
+  ]
+}</script>
 </head><body>
-<h1>每天早上说要早睡，每天晚上刷到两点</h1>
-<p>我是涟漪的开发者，涟漪是免费的自律和家长管控 App，下面会提到它。这页写给总在睡前跟自己说「再看五分钟」的大人，也写给孩子关灯后还在偷看视频的家长。</p>
-<h2>规则在白天定</h2>
-<p>到了晚上人已经累了，跟自己讲道理很难讲赢。几点结束在白天定好，再让它晚上不好改。手机放到下床才够得着的地方充电，有条件就用实体闹钟。早睡时间每次提前半小时，一周后再往前挪。</p>
-<h2>安卓，自己用</h2>
-<p>涟漪安卓版 v0.1.24（Android 8.0 及以上）可以在「自律时段」里建一个 23:30 到第二天 7:00 的时段。时段里只有「自律期间可用的应用」名单里的 App 能打开，电话、闹钟、微信放进名单，短视频、小说、游戏不放。想提前放松规则要等一会儿，默认 15 分钟，可以改成 30 分钟、1 小时或 2 小时，或者输解锁码。知道自己会心软的，把解锁码交给家里人，再开「只能用解锁码」，同时会开防卸载。改手机时间结束不了时段。</p>
-<p>刷不了又睡不着的时候，「自律时段」页最上面有「助眠音和慢呼吸」，慢呼吸可以设 3、5、10、15、30 分钟后自动停。拦截页上也有放松入口，放松页回不到被拦的 App。助眠音息屏长时间播放、来电、拔耳机这些情况还没在真机上测过。</p>
-<h2>安卓，给孩子设</h2>
-<p>在孩子的手机或平板上建上学日夜里的时段，视频和游戏不放进名单，解锁码家长自己留着。涟漪没有远程管理，要拿着孩子的设备设置。涟漪需要开无障碍权限，有些手机还要允许后台运行。</p>
-<h2>iPhone</h2>
-<p>涟漪 iPhone 版是 v0.1.5（iOS 16 及以上），能按时段屏蔽选定的 App，带防卸载、防改时间和解锁码，没有助眠音、慢呼吸和每日时长。</p>
-<p>如果连着几周睡不好、白天很难受，先去看医生。App 只能帮你把信息流挡住。</p>
+<h1>每天早上说要早睡，晚上还是刷手机到两点怎么办</h1>
+<p>我是涟漪的开发者，涟漪是免费、无广告、免账号的自律和家长管控 App，下面会提到它。这页写给总在睡前跟自己说「再看五分钟」结果熬到两点的大人，也写给孩子关灯后还在偷看视频的家长。</p>
+
+<div class="box">
+<strong>简短回答：</strong>在白天清醒时定好睡前规则，并加上半夜不好随手改掉的门槛。用涟漪安卓 v0.1.43 建一个 23:30 到 07:00 的定时时段，娱乐 App 不放进放行名单，把放宽规则设成等待 15 分钟到 2 小时或输入解锁码。系统设置、分屏小窗、改时间和卸载确认框都会一并拦住，睡不着时还能直接用拦截页上的助眠音和慢呼吸。iPhone（v0.1.5）可设夜里屏蔽时段、防卸载和解锁码。
+</div>
+
+<h2>规则要在白天定</h2>
+<p>到了晚上十一点以后人已经累了，靠临时克制很难赢过信息流。系统自带的睡眠模式只会把屏幕变灰，数字健康定时器点两下就能延时。先把手机放到下床才够得着的地方充电，有条件就用实体闹钟，把睡觉时间每次往前挪半小时，再配合硬一点的时段锁机，让软件替你把入口关上。</p>
+
+<h2>安卓睡前管控方式对比</h2>
+<table>
+<thead><tr><th>项目</th><th>系统自带睡眠模式 / 数字健康</th><th>Google Family Link</th><th>涟漪（安卓 v0.1.43）</th></tr></thead>
+<tbody>
+<tr><td>适合对象</td><td>轻度提醒、灰显护眼</td><td>家长远程管孩子谷歌账号设备</td><td>大人自我约束、家长当面给孩子设规则</td></tr>
+<tr><td>半夜修改门槛</td><td>点几下就能延时或关闭</td><td>需家长密码（仅限儿童账号）</td><td>改严立刻生效；放宽需等 15 分钟至 2 小时、输解锁码，或开严格模式（每天最多 3 次、72 小时重置）</td></tr>
+<tr><td>系统设置保护</td><td>无</td><td>随儿童账号策略控制</td><td>受限、定时、完全锁定和休息期间默认拦系统「设置」（保留权限引导、高级保护、无障碍恢复的临时放行）</td></tr>
+<tr><td>分屏、悬浮窗与改时间</td><td>部分机型易绕过</td><td>按儿童账号生效</td><td>覆盖分屏半窗、悬浮小窗、外接双屏和应用自绘悬浮层并暂停音频；无障碍重连立刻补扫；防改系统时间</td></tr>
+<tr><td>防卸载</td><td>系统内置</td><td>受管账号内置</td><td>Android 11 及以上拦卸载页与「重置应用偏好设置 / 恢复默认设置」确认框</td></tr>
+<tr><td>睡不着时的过渡</td><td>无</td><td>无</td><td>时段页顶部和拦截页自带助眠音与慢呼吸（3、5、10、15、30 分钟自动停）</td></tr>
+<tr><td>费用与账号</td><td>免费，需谷歌账号</td><td>免费，需家长与孩子账号</td><td>免费、无广告、免账号</td></tr>
+</tbody>
+</table>
+
+<h2>安卓自己用怎么设（v0.1.43）</h2>
+<p>涟漪安卓版 v0.1.43（Android 8.0 及以上）支持按周几分设「自律时段」，例如工作日 23:30 到 07:00、周末单独设时间。时段生效期间只有「专注时可用」名单里的 App 能打开。系统电话、短信、常见两步验证器、Clash 代理和 9 个主流品牌的系统自带小工具默认放行，不占名单名额；把闹钟和需要收紧急消息的聊天 App 加进名单，短视频、小说、社交和游戏留到名单外即可。</p>
+<p>如果睡前时段开始前就容易刷过头，可以叠加多款娱乐 App 共用每日总时长、限制打开次数和打开前等待、短视频信息流拦截，以及 Chrome 域名拦截（最多自填 100 个域名）。本地近 7 天用量统计与限额建议都在手机本机计算，不上传数据。</p>
+<p>把规则改严会立刻生效；想提前放宽规则需要等待（默认 15 分钟，可改 30 分钟、1 小时或 2 小时）或输入解锁码。明知自己会心软的话，把解锁码交给伴侣、室友或家人保管，再打开严格模式（「只能用解锁码」，每天最多改 3 次、72 小时重置），同时会开启防卸载。想在睡前彻底放下手机，也可以用一键完全锁定搭配定时休息窗口。</p>
+<p>实在睡不着又不能刷手机时，「自律时段」页最上面有助眠音和慢呼吸卡片，慢呼吸可设 3、5、10、15、30 分钟后自动停。拦截页上也留了放松入口，进去后没有回到被拦 App 的按钮。</p>
+
+<h2>安卓给孩子设怎么配（当面设置）</h2>
+<p>在孩子的安卓手机或平板上建好上学日和周末的夜里时段，把视频和游戏留在放行名单外，解锁码由家长自己留着。Android 11 及以上建议打开防卸载，避免孩子删掉 App 或在系统里点「重置应用偏好设置」清掉权限。涟漪没有家长远程管理、定位或远程报表，需要拿着孩子的设备当面设好。开好无障碍权限后，小米、OPPO、一加、vivo、华为、荣耀等机型请按引导允许自启动和后台运行，避免夜里息屏清理把服务杀掉。</p>
+
+<h2>iPhone 怎么设（v0.1.5）</h2>
+<p>涟漪 iPhone 版当前是 v0.1.5（iOS 16 及以上），支持按时段屏蔽选定的 App，带屏幕使用时间防卸载、防改时间和解锁码，没有助眠音、慢呼吸、每日时长限额和 Chrome 域名拦截。</p>
+
+<h2>常见问题</h2>
+<h3>为什么系统自带的睡眠模式拦不住熬夜刷手机？</h3>
+<p>睡眠模式只管变灰和静音，应用限额点两下就能延时或关闭。半夜意志力很低，没有等待时间或他人保管的解锁码，很容易随手放行。</p>
+
+<h3>半夜改系统时间或进「设置」能强行停掉睡前锁机吗？</h3>
+<p>改手机时间结束不了时段。涟漪安卓 v0.1.43 在受限、定时、完全锁定和休息期间默认拦截系统「设置」（仅在权限引导、高级保护和无障碍恢复时临时放行），防卸载也会拦卸载页和「重置应用偏好设置」确认框。</p>
+
+<h3>如果连着几周睡不着怎么办？</h3>
+<p>如果长期失眠、白天精神很差，建议先去看医生。锁机 App 只能帮你把夜里的信息流挡住，解决不了睡眠障碍。</p>
+
+<h2>诚实局限说明</h2>
+<ul>
+<li>没有任何安卓锁机 App 能做到绝对无法绕过。安全模式、恢复出厂设置以及连接电脑用 ADB 卸载仍可能停用或移除应用。</li>
+<li>涟漪免费、无广告、免账号，目前未上架 Google Play 或 F-Droid（安卓通过官网直连 APK、GitHub Releases 或 Obtainium 自动更新安装）。</li>
+<li>涟漪不提供云同步、桌面端、家长远程控制、成人内容过滤、按关键词过滤网页或应用内购买拦截。</li>
+</ul>
+
 <h2>链接</h2>
 <ul>
-<li><a href="https://ripplefocus.github.io/">涟漪官网</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk">安卓最新版 APK</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest">GitHub 最新版本</a></li>
+<li><a href="https://ripplefocus.github.io/?ref=guides">涟漪官网</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk">安卓最新版 APK（v0.1.43）</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest">GitHub 最新版本</a></li>
 <li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa">iPhone v0.1.5（.ipa）</a></li>
 <li><a href="../sleep-early-promise/" lang="en">English</a></li>
 </ul>

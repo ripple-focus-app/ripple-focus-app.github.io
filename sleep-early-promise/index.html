@@ -1,27 +1,133 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>I promise to sleep early and still scroll until 2am: night phone limits for adults and kids</title>
-<meta name="description" content="Every morning you decide to sleep earlier, and every night the phone wins. How to set a night schedule on Android and iPhone that is hard to undo when you are tired, for yourself and for a child.">
+<title>How to stop scrolling in bed until 2am on Android and iPhone (bedtime app blocker for adults and kids)</title>
+<meta name="description" content="Decide to sleep early every morning and still scroll until 2am? See how to set a bedtime app blocker on Android (Ripple v0.1.43) and iPhone (v0.1.5) that stays locked when you are tired, with sleep sounds, Settings protection, and honest limits.">
 <link rel="canonical" href="https://ripple-focus-app.github.io/sleep-early-promise/">
 <link rel="alternate" hreflang="zh-CN" href="https://ripple-focus-app.github.io/sleep-early-promise-zh/">
 <link rel="alternate" type="application/atom+xml" title="Ripple guides" href="https://ripple-focus-app.github.io/feed.xml">
-<style>body{font:17px/1.6 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:28px}h2{font-size:21px;margin-top:28px}</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "I promise to sleep early and still scroll until 2am: night phone limits for adults and kids", "description": "Every morning you decide to sleep earlier, and every night the phone wins. How to set a night schedule on Android and iPhone that is hard to undo when you are tired, for yourself and for a child.", "inLanguage": "en", "url": "https://ripple-focus-app.github.io/sleep-early-promise/", "mainEntityOfPage": "https://ripple-focus-app.github.io/sleep-early-promise/", "author": {"@type": "Person", "name": "Ripple developer"}, "datePublished": "2026-11-23T08:15:00+08:00", "dateModified": "2026-11-23T08:15:00+08:00", "about": {"@type": "SoftwareApplication", "name": "Ripple", "applicationCategory": "LifestyleApplication", "operatingSystem": "Android, iOS 16.0+", "url": "https://ripplefocus.github.io/", "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}</script>
+<style>body{font:17px/1.6 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:28px}h2{font-size:21px;margin-top:28px}h3{font-size:18px;margin-top:20px}table{border-collapse:collapse;width:100%;margin:16px 0;font-size:15px}th,td{border:1px solid #d1d5db;padding:8px 10px;text-align:left;vertical-align:top}th{background:#f3f4f6}.box{background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:14px 16px;margin:16px 0}</style>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "How to stop scrolling in bed until 2am on Android and iPhone (bedtime app blocker for adults and kids)",
+      "description": "Decide to sleep early every morning and still scroll until 2am? See how to set a bedtime app blocker on Android (Ripple v0.1.43) and iPhone (v0.1.5) that stays locked when you are tired, with sleep sounds, Settings protection, and honest limits.",
+      "inLanguage": "en",
+      "url": "https://ripple-focus-app.github.io/sleep-early-promise/",
+      "mainEntityOfPage": "https://ripple-focus-app.github.io/sleep-early-promise/",
+      "author": {"@type": "Person", "name": "Ripple developer"},
+      "datePublished": "2026-11-23T08:15:00+08:00",
+      "dateModified": "2026-12-24T12:18:00+08:00",
+      "about": {"@id": "https://ripplefocus.github.io/#ripple-software"}
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://ripplefocus.github.io/#ripple-software",
+      "name": "Ripple",
+      "softwareVersion": "0.1.43",
+      "applicationCategory": "LifestyleApplication",
+      "operatingSystem": "Android 8.0+, iOS 16.0+",
+      "url": "https://ripplefocus.github.io/?ref=guides",
+      "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest",
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why does Android Bedtime Mode fail to stop late-night scrolling?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Android Bedtime Mode dims the screen and silences notifications, and Digital Wellbeing app timers can be extended or turned off in two taps inside Settings. When you are tired at midnight, a rule with no waiting period or unlock code is easy to override."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I lock distracting apps at bedtime on Android without losing alarms or calls?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In Ripple for Android (v0.1.43), add a night schedule such as 23:30 to 07:00. System Phone, Messages, and built-in tools stay allowed by default, and you can add your alarm clock or chat app to Allowed in Focus while keeping video, reading, social, and game apps off the list."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I change the phone clock or open System Settings to cancel a bedtime lock?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In Ripple Android v0.1.43, changing the system clock does not end an active schedule. System Settings is blocked by default during active limits, schedules, Complete Lock, and rest windows (with temporary access kept only for permission setup, Advanced Protection, or Accessibility recovery), and Anti-Uninstall blocks uninstall dialogs and Reset app preferences."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Ripple work for parents trying to stop a child from watching videos after lights out?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, by setting up the rules directly on the child's Android phone or tablet (or iPhone v0.1.5) and keeping the unlock code yourself. Ripple has no remote management or cloud dashboard, so all rules are configured in person on the device."
+          }
+        }
+      ]
+    }
+  ]
+}</script>
 </head><body>
-<h1>I decide to sleep early every morning and scroll until 2am every night</h1>
-<p>I am the developer of Ripple, a free app blocker, so keep that in mind. This page is for adults who keep making the same promise about bedtime, and for parents whose child keeps watching videos after lights out.</p>
-<h2>Set the rule in the daytime</h2>
-<p>At night you are tired, and arguing with yourself about five more minutes rarely works. Decide the end time during the day and make it awkward to change later. Charge the phone somewhere you have to get out of bed to reach, use a separate alarm clock if you can, and move bedtime earlier by half an hour at a time instead of all at once.</p>
-<h2>Android, for yourself</h2>
-<p>Ripple for Android (v0.1.24, Android 8.0 or later) lets you add a schedule such as 23:30 to 7:00. During a schedule only the apps on your allowed list open, so keep the phone, the clock and your chat app on that list and leave short video, reading and game apps off. Loosening a rule early needs a 15 minute wait by default, which you can change to 30 minutes, 1 hour or 2 hours, or an unlock code. If you know you will give in, let someone at home keep the code and turn on "unlock code only", which also turns on uninstall protection. Changing the phone clock does not end the schedule.</p>
-<p>If you are in bed, cannot scroll and still cannot sleep, the top of the schedules page has a sleep sounds and slow breathing card. Slow breathing can stop on its own after 3, 5, 10, 15 or 30 minutes. Block screens also have a relax entry, and the relax page has no way back to the blocked app. Long playback with the screen off, incoming calls and unplugging headphones have not been tested on a real phone yet.</p>
-<h2>Android, for a child</h2>
-<p>On the child's phone or tablet, add a school night schedule and leave videos and games off the allowed list. Keep the unlock code yourself. Ripple has no remote management, so you set it up in person on the child's device. Ripple needs the accessibility permission, and on some phones you also need to allow it to run in the background.</p>
-<h2>iPhone</h2>
-<p>Ripple for iPhone is v0.1.5 (iOS 16 or later). It blocks chosen apps on a schedule, prevents deleting apps, resists clock changes and uses an unlock code. It has no sleep sounds, no slow breathing and no daily limits.</p>
-<p>If you have trouble sleeping for weeks and feel bad during the day, see a doctor. An app can only keep the feed closed.</p>
+<h1>How to stop scrolling in bed until 2am on Android and iPhone</h1>
+<p>I am the developer of Ripple, a free app blocker with no ads and no account, so keep that in mind. This guide is for adults who promise every morning to sleep earlier and still lose two hours to their phone at night, and for parents whose child keeps watching videos after lights out.</p>
+
+<div class="box">
+<strong>Short answer:</strong> Set the bedtime rule during the day when you are awake, and add friction so you cannot turn it off in two taps at midnight. On Android (Ripple v0.1.43), create a night schedule such as 23:30 to 07:00, leave entertainment apps off your allowed list, and set a 15-minute to 2-hour delay or an unlock code for loosening rules. System Settings, split-screen windows, floating overlays, and clock changes are handled automatically, and built-in sleep sounds plus slow breathing sit on the block screen if you cannot fall asleep right away. On iPhone (v0.1.5), set a night time window with Screen Time uninstall protection and an unlock code.
+</div>
+
+<h2>Why bedtime promises fail at night</h2>
+<p>At midnight you are tired, and negotiating with yourself about five more minutes rarely works. Built-in phone features like Bedtime Mode turn the screen grayscale and mute alerts, yet you can still open short videos or tap Settings to turn the timer off in seconds. Put the charger out of arm's reach, use a separate alarm clock if you can, shift bedtime earlier by 30 minutes at a time, and let a strict schedule close distracting apps before willpower runs out.</p>
+
+<h2>Bedtime tools compared (Android)</h2>
+<table>
+<thead><tr><th>Feature</th><th>Android Digital Wellbeing / Bedtime Mode</th><th>Google Family Link</th><th>Ripple (Android v0.1.43)</th></tr></thead>
+<tbody>
+<tr><td>Best for</td><td>Light reminders and grayscale screen</td><td>Parents managing a child's Google account remotely</td><td>Adults locking their own phone and parents setting rules in person</td></tr>
+<tr><td>Hard to turn off at midnight</td><td>Easy to extend or disable in Settings</td><td>Parent PIN required (child account only)</td><td>Tightening is immediate; loosening needs a 15 min to 2 hr wait, unlock code, or Strict Mode (max 3 changes/day, 72 hr reset)</td></tr>
+<tr><td>System Settings protection</td><td>None</td><td>Managed via parent account</td><td>System Settings blocked by default during active limits, schedules, Complete Lock, and rest windows (temporary access kept for permission guides, Advanced Protection, and Accessibility recovery)</td></tr>
+<tr><td>Split-screen, floating windows, and clock changes</td><td>Timers can be edited; floating workarounds vary</td><td>Enforced per child account</td><td>Covers split-screen half-windows, floating windows, external dual screens, and app overlays while pausing audio; Accessibility reconnects rescan immediately; resists clock changes</td></tr>
+<tr><td>Anti-Uninstall protection</td><td>System built-in</td><td>System built-in for supervised accounts</td><td>Blocks uninstall screens and Reset app preferences / Restore default settings confirmation dialogs (Android 11+)</td></tr>
+<tr><td>Sleep aids when you cannot sleep</td><td>None</td><td>None</td><td>Sleep sounds and slow breathing (auto-stop at 3, 5, 10, 15, or 30 min) on the schedules page and block screen</td></tr>
+<tr><td>Price and account</td><td>Free, Google account</td><td>Free, Google accounts for parent and child</td><td>Free, no ads, no account required</td></tr>
+</tbody>
+</table>
+
+<h2>Android setup for yourself (v0.1.43)</h2>
+<p>Ripple for Android (v0.1.43, Android 8.0 or later) lets you build a bedtime schedule such as 23:30 to 07:00, with separate schedules for weeknights and weekends if you need them. During an active schedule, only apps on your Allowed in Focus list open. System Phone, Messages, common 2FA authenticators, Clash proxy apps, and built-in utilities stay allowed by default without using whitelist slots, so add your alarm clock or essential chat app and leave short video, reading, social media, and game apps off the list.</p>
+<p>If you also tend to scroll before your bedtime window starts, you can pair the schedule with a shared daily time cap across entertainment apps, open-count limits, a wait-before-opening pause, short-video feed blocking, or Chrome domain blocking (up to 100 domains you add). Local 7-day usage history on your device shows which apps eat your evenings and suggests daily caps without uploading any data.</p>
+<p>Making a rule stricter takes effect right away. Loosening or canceling a rule early requires a wait (15 minutes by default, adjustable to 30 minutes, 1 hour, or 2 hours) or an unlock code. If you know you will still give in, give the unlock code to a partner, roommate, or family member and enable Strict Mode ("unlock code only", capped at 3 rule changes per day with a 72-hour reset), which also turns on Anti-Uninstall. You can also trigger Complete Lock with scheduled rest windows if you want a full screen-off wind-down before bed.</p>
+<p>When you are already in bed, cannot open feeds, and still feel awake, the top of the schedules page has a sleep sounds and slow breathing card. Slow breathing stops automatically after 3, 5, 10, 15, or 30 minutes. Block screens also include a relax entry, and the relax screen has no button back to the blocked app.</p>
+
+<h2>Android setup for a child (in person)</h2>
+<p>On the child's Android phone or tablet, set a school-night schedule and a separate weekend schedule, leave video and game apps off Allowed in Focus, and keep the unlock code yourself. Turn on Anti-Uninstall on Android 11 and later so the child cannot uninstall Ripple or tap Reset app preferences to clear permissions. Ripple has no remote management, location tracking, or remote reports, so you configure everything in person on the child's device. Allow the Accessibility permission and background autostart on Chinese Android brands (Xiaomi, OPPO, OnePlus, vivo, Huawei, Honor) so the night schedule stays active after screen-off cleanup.</p>
+
+<h2>iPhone setup (v0.1.5)</h2>
+<p>Ripple for iPhone is at v0.1.5 (iOS 16 or later). It blocks selected apps on a bedtime schedule, stops deleting apps through Screen Time, resists clock changes, and supports an unlock code. It does not include sleep sounds, slow breathing, daily time caps, or Chrome domain blocking.</p>
+
+<h2>Frequently asked questions</h2>
+<h3>Why does Android Bedtime Mode fail to stop late-night scrolling?</h3>
+<p>Bedtime Mode dims colors and silences alerts, and Digital Wellbeing timers can be paused or extended in two taps. When you are tired, a reminder with no delay or unlock code is easy to bypass.</p>
+
+<h3>Can I bypass a bedtime lock by changing the time or opening System Settings?</h3>
+<p>Changing the phone clock does not end a Ripple schedule. In Android v0.1.43, System Settings is blocked by default during active limits, schedules, Complete Lock, and rest windows (keeping temporary access only when Ripple guides you through permission setup, Advanced Protection, or Accessibility recovery), and Anti-Uninstall blocks both uninstall dialogs and Reset app preferences.</p>
+
+<h3>What if I still cannot sleep for weeks?</h3>
+<p>If insomnia lasts for weeks and leaves you exhausted during the day, talk to a doctor. An app blocker can close the feed at night, and it cannot treat a sleep disorder.</p>
+
+<h2>Honest limitations</h2>
+<ul>
+<li>No Android app blocker is impossible to bypass. Safe mode, factory reset, and ADB uninstall over USB can still remove or disable a blocker.</li>
+<li>Ripple is free with no ads and no account, and it is not on Google Play or F-Droid (Android installs via direct APK, GitHub Releases, or Obtainium auto-updates).</li>
+<li>Ripple does not offer cloud sync, desktop apps, parent remote control, adult content filtering, keyword-based web filtering, or in-app purchase blocking.</li>
+</ul>
+
 <h2>Links</h2>
 <ul>
-<li><a href="https://ripplefocus.github.io/en/">Ripple website</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk">Latest Android APK</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest">Latest GitHub release</a></li>
+<li><a href="https://ripplefocus.github.io/en/?ref=guides">Ripple website (English)</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk">Latest Android APK (v0.1.43)</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest">Latest GitHub release</a></li>
 <li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa">iPhone v0.1.5 (.ipa)</a></li>
 <li><a href="../sleep-early-promise-zh/" lang="zh-CN">中文</a></li>
 </ul>
