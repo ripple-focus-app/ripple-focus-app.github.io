@@ -1,26 +1,139 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>早上关了闹钟就躺着刷手机，孩子上学前光看视频不穿衣服：安卓和 iPhone 怎么设</title>
-<meta name="description" content="闹钟一响先刷半小时，孩子早上看视频磨蹭到迟到。安卓和 iPhone 上让选中的应用在早上打不开，闹钟和电话照常能用，大人管自己和家长管孩子分开说。">
+<title>早上关了闹钟就躺着刷手机怎么办：安卓与 iPhone 晨间屏蔽设置（大人自律与孩子上学前）</title>
+<meta name="description" content="闹钟一响就在床上刷半小时手机，或孩子上学前抱着视频磨蹭到迟到。涟漪安卓 v0.1.43 与 iPhone v0.1.5 晨间时段、系统设置拦截、防卸载与防绕过设置，以及诚实局限说明。">
 <link rel="canonical" href="https://ripple-focus-app.github.io/morning-phone-zh/">
 <link rel="alternate" hreflang="en" href="https://ripple-focus-app.github.io/morning-phone/">
 <link rel="alternate" type="application/atom+xml" title="Ripple guides" href="https://ripple-focus-app.github.io/feed.xml">
-<style>body{font:17px/1.7 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:28px}h2{font-size:21px;margin-top:28px}</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "早上关了闹钟就躺着刷手机，孩子上学前光看视频不穿衣服：安卓和 iPhone 怎么设", "description": "闹钟一响先刷半小时，孩子早上看视频磨蹭到迟到。安卓和 iPhone 上让选中的应用在早上打不开，闹钟和电话照常能用，大人管自己和家长管孩子分开说。", "inLanguage": "zh-CN", "url": "https://ripple-focus-app.github.io/morning-phone-zh/", "mainEntityOfPage": "https://ripple-focus-app.github.io/morning-phone-zh/", "author": {"@type": "Person", "name": "Ripple developer"}, "datePublished": "2026-11-22T07:56:55+08:00", "dateModified": "2026-11-22T07:56:55+08:00", "about": {"@type": "SoftwareApplication", "name": "涟漪 Ripple", "applicationCategory": "LifestyleApplication", "operatingSystem": "Android, iOS 16.0+", "url": "https://ripplefocus.github.io/", "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}</script>
+<style>body{font:17px/1.7 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:28px}h2{font-size:21px;margin-top:28px}h3{font-size:18px;margin-top:20px}table{border-collapse:collapse;width:100%;margin:16px 0;font-size:15px}th,td{border:1px solid #d1d5db;padding:8px 10px;text-align:left;vertical-align:top}th{background:#f3f4f6}.box{background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:14px 16px;margin:16px 0}</style>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "早上关了闹钟就躺着刷手机怎么办：安卓与 iPhone 晨间屏蔽设置（大人自律与孩子上学前）",
+      "description": "闹钟一响就在床上刷半小时手机，或孩子上学前抱着视频磨蹭到迟到。涟漪安卓 v0.1.43 与 iPhone v0.1.5 晨间时段、系统设置拦截、防卸载与防绕过设置，以及诚实局限说明。",
+      "inLanguage": "zh-CN",
+      "url": "https://ripple-focus-app.github.io/morning-phone-zh/",
+      "mainEntityOfPage": "https://ripple-focus-app.github.io/morning-phone-zh/",
+      "author": {"@type": "Person", "name": "Ripple developer"},
+      "datePublished": "2026-11-22T07:56:55+08:00",
+      "dateModified": "2026-12-24T22:18:00+08:00",
+      "about": {"@id": "https://ripplefocus.github.io/#ripple-software"}
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://ripplefocus.github.io/#ripple-software",
+      "name": "涟漪 Ripple",
+      "softwareVersion": "0.1.43",
+      "applicationCategory": "LifestyleApplication",
+      "operatingSystem": "Android 8.0+, iOS 16.0+",
+      "url": "https://ripplefocus.github.io/?ref=guides",
+      "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest?ref=guides",
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "设了早上屏蔽时段后，手机闹钟还会响吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "在涟漪安卓 v0.1.43 中，把系统「时钟」放进可用应用名单后再保存晨间时段，闹钟和关闹钟都照常工作，短视频和游戏则会被挡住。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "刚睡醒迷迷糊糊想把限制关掉怎么办？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "涟漪改严立刻生效，放宽或关闭规则需要等待 15 分钟到 2 小时或输入解锁码；严格模式下每天最多放宽 3 次（72 小时重置）。规则生效期间，系统「设置」也会默认拦截。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "早上只想挡住短视频和网页视频，聊天软件照常用可以吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以。把聊天软件留在放行名单，同时在安卓 v0.1.43 里开启 Reels 与 Shorts 信息流拦截；如果会顺手打开 Chrome 看视频或新闻，还能手动添加最多 100 个域名进行拦截。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "家长能远程给孩子设早上上学前的屏蔽吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不能。涟漪没有远程家长控制和云同步，需要拿着孩子的手机或平板当面设置，由家长自己保管 8 到 12 位解锁码，并在安卓 11 以上开启防卸载。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "iPhone 版早上能用哪些功能？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "涟漪 iPhone 版目前为 v0.1.5（需 iOS 16 及以上），支持按时段屏蔽选中 App、通过屏幕使用时间禁止删除 App、防改时间和解锁码，不含每日时长、打开次数和网址拦截。"
+          }
+        }
+      ]
+    }
+  ]
+}</script>
 </head><body>
-<h1>闹钟一响，先刷半小时</h1>
-<p>我是涟漪（Ripple）的开发者，先说明一下。这篇写给每天早上在床上刷手机起不来的人，也写给孩子上学前抱着平板看视频、催半天还没穿好衣服的家长。</p>
-<h2>早上为什么最先失守</h2>
-<p>手机本来就是闹钟，关完闹钟它已经在手里了。看一眼时间和天气，顺手就点进了推荐流。把手机放远一点有用，但总有手机落在枕头边的日子，这时候一个早上的时段能帮你挡一下。</p>
-<h2>安卓，大人管自己</h2>
-<p>涟漪安卓版（v0.1.22，安卓 8.0 及以上）可以在「自律时段」里加一个工作日早上的时段，比如 6:30 到 8:00。时段里只有「自律期间可用的应用」名单里的 App 能打开，把时钟、电话、地图和聊天软件放进名单，短视频和游戏不放。起床时间不固定的话，可以在「今天」页点「立即开启自律模式」，选「只锁我选的 App」，时长有 25、45、60、90、120 分钟，也可以自定义。想提前放宽，默认要先等 15 分钟，可以在设置里改成 30 分钟、1 小时或 2 小时，也可以输解锁码。闹钟所在的时钟 App 请一定放进名单。</p>
-<h2>安卓，家长管孩子</h2>
-<p>在孩子的手机或平板上加一个上学日早上的时段，视频和游戏不放进名单。解锁码家长自己留着。打开「只能用解锁码」会同时开启防卸载，孩子把手机时间往后调也不会提前放开。涟漪没有远程管理，要拿着孩子的设备设置。涟漪需要开无障碍权限，有些手机还要允许后台运行。</p>
-<h2>iPhone</h2>
-<p>涟漪 iPhone 版是 v0.1.5（iOS 16 及以上），可以按时段屏蔽选中的应用，有禁止删除 App、防改时间和解锁码，没有「立即开启自律模式」和每日时长。把平常早上起床到出门的时间设成时段就行。</p>
+<h1>闹钟一响就躺着刷手机，早上怎么挡住</h1>
+<p>先说明身份：我是涟漪（Ripple）的开发者，这是一款免费、无广告、无内购的应用限制工具。这篇写给每天早上关完闹钟就在床上刷掉半小时的成年人，也写给孩子上学前抱着平板看视频、催半天不动弹的家长。</p>
+
+<div class="box">
+<strong>简短回答：</strong>在涟漪里设一个晨间时段（例如工作日 6:30 到 8:00），把时钟、电话、地图和必要聊天软件留在放行名单，把短视频、资讯和游戏挡在外面。在安卓 v0.1.43 上，想临时放宽要等 15 分钟到 2 小时或输解锁码，规则生效期间默认拦截系统「设置」，安卓 11 以上还可开防卸载，减少刚睡醒一时冲动关掉限制的可能。
+</div>
+
+<h2>为什么早上最容易破防</h2>
+<p>手机本身就是闹钟，伸手关闹钟时它已经在手里了。刚睡醒意识还不清醒，看一眼时间或天气，顺手就滑进了推荐流。把手机放在床边够不到的地方很有帮助，再配一个早上的时段规则，就算前一天晚上顺手把手机带上了床，早上也有一道门槛。</p>
+
+<h2>早上常见的绕过动作与涟漪（安卓 v0.1.43）处理方式</h2>
+<table>
+<thead><tr><th>常见晨间绕过动作</th><th>涟漪安卓 v0.1.43 的处理</th></tr></thead>
+<tbody>
+<tr><td>迷迷糊糊点「忽略限制」或调大时长</td><td>改严立刻生效，放宽或取消规则默认要等 15 分钟（可设为 30 分钟、1 小时、2 小时）或输解锁码；严格模式下每天最多放宽 3 次（72 小时重置）。</td></tr>
+<tr><td>进系统「设置」强行停止或卸载限制工具</td><td>受限、定时、完全锁定与休息期间默认拦截系统「设置」（仅保留涟漪权限引导、高级保护与无障碍恢复的临时放行）。安卓 11 以上防卸载同时拦截卸载页与「重置应用偏好设置」确认框。</td></tr>
+<tr><td>打不开 App 就转去浏览器刷视频和新闻</td><td>支持在安卓 Chrome 里手动添加最多 100 个拦截域名，也可配合 Reels 与 Shorts 信息流拦截。</td></tr>
+<tr><td>用分屏、悬浮小窗或外接屏偷看</td><td>支持分屏半窗、悬浮小窗、外接双屏与应用悬浮层遮罩，拦截同时暂停音频；无障碍服务重连后立即补扫。</td></tr>
+<tr><td>把手机系统时间往后调过 8 点</td><td>防改时间机制避免通过修改系统时钟提前结束晨间时段。</td></tr>
+<tr><td>几个娱乐 App 轮流点开耗时间</td><td>可把多款娱乐 App 放进同一个每日共用总时长，或叠加每日打开次数限制与打开前等待 5 到 30 秒。</td></tr>
+</tbody>
+</table>
+
+<h2>安卓大人自用设置（v0.1.43，安卓 8.0 及以上）</h2>
+<ul>
+<li><strong>设一个工作日晨间时段：</strong>例如周一到周五 6:30 到 8:00（周末可单独设更宽松的时段）。把时钟、电话、地图和必要聊天软件放进放行名单，保证闹钟响铃和出门导航不受影响。</li>
+<li><strong>给特定 App 设「仅允许在指定时段使用」：</strong>如果只想早上打不开某些娱乐 App，可以直接给单个 App 设定出门后或晚间才允许打开。</li>
+<li><strong>叠加每日限额与打开前等待：</strong>支持周一至周日按星期分设时长（含工作日/周末快捷设置）、多应用每日共用总时长、每日打开次数与打开前等待 5 到 30 秒。可以先看应用内的本地 7 天和 30 天用量统计与近 7 天限额建议，再定合适时长。</li>
+<li><strong>起床时间不固定时：</strong>从「今天」页点一键开启自律模式或完全锁定（可设休息窗口），按当天需要锁定选中的应用。遇节假日或出行可用「特殊日子」切换规则，不必手动关掉日常设置。</li>
+<li><strong>保活与防手快：</strong>开启无障碍权限，并在系统电池设置里允许涟漪后台运行；放宽等待设为 15 分钟到 2 小时或开严格模式。</li>
+</ul>
+
+<h2>安卓家长给孩子设置（需拿设备当面操作）</h2>
+<ul>
+<li>在孩子的手机或平板上添加上学日晨间时段（如 6:30 到 7:45），放行名单只留时钟和电话等必要工具，视频和游戏不放。</li>
+<li>开启「仅解锁码」模式（8 到 12 位解锁码由家长自己保管），安卓 11 以上打开防卸载，生效期间系统「设置」也会默认拦截。</li>
+<li>如果孩子会打开安卓 Chrome 看视频或玩网页小游戏，可把常去域名手动加进拦截名单（最多 100 个）。</li>
+<li>涟漪没有远程管理也没有账号云同步，所有规则调整都需要拿着孩子的设备当面完成。</li>
+</ul>
+
+<h2>iPhone 版现状（v0.1.5，iOS 16 及以上）</h2>
+<p>涟漪 iPhone 版目前为 v0.1.5，支持按时段屏蔽选中 App、通过屏幕使用时间禁止删除 App、防改时间和解锁码。把平常起床到出门的时间设成固定时段即可。iPhone 版不含一键开启自律、每日时长、打开次数和网址拦截功能。</p>
+
+<h2>做不到的事与诚实局限</h2>
+<ul>
+<li>涟漪的目标是让刚睡醒的一时冲动很难绕过，不能宣称「绝对无法绕过」。安卓安全模式、恢复出厂设置以及电脑 USB 调试（adb）仍然可以停用或移除任何用户级限制工具。</li>
+<li>没有远程家长控制、没有云同步、没有桌面端、没有按关键词过滤网页、没有成人内容过滤、不能拦截应用内购买。网址拦截仅支持安卓 Chrome 手动添加最多 100 个域名。</li>
+<li>涟漪免费、无广告、无 App 内收费，目前通过官网与 GitHub Releases 提供安卓 APK 与 iPhone .ipa 安装包，尚未上架 Google Play 或 F-Droid。</li>
+</ul>
+
 <h2>链接</h2>
 <ul>
-<li><a href="https://ripplefocus.github.io/">涟漪官网</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk">安卓最新安装包</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest">GitHub 最新版本</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa">iPhone v0.1.5（.ipa）</a></li>
+<li><a href="https://ripplefocus.github.io/?ref=guides">涟漪官网</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk?ref=guides">安卓最新版 APK（v0.1.43）</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest?ref=guides">GitHub 最新发布</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa?ref=guides">iPhone v0.1.5（.ipa）</a></li>
 <li><a href="../morning-phone/" lang="en">English</a></li>
 </ul>
 <p><a href="../">更多涟漪指南</a></p>
