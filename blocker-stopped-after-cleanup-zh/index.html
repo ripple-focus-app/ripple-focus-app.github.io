@@ -1,47 +1,61 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>安卓 App 限制老是失效？无障碍服务自己关掉的原因和保活方法（免费，自己和孩子的手机）</title>
-<meta name="description" content="安卓上的 App 限制工具大多靠无障碍服务工作，电池管理、一键清理、从最近任务划掉都可能让服务停掉，有时开关还显示开着。原因对照表、各品牌电池和自启动设置、涟漪 v0.1.39 的高级保护和自启动页拦截，以及做不到的地方。">
+<title>安卓应用限制总自己失效？无障碍服务被关的原因与保活做法（免费）</title>
+<meta name="description" content="安卓应用限制器为什么用着用着失效：省电管理、一键清理或从最近任务划掉会把无障碍服务停掉，有时开关还亮着。说明怎么检查、华为/小米/OPPO/一加/三星/vivo 的自启动和电池设置，以及免费涟漪安卓版 v0.1.43 在系统设置拦截、防重置应用偏好设置和无障碍恢复后的做法，附局限说明与 iPhone v0.1.5 现状。">
 <link rel="canonical" href="https://ripple-focus-app.github.io/blocker-stopped-after-cleanup-zh/">
 <link rel="alternate" hreflang="en" href="https://ripple-focus-app.github.io/blocker-stopped-after-cleanup/">
 <link rel="alternate" type="application/atom+xml" title="Ripple guides" href="https://ripple-focus-app.github.io/feed.xml">
-<style>body{font:17px/1.8 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:26px}h2{font-size:20px;margin-top:28px}h3{font-size:17px;margin:18px 0 4px}table{border-collapse:collapse;width:100%;font-size:15px;margin:12px 0}th,td{border:1px solid #d5dbe6;padding:6px 8px;text-align:left;vertical-align:top}th{background:#f1f4f9}.ans{background:#f1f6ff;border-left:4px solid #2563eb;padding:10px 14px;margin:14px 0}.upd{color:#5b6475;font-size:14px}</style><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "安卓 App 限制老是失效？无障碍服务自己关掉的原因和保活方法（免费，自己和孩子的手机）", "description": "安卓上的 App 限制工具大多靠无障碍服务工作，电池管理、一键清理、从最近任务划掉都可能让服务停掉，有时开关还显示开着。原因对照表、各品牌电池和自启动设置、涟漪 v0.1.39 的高级保护和自启动页拦截，以及做不到的地方。", "inLanguage": "zh-CN", "url": "https://ripple-focus-app.github.io/blocker-stopped-after-cleanup-zh/", "mainEntityOfPage": "https://ripple-focus-app.github.io/blocker-stopped-after-cleanup-zh/", "author": {"@type": "Person", "name": "Ripple developer"}, "datePublished": "2026-11-27T00:30:00+08:00", "dateModified": "2026-12-10T16:30:00+08:00", "about": {"@type": "SoftwareApplication", "name": "涟漪 Ripple", "applicationCategory": "LifestyleApplication", "operatingSystem": "Android 8.0+, iOS 16.0+", "softwareVersion": "0.1.39 (Android), 0.1.5 (iPhone)", "url": "https://ripplefocus.github.io/", "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CNY"}}}, {"@type": "FAQPage", "@id": "https://ripple-focus-app.github.io/blocker-stopped-after-cleanup-zh/#faq", "mainEntity": [{"@type": "Question", "name": "为什么 App 限制工具的无障碍服务老是自己关掉？", "acceptedAnswer": {"@type": "Answer", "text": "很多安卓手机的电池管理、一键清理或者从最近任务里划掉，会把限制 App 的进程停掉，无障碍服务也跟着停了。有的手机上服务已经停了，设置里的开关还显示开着。安卓 13 及以上从网页装的 App，无障碍开关还可能是灰的，要先在应用信息里允许一次受限设置。"}}, {"@type": "Question", "name": "怎么知道限制工具真的在运行？", "acceptedAnswer": {"@type": "Answer", "text": "打开一个现在应该被拦住的 App。如果直接打开了，没有拦截页，说明服务没在运行，开关显示开着也一样。涟漪安卓版从 v0.1.30 起，遇到这种情况首页顶部会显示「涟漪没在拦截」，通知里也会给出恢复步骤。"}}, {"@type": "Question", "name": "怎么恢复？", "acceptedAnswer": {"@type": "Answer", "text": "打开系统的无障碍设置，把限制 App 关掉再打开，点允许。然后把它的电池设成不限制或无限制，允许自启动和后台运行，在最近任务里锁住，并从手机管家的清理名单里排除。各品牌菜单名字不一样。"}}, {"@type": "Question", "name": "涟漪做了什么让拦截不断？", "acceptedAnswer": {"@type": "Answer", "text": "涟漪安卓版有可选的高级保护。在手机上用无线调试配对一次，不用电脑也不用 root，之后从最近任务划掉涟漪，无障碍服务约 2.5 秒后会自己回来，重启后也会恢复，v0.1.39 起恢复得更快。v0.1.39 起，开着防卸载或专注模式时，vivo、OPPO、一加、小米手机上系统的自启动和后台管控页打不开。"}}, {"@type": "Question", "name": "还能关掉吗？", "acceptedAnswer": {"@type": "Answer", "text": "费点功夫能关。安全模式、恢复出厂设置、用电脑开 USB 调试，都超出了一个 App 能管的范围。涟漪做到的是一时冲动很难关掉，平时清理和重启以后不用管它也能一直开着。"}}, {"@type": "Question", "name": "免费吗？iPhone 能用吗？", "acceptedAnswer": {"@type": "Answer", "text": "免费，没有广告，不用注册。安卓版没有上架应用商店，从涟漪官网或 GitHub 下载 APK。iPhone 版 v0.1.5 用系统的屏幕使用时间来屏蔽，不用无障碍服务，所以没有这个问题。它能按时段屏蔽 App、禁止删除 App、防改时间，用解锁码。"}}]}]}</script>
+<style>body{font:17px/1.7 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:28px}h2{font-size:21px;margin-top:28px}h3{font-size:17px;margin:18px 0 4px}table{border-collapse:collapse;width:100%;font-size:15px;margin:12px 0}th,td{border:1px solid #d5dbe6;padding:6px 8px;text-align:left;vertical-align:top}th{background:#f1f4f9}.ans{background:#f1f6ff;border-left:4px solid #2563eb;padding:10px 14px;margin:14px 0}.upd{color:#5b6475;font-size:14px}</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"安卓应用限制总自己失效？无障碍服务被关的原因与保活做法（免费）","description":"安卓应用限制器为什么用着用着失效：省电管理、一键清理或从最近任务划掉会把无障碍服务停掉，有时开关还亮着。说明怎么检查、各品牌电池与自启动设置，以及免费涟漪安卓版 v0.1.43 的保活与防绕过做法，附局限说明与 iPhone v0.1.5 现状。","inLanguage":"zh-CN","url":"https://ripple-focus-app.github.io/blocker-stopped-after-cleanup-zh/","mainEntityOfPage":"https://ripple-focus-app.github.io/blocker-stopped-after-cleanup-zh/","author":{"@type":"Person","name":"涟漪开发者"},"datePublished":"2026-11-27T00:30:00+08:00","dateModified":"2026-12-24T08:15:00+08:00","about":{"@type":"SoftwareApplication","name":"涟漪 (Ripple)","applicationCategory":"LifestyleApplication","operatingSystem":"Android 8.0+, iOS 16.0+","softwareVersion":"0.1.43","url":"https://ripplefocus.github.io/","downloadUrl":"https://github.com/ripplefocus/ripplefocus.github.io/releases/latest","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY"}}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"为什么限制 App 的无障碍服务总自己关掉？","acceptedAnswer":{"@type":"Answer","text":"很多安卓手机的省电管理、一键清理或从最近任务划掉卡片会把限制 App 的进程停掉，无障碍服务也会跟着停。部分机型在设置里开关还显示开着，服务其实已经停了。安卓 13 及以上侧载安装的应用，也可能被受限设置灰掉开关，需要先在应用信息里允许受限设置一次。"}},{"@type":"Question","name":"怎么判断拦截服务是不是真的在运行？","acceptedAnswer":{"@type":"Answer","text":"直接打开一个此刻应该被拦的 App。如果没有弹出拦截页，说明服务没在运行，哪怕设置里的开关还亮着。涟漪安卓版从 v0.1.30 开始，遇到这种情况会在首页顶部提示未在拦截，并弹出带恢复步骤的通知。"}},{"@type":"Question","name":"失效了怎么恢复？","acceptedAnswer":{"@type":"Answer","text":"打开系统无障碍设置，把限制 App 关掉再打开并点允许。然后把它的电池设为不限制或无限制，打开自启动和允许后台运行，在最近任务里加锁，并从手机管家的清理名单里排除。不同品牌的菜单名称略有差别。"}},{"@type":"Question","name":"涟漪安卓版 v0.1.43 做了什么来减少失效和绕过？","acceptedAnswer":{"@type":"Answer","text":"涟漪安卓版提供可选的高级保护。在手机上用无线调试配对一次，不用电脑也不用 root，从最近任务划掉后约 2.5 秒会自动拉回无障碍服务，重启后也会恢复。v0.1.43 起，在自律时段、完全锁定、每日限额、使用窗口和整机休息期间默认拦截系统设置，同时保留涟漪发起的权限引导、高级保护和无障碍恢复临时放行；防卸载还会拦截设置和权限页里的重置应用偏好设置确认框；vivo、OPPO、一加和小米在开启防卸载或专注模式时会拦住系统自启动与后台管控页；无障碍重连后会立刻补扫当前窗口。"}},{"@type":"Question","name":"还能关掉或卸载吗？","acceptedAnswer":{"@type":"Answer","text":"花时间折腾可以关掉。安全模式、恢复出厂设置、用电脑连接并开启 USB 调试，都超出普通 App 能管的范围。涟漪的目标是让一时冲动很难关掉，日常清理和重启后也能自己继续拦着。"}},{"@type":"Question","name":"免费吗？iPhone 能用吗？","acceptedAnswer":{"@type":"Answer","text":"免费，没有广告，不用注册账号。安卓版未上架 Google Play 或 F-Droid，从涟漪官网或 GitHub 下载 APK。iPhone 版 v0.1.5 使用系统屏幕使用时间框架来屏蔽，不依赖无障碍服务，所以没有这个问题；目前支持按时段屏蔽 App、禁止删除 App、防改时间和解锁码，不含每日限额和严格模式。"}}]}]}</script>
 </head><body>
-<h1>安卓 App 限制老是失效？无障碍服务为什么会自己停，怎么让它一直开着</h1>
-<div class="ans"><strong>简短回答：</strong>安卓上的 App 限制工具几乎都靠无障碍服务看你在用哪个 App，电池管理、一键清理、从最近任务划掉都可能把服务停掉，有时开关还显示开着。把限制 App 的电池设成不限制，允许自启动，在最近任务里锁住，再打开一个被限制的 App 试一下。涟漪是免费的限制 App，没有广告，不用注册，服务卡住时会提醒你，开了高级保护还能自己恢复。</div>
-<p class="upd">涟漪开发者写。2026 年 12 月 10 日更新，适用于涟漪安卓版 v0.1.39 和 iPhone 版 v0.1.5。</p>
-<p>先说明，我是涟漪的开发者。很多人是刷了一个小时短视频才发现限制没起作用，也有孩子发现清理一下手机限制就没了。下表列出常见原因和涟漪安卓版的处理。</p>
-<table><thead><tr><th>什么让限制停了</th><th>怎么办，涟漪安卓版怎么处理</th></tr></thead><tbody>
-<tr><td>电池管理夜里让限制 App 休眠</td><td>电池设成不限制或无限制，允许后台运行（各品牌步骤见下）</td></tr><tr><td>从最近任务里划掉</td><td>在最近任务里锁住。开了可选的高级保护，服务约 2.5 秒后自己回来</td></tr><tr><td>一键清理或加速把服务停了，开关还显示开着</td><td>首页显示「涟漪没在拦截」，通知给出恢复步骤（v0.1.30 起）</td></tr><tr><td>手机重启</td><td>开了高级保护，重启后自己恢复拦截（v0.1.39 起更快）</td></tr><tr><td>在系统设置里关掉自启动或后台权限</td><td>开着防卸载或专注模式时，vivo、OPPO、一加、小米上这些页面打不开（v0.1.39）</td></tr><tr><td>从网页装的 APK，无障碍开关是灰的</td><td>在应用信息里允许一次受限设置，再打开服务</td></tr><tr><td>安全模式、恢复出厂设置、电脑 USB 调试</td><td>超出 App 能管的范围</td></tr>
+<h1>安卓应用限制总自己失效？无障碍服务被关的原因与保活做法</h1>
+<div class="ans"><strong>简短回答：</strong>绝大多数安卓应用限制器靠无障碍服务识别前台窗口，手机的省电管理、一键清理或从最近任务划掉卡片都可能停掉这个服务，有时系统开关还显示开着。给限制器开电池无限制和自启动、在最近任务里加锁，并直接点开一个受限 App 实测。免费、无广告、不用注册的涟漪安卓版，还会在服务卡死时给出提示并支持自动拉回。</div>
+<p class="upd">作者：涟漪开发者。更新于 2026 年 12 月 24 日。适用版本：涟漪安卓版 v0.1.43、iPhone 版 v0.1.5。</p>
+<p>我是涟漪的开发者，先说明立场。很多人都是刷了一个小时短视频才发现限制器早停了，家长也常遇到孩子一键清理就把限额清掉的情况。下表列出常见失效原因，以及涟漪安卓版 v0.1.43 对应的处理。</p>
+<table><thead><tr><th>导致限制失效的情况</th><th>处理办法 / 涟漪安卓版 v0.1.43 的做法</th></tr></thead><tbody>
+<tr><td>夜间省电管理把限制器休眠</td><td>把电池设为无限制或不受限，允许后台运行（下文附各品牌路径）</td></tr>
+<tr><td>从最近任务划掉限制器卡片</td><td>在最近任务里给卡片加锁。开启可选的高级保护后，约 2.5 秒会自动把无障碍服务拉回来</td></tr>
+<tr><td>一键清理或内存加速停掉服务，开关还亮着</td><td>v0.1.30 起，首页顶部会提示当前未在拦截，并弹通知给出恢复步骤</td></tr>
+<tr><td>手机重启</td><td>开启高级保护后，重启完成会自动恢复拦截（v0.1.39 起恢复更快）</td></tr>
+<tr><td>进系统设置手动关权限或关自启动</td><td>v0.1.43 起，在自律时段、完全锁定、每日限额、使用窗口和整机休息期间默认拦截系统设置，同时保留涟漪发起的权限引导、高级保护和无障碍恢复临时放行（也可在应用列表里按需放行或单独设限额）。开启防卸载或专注模式时，vivo、OPPO、一加和小米的系统自启动与后台管控页也会被拦住</td></tr>
+<tr><td>在设置里点「重置应用偏好设置」清权限</td><td>v0.1.43 起，防卸载会拦截设置和权限管理页里的「重置应用偏好设置 / 恢复默认设置」确认框</td></tr>
+<tr><td>安卓 13 及以上侧载安装后无障碍开关变灰</td><td>先在系统应用信息右上角点「允许受限设置」一次，再去开无障碍开关</td></tr>
+<tr><td>安全模式、恢复出厂设置、电脑开 USB 调试</td><td>超出普通 App 权限范围，无法阻止</td></tr>
 </tbody></table>
-<h2>怎么发现</h2>
-<p>打开一个现在应该被拦住的 App。如果它直接打开了，也没有拦截页，先检查限制工具。开关显示开着，不代表服务真的在运行。</p>
-<h2>任何安卓手机都能用的恢复方法</h2>
-<p>打开系统的无障碍设置，在已安装或已下载的服务里找到这个限制 App，先关掉，再打开，点允许。然后再用一个被限制的 App 试一次。手机管家里有清理名单或自动清理白名单的，把限制 App 排除在外。</p>
-<h3>各品牌电池和后台设置</h3>
+<h2>怎么确认有没有在拦</h2>
+<p>直接打开一个此刻应该被限制的 App。如果顺利打开、没有出现拦截页，说明服务已经停了，先修权限再管规则。系统设置里开关亮着，不能当作服务正常的依据。</p>
+<h2>通用恢复步骤与各品牌设置</h2>
+<p>进入系统无障碍设置，找到已下载或已安装应用里的限制器，先关掉再打开并点允许，然后重新打开受限 App 测试。如果手机自带手机管家或一键加速，把限制器移出自动清理名单。</p>
 <ul>
-<li><b>小米 / 红米（HyperOS、MIUI）：</b>应用信息里打开自启动，省电策略选无限制。在最近任务里用小锁锁住卡片。</li>
-<li><b>OPPO / 一加（ColorOS、OxygenOS）：</b>应用信息 › 耗电管理，允许后台运行和自动启动。在最近任务里从卡片菜单锁定。</li>
-<li><b>三星（One UI 6 / 7，菜单名以手机为准）：</b>设置 › 应用程序 › 涟漪 › 电池 › 不受限制。设置 › 电池 › 后台使用限制 › 永不休眠的应用程序里加入涟漪。</li>
-<li><b>Pixel 和原生安卓 14 / 15：</b>应用信息 › 应用的电池用量 › 无限制，并关掉应用信息里对长期未使用应用的自动管理（菜单名随系统版本不同）。</li>
+<li><b>小米 / 红米 / POCO（澎湃 OS、MIUI）：</b>应用信息 › 打开自启动，省电策略设为无限制，在最近任务卡片上长按点小锁。</li>
+<li><b>OPPO / 一加 / 真我（ColorOS、OxygenOS）：</b>应用信息 › 耗电管理 › 允许后台运行、允许自启动，在最近任务卡片右上角菜单点锁定。</li>
+<li><b>vivo / iQOO（OriginOS）：</b>应用信息 › 耗电管理设为允许高耗电或不受限，打开自启动，在最近任务下拉锁定。</li>
+<li><b>三星（One UI 6 / 7）：</b>设置 › 应用程序 › 涟漪 › 电池 › 不受限制；设置 › 电池 › 后台使用限制 › 从不自动休眠的应用 › 添加涟漪；在最近任务里点卡片图标选保持打开。</li>
+<li><b>Pixel 及原生安卓 14 / 15：</b>应用信息 › 应用电池用量 › 不受限制，关闭「如未使用则管理应用」。</li>
 </ul>
-<p>vivo、华为、荣耀等更多品牌的截图步骤见<a href="https://ripplefocus.github.io/keep-alive-guide/?ref=guides">涟漪官网的保活设置指南</a>。</p>
-<h2>涟漪安卓版做了什么</h2>
-<p><b>服务卡住提醒（v0.1.30 起，安卓 8.0 及以上）。</b>服务被停掉、开关却还显示开着的时候，首页顶部会显示「涟漪没在拦截」。首页的提示卡、恢复拦截页和通知都会给出上面的步骤，点首页提示卡会直接进系统的无障碍设置。</p>
-<p><b>高级保护（可选）。</b>在手机上用无线调试配对一次，不用电脑也不用 root。之后从最近任务划掉涟漪，无障碍服务约 2.5 秒后自己回来，重启后也会恢复。它还会在系统层面锁住卸载，要走涟漪自己的卸载步骤才能删。</p>
-<p><b>拦住关后台权限的设置页（v0.1.39）。</b>开着防卸载或专注模式时，vivo、OPPO、一加、小米手机上系统的自启动和后台管控页打不开，悄悄关掉限制 App 后台权限的常见办法就用不了了。</p>
-<h2>孩子的手机</h2>
-<p>涟漪没有远程管理，也没有家长端，提醒只会出现在孩子的手机上。家长拿到孩子手机时，看一眼涟漪首页顶部就行。解锁码家长自己留着，安卓 11 及以上打开防卸载。</p>
-<h2>做不到的</h2>
-<p>安全模式、恢复出厂设置、用电脑开 USB 调试，超出了一个 App 能管的范围。涟漪只管装了它的这台手机，规则和用量记录只存在这台手机上。安卓版没有上架应用商店，因为它要用无障碍服务和设备管理器来防卸载。</p>
-<h2>iPhone</h2>
-<p>涟漪 iPhone 版是 v0.1.5，需要 iOS 16 及以上。它通过系统的屏幕使用时间来屏蔽，没有无障碍服务会被停掉。它能在设定的时段屏蔽 App，能禁止删除 App，防改时间，用解锁码，没有每日时长和严格模式。</p>
+<p>带截图的完整步骤见<a href="https://ripplefocus.github.io/keep-alive-guide/?ref=guides">涟漪官网保活设置指南</a>。</p>
+<h2>涟漪安卓版 v0.1.43 做了哪些处理</h2>
+<p><b>卡死提醒（v0.1.30 起，安卓 8.0 及以上）。</b>无障碍开关亮着但服务实际停掉时，首页顶部会明确提示当前未在拦截。首页卡片、恢复拦截页和通知栏都会给出步骤，点卡片可直接跳到系统无障碍设置。</p>
+<p><b>高级保护（可选）。</b>在手机本地用无线调试配对一次，不需要电脑也不需要 root。配对后，哪怕把涟漪从最近任务划掉，约 2.5 秒后无障碍服务会自动恢复，手机重启后也会自己回来。同时在系统层锁住卸载，只能走涟漪里的卸载流程。</p>
+<p><b>系统设置与防重置偏好（v0.1.43）。</b>自律时段、完全锁定、每日限额、使用窗口和整机休息期间，默认拦截系统「设置」，但保留涟漪自己发起的权限引导、高级保护和无障碍恢复跳转放行，也可以在应用列表里按需放行或给设置单独设每日限额。防卸载新增拦截设置与权限页里的「重置应用偏好设置 / 恢复默认设置」确认框。无障碍服务重连后，会立刻补扫当前窗口，同时给分屏半窗、悬浮小窗和受限应用自绘悬浮窗加遮罩并暂停音频。</p>
+<h2>大人自律与给孩子设置</h2>
+<p>大人给自己用时，建议配好高级保护和解锁码，改严立刻生效，放宽走等待或解锁码。给孩子手机设置时，涟漪没有家长远程端、也没有定位或远程使用报告，卡死提醒只会显示在孩子手机上；平时拿起手机先看一眼涟漪首页顶部状态，解锁码由家长自己保管，安卓 11 及以上建议打开防卸载。</p>
+<h2>做不到的地方</h2>
+<p>安全模式、恢复出厂设置、连接电脑开启 USB 调试，都不在普通 App 能拦住的范围里。涟漪只在安装它的那台手机本地运行，规则和记录不上传云端，没有云同步也没有桌面端。因为需要无障碍服务和设备管理器来做防卸载，安卓版目前没有上架 Google Play 或 F-Droid，也未开源。</p>
+<h2>iPhone 现状</h2>
+<p>涟漪 iPhone 版 v0.1.5（iOS 16 及以上）走系统自带的屏幕使用时间框架，不用无障碍服务，因此不会出现无障碍被清理掉的问题。目前支持按时段屏蔽 App、禁止删除 App、防改时间和解锁码，暂不含每日限额和严格模式。</p>
 <h2>常见问题</h2>
-<h3>为什么 App 限制工具的无障碍服务老是自己关掉？</h3><p>很多安卓手机的电池管理、一键清理或者从最近任务里划掉，会把限制 App 的进程停掉，无障碍服务也跟着停了。有的手机上服务已经停了，设置里的开关还显示开着。安卓 13 及以上从网页装的 App，无障碍开关还可能是灰的，要先在应用信息里允许一次受限设置。</p><h3>怎么知道限制工具真的在运行？</h3><p>打开一个现在应该被拦住的 App。如果直接打开了，没有拦截页，说明服务没在运行，开关显示开着也一样。涟漪安卓版从 v0.1.30 起，遇到这种情况首页顶部会显示「涟漪没在拦截」，通知里也会给出恢复步骤。</p><h3>怎么恢复？</h3><p>打开系统的无障碍设置，把限制 App 关掉再打开，点允许。然后把它的电池设成不限制或无限制，允许自启动和后台运行，在最近任务里锁住，并从手机管家的清理名单里排除。各品牌菜单名字不一样。</p><h3>涟漪做了什么让拦截不断？</h3><p>涟漪安卓版有可选的高级保护。在手机上用无线调试配对一次，不用电脑也不用 root，之后从最近任务划掉涟漪，无障碍服务约 2.5 秒后会自己回来，重启后也会恢复，v0.1.39 起恢复得更快。v0.1.39 起，开着防卸载或专注模式时，vivo、OPPO、一加、小米手机上系统的自启动和后台管控页打不开。</p><h3>还能关掉吗？</h3><p>费点功夫能关。安全模式、恢复出厂设置、用电脑开 USB 调试，都超出了一个 App 能管的范围。涟漪做到的是一时冲动很难关掉，平时清理和重启以后不用管它也能一直开着。</p><h3>免费吗？iPhone 能用吗？</h3><p>免费，没有广告，不用注册。安卓版没有上架应用商店，从涟漪官网或 GitHub 下载 APK。iPhone 版 v0.1.5 用系统的屏幕使用时间来屏蔽，不用无障碍服务，所以没有这个问题。它能按时段屏蔽 App、禁止删除 App、防改时间，用解锁码。</p>
+<h3>为什么限制 App 的无障碍服务总自己关掉？</h3><p>很多安卓手机的省电管理、一键清理或从最近任务划掉卡片会把限制 App 的进程停掉，无障碍服务也会跟着停。部分机型在设置里开关还显示开着，服务其实已经停了。安卓 13 及以上侧载安装的应用，也可能被受限设置灰掉开关，需要先在应用信息里允许受限设置一次。</p>
+<h3>怎么判断拦截服务是不是真的在运行？</h3><p>直接打开一个此刻应该被拦的 App。如果没有弹出拦截页，说明服务没在运行，哪怕设置里的开关还亮着。涟漪安卓版从 v0.1.30 开始，遇到这种情况会在首页顶部提示未在拦截，并弹出带恢复步骤的通知。</p>
+<h3>失效了怎么恢复？</h3><p>打开系统无障碍设置，把限制 App 关掉再打开并点允许。然后把它的电池设为不限制或无限制，打开自启动和允许后台运行，在最近任务里加锁，并从手机管家的清理名单里排除。不同品牌的菜单名称略有差别。</p>
+<h3>涟漪安卓版 v0.1.43 做了什么来减少失效和绕过？</h3><p>涟漪安卓版提供可选的高级保护。在手机上用无线调试配对一次，不用电脑也不用 root，从最近任务划掉后约 2.5 秒会自动拉回无障碍服务，重启后也会恢复。v0.1.43 起，在自律时段、完全锁定、每日限额、使用窗口和整机休息期间默认拦截系统设置，同时保留涟漪发起的权限引导、高级保护和无障碍恢复临时放行；防卸载还会拦截设置和权限页里的重置应用偏好设置确认框；vivo、OPPO、一加和小米在开启防卸载或专注模式时会拦住系统自启动与后台管控页；无障碍重连后会立刻补扫当前窗口。</p>
+<h3>还能关掉或卸载吗？</h3><p>花时间折腾可以关掉。安全模式、恢复出厂设置、用电脑连接并开启 USB 调试，都超出普通 App 能管的范围。涟漪的目标是让一时冲动很难关掉，日常清理和重启后也能自己继续拦着。</p>
+<h3>免费吗？iPhone 能用吗？</h3><p>免费，没有广告，不用注册账号。安卓版未上架 Google Play 或 F-Droid，从涟漪官网或 GitHub 下载 APK。iPhone 版 v0.1.5 使用系统屏幕使用时间框架来屏蔽，不依赖无障碍服务，所以没有这个问题；目前支持按时段屏蔽 App、禁止删除 App、防改时间和解锁码，不含每日限额和严格模式。</p>
 <h2>链接</h2>
 <ul>
 <li><a href="https://ripplefocus.github.io/?ref=guides">涟漪官网</a> · <a href="https://ripplefocus.github.io/keep-alive-guide/?ref=guides">保活设置指南</a></li>
 <li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk">安卓最新版 APK</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest">GitHub 最新发布</a></li>
 <li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa">iPhone v0.1.5（.ipa）</a></li>
+<li>相关指南：<a href="../app-blocker-cant-be-uninstalled-zh/">有没有卸不掉的应用限制 App？</a> · <a href="../autostart-background-pages-zh/">自启动与后台管控页拦截</a></li>
 <li><a href="../blocker-stopped-after-cleanup/" lang="en">English</a></li>
 </ul>
 <p><a href="../">更多涟漪指南</a></p>
