@@ -1,27 +1,139 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>The old phone in the drawer: when a child or you switch to a spare phone after the limit</title>
-<meta name="description" content="Limits on the main phone work, then the old phone comes out of the drawer. What helps for adults and for parents, and what Ripple for Android v0.1.28 and iPhone v0.1.5 can and cannot do about spare phones.">
+<title>The old phone in the drawer: how to stop switching to a spare phone after your limit</title>
+<meta name="description" content="Limits on the main phone work until the old phone or tablet comes out of the drawer. Practical steps for adults and parents, plus what Ripple for Android (v0.1.44) and iPhone (v0.1.5) can and cannot do on spare devices.">
 <link rel="canonical" href="https://ripple-focus-app.github.io/spare-phone/">
 <link rel="alternate" hreflang="zh-CN" href="https://ripple-focus-app.github.io/spare-phone-zh/">
 <link rel="alternate" type="application/atom+xml" title="Ripple guides" href="https://ripple-focus-app.github.io/feed.xml">
-<style>body{font:17px/1.6 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:28px}h2{font-size:21px;margin-top:28px}</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "The old phone in the drawer: when a child or you switch to a spare phone after the limit", "description": "Limits on the main phone work, then the old phone comes out of the drawer. What helps for adults and for parents, and what Ripple for Android v0.1.28 and iPhone v0.1.5 can and cannot do about spare phones.", "inLanguage": "en", "url": "https://ripple-focus-app.github.io/spare-phone/", "mainEntityOfPage": "https://ripple-focus-app.github.io/spare-phone/", "author": {"@type": "Person", "name": "Ripple developer"}, "datePublished": "2026-11-25T21:14:27+08:00", "dateModified": "2026-11-25T21:14:27+08:00", "about": {"@type": "SoftwareApplication", "name": "Ripple", "applicationCategory": "LifestyleApplication", "operatingSystem": "Android, iOS 16.0+", "url": "https://ripplefocus.github.io/", "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}</script>
+<style>body{font:17px/1.6 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:28px}h2{font-size:21px;margin-top:28px}h3{font-size:18px;margin-top:20px}table{border-collapse:collapse;width:100%;margin:16px 0;font-size:15px}th,td{border:1px solid #d1d5db;padding:8px 10px;text-align:left;vertical-align:top}th{background:#f3f4f6}.box{background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:14px 16px;margin:16px 0}</style>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "The old phone in the drawer: how to stop switching to a spare phone after your limit",
+      "description": "Limits on the main phone work until the old phone or tablet comes out of the drawer. Practical steps for adults and parents, plus what Ripple for Android (v0.1.44) and iPhone (v0.1.5) can and cannot do on spare devices.",
+      "inLanguage": "en",
+      "url": "https://ripple-focus-app.github.io/spare-phone/",
+      "mainEntityOfPage": "https://ripple-focus-app.github.io/spare-phone/",
+      "author": {
+        "@type": "Person",
+        "name": "Ripple developer"
+      },
+      "datePublished": "2026-11-25T21:14:27+08:00",
+      "dateModified": "2026-12-25T06:12:00+08:00",
+      "about": {
+        "@id": "https://ripplefocus.github.io/#ripple-software"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://ripplefocus.github.io/#ripple-software",
+      "name": "Ripple",
+      "softwareVersion": "0.1.44",
+      "applicationCategory": "LifestyleApplication",
+      "operatingSystem": "Android 8.0+, iOS 16.0+",
+      "url": "https://ripplefocus.github.io/en/?ref=guides",
+      "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest?ref=guides",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can Ripple sync my rules from my main phone to an old spare phone or tablet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Ripple has no account, no cloud sync and no remote management. Each Android phone or tablet is set up on its own in person, which also means it works on Wi-Fi-only spare phones with no SIM card."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "If someone reboots the spare phone or kills the app, does today's usage reset to zero?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Starting with Ripple for Android v0.1.44, today's per-app usage is kept across process kills and device restarts, so rebooting a spare phone does not clear the day's timer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What stops me or my child from loosening the rules on a spare Android phone late at night?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tightening a rule takes effect right away, while loosening requires either Wait a while (15 minutes by default, selectable up to 30 minutes, 1, 2, 4, 8 or 12 hours in v0.1.44) or an unlock code (8 to 12 characters in code-only mode; strict mode caps unlocks at 3 per day with a 72-hour reset)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can Ripple run on a very old iPhone kept in a drawer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ripple for iPhone (v0.1.5) requires iOS 16.0 or later and supports scheduled blocking, preventing app deletion, clock-change resistance and an unlock code. Older iPhones stuck below iOS 16 cannot install it and are best reset and stored away."
+          }
+        }
+      ]
+    }
+  ]
+}</script>
 </head><body>
-<h1>The old phone in the drawer</h1>
-<p>I am the developer of Ripple, a free app blocker, so keep that in mind. Many families have an old phone or two at home. Parents set up limits on the child's phone, and a few days later the child is watching videos on the old one over Wi-Fi. Adults do the same thing. The main phone locks at 11 pm, so the spare phone on the nightstand takes over.</p>
-<h2>Start with the phones themselves</h2>
-<p>Count every phone and tablet in the house that still turns on and can join Wi-Fi. A device you no longer use can be reset and given away, or kept in a place the child cannot reach, with the charger stored somewhere else. For your own spare phone, signing out of the video and social apps on it is often enough, because logging back in takes effort at midnight. If the router lets you, you can also stop the old device from joining Wi-Fi.</p>
-<h2>Android, for yourself</h2>
-<p>Any app blocker, Ripple included, only controls the phone it is installed on. Ripple has no account and no remote management, so each phone is set up on its own. If you really want the spare phone, install Ripple for Android v0.1.28 (Android 8.0 or later) on it too and copy the same rules by hand: a night schedule, daily limits for the apps you drift into, or one daily total shared by all limited apps. Making a rule looser needs a wait of 15 minutes by default (30 minutes, 1 hour or 2 hours can be chosen) or an unlock code.</p>
-<h2>Android, for a child</h2>
-<p>Set up the same rules on every Android device the child can reach, including the old phone and a tablet. Keep the unlock code yourself, turn on strict mode, and turn on Anti-Uninstall on Android 11 and later, so the app cannot simply be removed. Ripple also resists changing the clock to skip a schedule. Talk with the child about it. If the old phone shows up again, a calm talk about why the limit exists usually works better than a new trick.</p>
-<h2>iPhone</h2>
-<p>Ripple for iPhone is still v0.1.5 and needs iOS 16 or later, so a very old iPhone may not run it. It blocks chosen apps during time windows, prevents deleting apps, resists clock changes and uses an unlock code. It has no daily limits and no daily total. An old iPhone that is stuck below iOS 16 is best reset and put away.</p>
+<h1>The old phone in the drawer: how to stop switching to a spare phone after your limit</h1>
+<p>I am the developer of Ripple, a free app blocker, so keep that in mind. Many homes have an old phone or tablet sitting in a drawer. Parents set up limits on a child's main phone, and a few days later the child is watching videos on the old one over Wi-Fi. Adults do the same thing. The main phone locks at 23:00, so the spare phone on the nightstand takes over.</p>
+
+<div class="box">
+<strong>Short answer:</strong> Any app blocker only controls the device it is installed on. First count every old phone and tablet that can still join Wi-Fi, then remove or store the ones nobody needs. For spare Android devices you keep active, install Ripple for Android (v0.1.44, Android 8.0+) on each one and mirror your schedules, shared daily total, 15-minute to 12-hour wait delay or unlock code, and Anti-Uninstall (Android 11+). Ripple has no account or cloud sync, so each device is configured locally.
+</div>
+
+<h2>Start with the devices themselves</h2>
+<p>Walk through the house and list every old phone and tablet that still powers on and connects to Wi-Fi. Devices nobody uses anymore are easiest to factory reset and give away, sell, or store out of reach with their chargers kept elsewhere. On an adult's own backup phone, signing out of video and social apps and turning off password autofill often creates enough friction at midnight. If your home router supports device schedules or MAC blocking, you can also cut Wi-Fi access for unused devices overnight.</p>
+
+<h2>Common spare-phone workarounds and how Ripple (Android v0.1.44) handles them</h2>
+<table>
+<thead><tr><th>Workaround on a spare device</th><th>What to do + Ripple Android v0.1.44 behavior</th></tr></thead>
+<tbody>
+<tr><td>Picking up a Wi-Fi-only old Android phone or tablet</td><td>Install Ripple locally on every Android device kept in use. It needs no SIM card, account or internet connection to enforce schedules and limits.</td></tr>
+<tr><td>Rebooting the spare phone or killing Ripple to clear today's timer</td><td>In v0.1.44, today's per-app usage is preserved across process kills and device restarts, so rebooting does not reset usage back to 0 minutes.</td></tr>
+<tr><td>Loosening rules on the spare phone late at night</td><td>Tightening a rule applies immediately. Loosening requires Wait a while (15 minutes default; 15m, 30m, 1h, 2h, 4h, 8h or 12h selectable in v0.1.44) or an unlock code (code-only mode 8 to 12 characters; strict mode caps unlocks at 3 per day with a 72-hour reset).</td></tr>
+<tr><td>Uninstalling Ripple or resetting app preferences</td><td>Anti-Uninstall on Android 11+ intercepts uninstall screens and "Reset app preferences" confirmation dialogs. System Settings is blocked by default, with temporary allowances for permission setup, advanced protection and accessibility recovery.</td></tr>
+<tr><td>Using split-screen, floating windows or an external screen on a tablet</td><td>Ripple masks restricted apps across split-screen halves, floating windows, external displays and app overlays, pauses audio, and runs an immediate rescan when Accessibility reconnects.</td></tr>
+<tr><td>Changing the system clock on an offline spare phone</td><td>Clock-change resistance prevents skipping a bedtime or study window by moving the device time forward or back.</td></tr>
+<tr><td>Watching Reels, Shorts or opening web versions in Chrome</td><td>Blocks Instagram Reels and YouTube Shorts feeds, and supports up to 100 manually added blocked domains in Android Chrome (domain list only, no keyword or adult-content filter).</td></tr>
+<tr><td>Safe Mode, factory reset, USB debugging or an old iPhone below iOS 16</td><td>No user-level blocker can stop Safe Mode, factory reset or adb. Old iPhones below iOS 16 cannot install Ripple iPhone v0.1.5 and are best reset and put away.</td></tr>
+</tbody>
+</table>
+
+<h2>Android, for yourself (v0.1.44)</h2>
+<p>If you keep a spare Android phone for banking, two-factor codes or work, install Ripple for Android v0.1.44 (Android 8.0 or later) on it and mirror the rules from your main phone by hand. Useful building blocks include:</p>
+<ul>
+<li><strong>Schedules and single-app windows:</strong> Lock entertainment apps overnight, or set a specific app to "only allow during set hours" so a spare phone stays strictly for utility apps outside your chosen window.</li>
+<li><strong>Daily limits and shared daily total:</strong> Set weekday and weekend limits per app, or put all video, game and social apps into one shared daily total. You can also cap daily open counts and add a 5 to 30 second wait before an app opens.</li>
+<li><strong>Local usage view:</strong> Check 7-day and 30-day usage locally on the device, with 7-day suggestions for daily limits.</li>
+<li><strong>One-tap lock and Special Days:</strong> Turn on Full Lock (with optional break windows) when your routine shifts, or use Special Days for travel and holidays without rewriting your normal schedule.</li>
+<li><strong>Longer cooling-off delays:</strong> On a spare phone that only tempts you at night, setting Wait a while to 4, 8 or 12 hours (added in v0.1.44) keeps a late-night impulse from unlocking the device before morning.</li>
+</ul>
+
+<h2>Android, for a child (set up in person)</h2>
+<p>Set up Ripple in person on every Android phone and tablet the child can reach. Keep the unlock code yourself, turn on strict mode (or code-only mode with an 8 to 12 character code), enable Anti-Uninstall on Android 11+, and keep clock-change protection active. Because Ripple has no remote management, any rule change happens on the device itself. Pair the technical boundary with a clear conversation; when an old phone reappears, talking calmly about why the limit exists usually holds up better than hiding devices without explanation.</p>
+
+<h2>iPhone status (v0.1.5, iOS 16+)</h2>
+<p>Ripple for iPhone is v0.1.5 and requires iOS 16.0 or later. It blocks chosen apps during scheduled time windows, prevents deleting apps through Screen Time, resists clock changes and uses an unlock code. It does not have daily minute limits, a shared daily total, open-count caps or website blocking. If an old iPhone in the drawer cannot update to iOS 16, it cannot run Ripple; reset it and store it away.</p>
+
+<h2>Honest limitations</h2>
+<ul>
+<li>Ripple is built to make impulsive bypasses hard, and cannot promise to be impossible to bypass. Android Safe Mode, factory reset and USB debugging (adb) from a computer can still remove or disable any user-level app blocker.</li>
+<li>No account, no cloud sync, no remote parental control, no desktop app, no keyword web filtering, no adult-content filter and no in-app purchase blocking. Website blocking is limited to up to 100 manually added domains in Android Chrome.</li>
+<li>Ripple is free with no ads and no in-app purchases. Installers are currently published on the official website and GitHub Releases (Android APK and iPhone .ipa), and it is not on Google Play or F-Droid.</li>
+</ul>
+
 <h2>Links</h2>
 <ul>
-<li><a href="https://ripplefocus.github.io/">Ripple website</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk">Latest Android APK</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest">Latest GitHub release</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa">iPhone v0.1.5 (.ipa)</a></li>
-<li><a href="../spare-phone-zh/" lang="zh-CN">中文</a></li>
+<li><a href="https://ripplefocus.github.io/en/?ref=guides">Ripple website</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk?ref=guides">Latest Android APK (v0.1.44)</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest?ref=guides">Latest GitHub release</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa?ref=guides">iPhone v0.1.5 (.ipa)</a></li>
+<li><a href="../spare-phone-zh/" lang="zh-CN">中文版</a></li>
 </ul>
 <p><a href="../">More Ripple guides</a></p>
 </body></html>

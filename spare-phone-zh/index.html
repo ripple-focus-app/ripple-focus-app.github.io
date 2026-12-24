@@ -1,27 +1,139 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>家里的旧手机：限制一到就换备用机刷，大人孩子都怎么办</title>
-<meta name="description" content="主力手机限上了，抽屉里的旧手机又拿出来刷。大人自己和家长给孩子分别怎么办，涟漪安卓 v0.1.28 和 iPhone v0.1.5 对备用机能做什么、做不到什么。">
+<title>家里的旧手机：限制一到就换备用机刷，大人和孩子分别怎么办</title>
+<meta name="description" content="主力手机限上了，抽屉里的旧手机和平板又拿出来连 Wi-Fi 刷。大人自律和家长给孩子设置分别怎么做，以及涟漪安卓 v0.1.44 和 iPhone v0.1.5 对备用机能做什么、做不到什么。">
 <link rel="canonical" href="https://ripple-focus-app.github.io/spare-phone-zh/">
 <link rel="alternate" hreflang="en" href="https://ripple-focus-app.github.io/spare-phone/">
 <link rel="alternate" type="application/atom+xml" title="Ripple guides" href="https://ripple-focus-app.github.io/feed.xml">
-<style>body{font:17px/1.8 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:26px}h2{font-size:20px;margin-top:28px}</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "家里的旧手机：限制一到就换备用机刷，大人孩子都怎么办", "description": "主力手机限上了，抽屉里的旧手机又拿出来刷。大人自己和家长给孩子分别怎么办，涟漪安卓 v0.1.28 和 iPhone v0.1.5 对备用机能做什么、做不到什么。", "inLanguage": "zh-CN", "url": "https://ripple-focus-app.github.io/spare-phone-zh/", "mainEntityOfPage": "https://ripple-focus-app.github.io/spare-phone-zh/", "author": {"@type": "Person", "name": "Ripple developer"}, "datePublished": "2026-11-25T21:14:27+08:00", "dateModified": "2026-11-25T21:14:27+08:00", "about": {"@type": "SoftwareApplication", "name": "涟漪 Ripple", "applicationCategory": "LifestyleApplication", "operatingSystem": "Android, iOS 16.0+", "url": "https://ripplefocus.github.io/", "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}</script>
+<style>body{font:17px/1.8 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:26px}h2{font-size:20px;margin-top:28px}h3{font-size:17px;margin-top:20px}table{border-collapse:collapse;width:100%;margin:16px 0;font-size:15px}th,td{border:1px solid #d1d5db;padding:8px 10px;text-align:left;vertical-align:top}th{background:#f3f4f6}.box{background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:14px 16px;margin:16px 0}</style>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "家里的旧手机：限制一到就换备用机刷，大人和孩子分别怎么办",
+      "description": "主力手机限上了，抽屉里的旧手机和平板又拿出来连 Wi-Fi 刷。大人自律和家长给孩子设置分别怎么做，以及涟漪安卓 v0.1.44 和 iPhone v0.1.5 对备用机能做什么、做不到什么。",
+      "inLanguage": "zh-CN",
+      "url": "https://ripple-focus-app.github.io/spare-phone-zh/",
+      "mainEntityOfPage": "https://ripple-focus-app.github.io/spare-phone-zh/",
+      "author": {
+        "@type": "Person",
+        "name": "Ripple developer"
+      },
+      "datePublished": "2026-11-25T21:14:27+08:00",
+      "dateModified": "2026-12-25T06:12:00+08:00",
+      "about": {
+        "@id": "https://ripplefocus.github.io/#ripple-software"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://ripplefocus.github.io/#ripple-software",
+      "name": "涟漪 Ripple",
+      "softwareVersion": "0.1.44",
+      "applicationCategory": "LifestyleApplication",
+      "operatingSystem": "Android 8.0+, iOS 16.0+",
+      "url": "https://ripplefocus.github.io/?ref=guides",
+      "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest?ref=guides",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "涟漪能把主力手机的规则同步到旧手机或平板上吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不能。涟漪没有账号、云端同步和远程管理，每台安卓手机或平板都需要当面分别设置。反过来，这让没有插卡、只连 Wi-Fi 的旧备用机也能照常本地运行。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "把备用机重启或强杀涟漪，当天的用时会清零吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不会。涟漪安卓 v0.1.44 修复了进程被杀或重启后当天各 App 用时清零的问题，重启备用机不会把当天的计时清空。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "半夜拿备用机想临时放宽规则怎么办？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "规则改严立刻生效，改松必须走「等一会儿」（默认 15 分钟，v0.1.44 可选 15/30 分钟和 1/2/4/8/12 小时）或输入解锁码（仅解锁码模式 8 到 12 位；严格模式每天最多解锁 3 次，72 小时重置）。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "抽屉里很老的 iPhone 能装涟漪吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "涟漪 iPhone 版（v0.1.5）需要 iOS 16.0 及以上，支持按时段屏蔽、防止删除 App、防改时间和解锁码。升不到 iOS 16 的老 iPhone 无法安装，建议恢复出厂设置后收起来。"
+          }
+        }
+      ]
+    }
+  ]
+}</script>
 </head><body>
-<h1>家里的旧手机</h1>
-<p>先说明，我是免费手机限制 App 涟漪的开发者。很多家里都有一两台换下来的旧手机。家长给孩子的手机设好限制，过几天发现孩子连着家里 Wi-Fi 用旧手机看视频。大人也一样，主力手机晚上 11 点锁了，床头那台备用机就接着刷。</p>
-<h2>先把手机清点一遍</h2>
-<p>把家里还能开机、还能连 Wi-Fi 的手机和平板都数一遍。不用的设备可以恢复出厂设置送人，或者放到孩子拿不到的地方，充电器另外收起来。大人自己的备用机，把上面的短视频和社交 App 退出登录往往就够了，半夜重新登录挺麻烦。路由器支持的话，也可以不让旧设备连 Wi-Fi。</p>
-<h2>安卓：大人自己</h2>
-<p>任何限制 App 都只管装了它的那台手机，涟漪也一样。涟漪没有账号，也没有远程管理，每台手机要分别设置。如果备用机确实要用，就在上面也装涟漪安卓 v0.1.28（安卓 8.0 及以上），手动设成一样的规则：晚上的时段、常刷 App 的每日时长，或者所有自律 App 共用一个每天总时长。放宽规则要等一会儿，默认 15 分钟，也可以选 30 分钟、1 小时、2 小时，或者输入解锁码。</p>
-<h2>安卓：家长给孩子设</h2>
-<p>孩子能拿到的每台安卓设备都设上同样的规则，旧手机和平板都算。解锁码家长拿着，打开严格模式，安卓 11 及以上再开防卸载，这样不能直接把 App 删掉。涟漪也能防止改系统时间跳过时段。最好跟孩子说清楚。旧手机再被翻出来的时候，平心静气聊聊为什么要限制，通常比再加一个新办法管用。</p>
-<h2>iPhone</h2>
-<p>涟漪 iPhone 版仍是 v0.1.5，需要 iOS 16 及以上，太旧的 iPhone 可能装不了。它能在设定的时段屏蔽选中的 App，还能禁止删除 App、防改时间、用解锁码。它没有每日时长，也没有每天总时长。升级不到 iOS 16 的旧 iPhone，建议恢复出厂设置后收起来。</p>
+<h1>家里的旧手机：限制一到就换备用机刷，大人和孩子分别怎么办</h1>
+<p>先说明，我是免费手机限制 App 涟漪的开发者。很多家里都有一两台换下来的旧手机或平板放在抽屉里。家长给孩子的主力手机设好限制，过几天发现孩子连着家里 Wi-Fi 用旧手机看视频。大人也一样，主力手机晚上 23:00 锁了，床头那台备用机就接着刷。</p>
+
+<div class="box">
+<strong>先说结论：</strong>任何限制 App 都只能管住装了它的那台设备。第一步是把家里还能开机连 Wi-Fi 的旧手机和平板清点一遍，不用的先收走或处理掉。还要继续用的安卓备用机，在每台设备上都装上涟漪安卓 v0.1.44（安卓 8.0 及以上），分别设好时段、共用每日总时长、15 分钟到 12 小时「等一会儿」或解锁码以及防卸载（安卓 11+）。涟漪没有账号和云端同步，每台设备都在本地独立生效。
+</div>
+
+<h2>先把家里的设备清点一遍</h2>
+<p>把家里还能开机、还能连 Wi-Fi 的旧手机和平板都数一遍。平时用不上的设备，最省心的做法是恢复出厂设置后送人、卖掉，或者收到孩子拿不到的地方，充电器另外收起来。大人自己的备用机，把上面的短视频和社交 App 退出登录、关掉密码自动填充，半夜想重新登录时往往就会停下来。如果家里路由器支持按设备断网或定时停 Wi-Fi，也可以在夜间关掉闲置旧设备的上网权限。</p>
+
+<h2>备用机常见绕过动作与涟漪（安卓 v0.1.44）处理对照</h2>
+<table>
+<thead><tr><th>备用机上常见的绕过方式</th><th>应对办法与涟漪安卓 v0.1.44 处理方式</th></tr></thead>
+<tbody>
+<tr><td>拿不插卡的旧安卓手机或平板连 Wi-Fi 继续刷</td><td>在每台留用的安卓设备上本地安装涟漪，无需 SIM 卡、账号或联网即可按规则拦截。</td></tr>
+<tr><td>重启备用机或强杀涟漪，试图把当天用时清零</td><td>v0.1.44 修复了进程被杀或重启后当天各 App 用时清零的问题，重启不会清空当天计时。</td></tr>
+<tr><td>半夜随手把备用机规则改松</td><td>改严立刻生效；改松必须走「等一会儿」（默认 15 分钟，v0.1.44 可选 15/30 分钟和 1/2/4/8/12 小时）或输解锁码（仅解锁码模式 8 到 12 位；严格模式每天最多 3 次，72 小时重置）。</td></tr>
+<tr><td>卸载涟漪或点「重置应用偏好设置」</td><td>安卓 11 及以上开启防卸载可拦截卸载页与「重置应用偏好设置」确认框；默认拦截系统「设置」，仅保留权限引导、高级保护和无障碍恢复的临时放行。</td></tr>
+<tr><td>在平板或旧手机上用分屏、悬浮小窗、外接屏</td><td>支持对分屏半窗、悬浮小窗、外接双屏和应用悬浮层加遮罩并暂停音频，无障碍服务重连后立即补扫。</td></tr>
+<tr><td>在离线旧手机上手动改系统时间跳过时段</td><td>支持防改时间，往前或往回调系统时钟无法跳过已设定的屏蔽时段。</td></tr>
+<tr><td>刷 Reels、Shorts 或在浏览器里打开网页版</td><td>支持拦截 Instagram Reels 与 YouTube Shorts 信息流，并可在安卓 Chrome 中手动拦截最多 100 个域名（按域名列表，无关键词与成人内容过滤）。</td></tr>
+<tr><td>安全模式、恢复出厂、USB 调试或系统过老的 iPhone</td><td>任何用户级 App 都拦不住安全模式、恢复出厂和 adb；升不到 iOS 16 的老 iPhone 装不了涟漪 iPhone v0.1.5，建议恢复出厂后收起来。</td></tr>
+</tbody>
+</table>
+
+<h2>安卓：大人自己用（v0.1.44）</h2>
+<p>如果备用机因为银行 App、验证码或工作联系还要留着，就在备用机上也装涟漪安卓 v0.1.44（安卓 8.0 及以上），手动配成和主力机一致的规则。常用组合包括：</p>
+<ul>
+<li><strong>固定时段与单应用允许时段：</strong>夜间锁住娱乐 App，或给某个 App 设「仅允许在指定时段使用」，让备用机在平时只保留工具用途。</li>
+<li><strong>每日限额与共用总时长：</strong>按星期分别设每日时长，或把短视频、游戏和社交 App 放进一个每日共用总时长里；也可以加每日打开次数上限和打开前等待 5 到 30 秒。</li>
+<li><strong>本地用量与建议：</strong>在手机本地看近 7 天和 30 天用量，并参考近 7 天数据给出的限额建议。</li>
+<li><strong>一键自律、完全锁定与特殊日子：</strong>作息临时打乱时用完全锁定（可设休息窗口），出差或放假用「特殊日子」单独安排，不用改动平时规则。</li>
+<li><strong>拉长放宽等待时间：</strong>只在半夜诱惑人的备用机，可以把「等一会儿」设成 4 小时、8 小时或 12 小时（v0.1.44 新增），防止半夜一时冲动解开。</li>
+</ul>
+
+<h2>安卓：家长当面给孩子设</h2>
+<p>把孩子能拿到的每台安卓手机和平板都当面设上同样的规则。解锁码由家长自己保管，打开严格模式（或 8 到 12 位仅解锁码模式），安卓 11 及以上开启防卸载，并保持防改时间开启。因为涟漪没有远程管理，后续调整都需要在设备上当面完成。技术限制之外，最好提前跟孩子说清楚规则；旧手机再被翻出来时，平心静气聊明白为什么要限制，通常比单纯藏设备更持久。</p>
+
+<h2>iPhone 版现状（v0.1.5，iOS 16+）</h2>
+<p>涟漪 iPhone 版目前为 v0.1.5，需要 iOS 16.0 及以上。它支持按时段屏蔽选中的 App、通过屏幕使用时间防止删除 App、防改时间和解锁码，暂不支持每日分钟限额、每日共用总时长、打开次数上限和网页拦截。抽屉里升级不到 iOS 16 的老 iPhone 无法安装涟漪，建议恢复出厂设置后收起来。</p>
+
+<h2>如实说明的限制</h2>
+<ul>
+<li>涟漪的目标是让一时冲动很难绕过，不能宣称「绝对无法绕过」。安卓安全模式、恢复出厂设置和连接电脑使用 USB 调试（adb），仍然可以移除或停用任何用户级应用拦截工具。</li>
+<li>不支持账号、云端同步、家长远程管理、桌面端、按关键词过滤网页、成人内容过滤和拦截应用内购买。网页拦截目前仅支持在安卓 Chrome 中手动添加最多 100 个域名。</li>
+<li>涟漪完全免费、无广告、无内购。目前在官网和 GitHub Releases 提供安卓 APK 与 iPhone .ipa 安装包，尚未上架 Google Play 或 F-Droid。</li>
+</ul>
+
 <h2>链接</h2>
 <ul>
-<li><a href="https://ripplefocus.github.io/">涟漪官网</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk">安卓最新版 APK</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest">GitHub 最新发布</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa">iPhone v0.1.5（.ipa）</a></li>
-<li><a href="../spare-phone/" lang="en">English</a></li>
+<li><a href="https://ripplefocus.github.io/?ref=guides">涟漪官网</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk?ref=guides">安卓最新版安装包（v0.1.44）</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest?ref=guides">GitHub 最新版本</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa?ref=guides">iPhone v0.1.5（.ipa）</a></li>
+<li><a href="../spare-phone/" lang="en">English version</a></li>
 </ul>
 <p><a href="../">更多涟漪指南</a></p>
 </body></html>
