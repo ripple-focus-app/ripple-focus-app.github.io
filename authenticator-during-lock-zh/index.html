@@ -1,32 +1,117 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>手机锁着却要查验证码、开代理怎么办：涟漪对身份验证器和代理 App 的处理（安卓和 iPhone）</title>
-<meta name="description" content="手机设了严格锁定，结果电脑登录要的两步验证码在手机上打不开，代理 App 也开不了，很多人因此把限制 App 删了。安卓 v0.1.31 起涟漪默认放行常见身份验证器、Clash 类代理和系统自带小工具，完全锁定时也能用。这篇讲覆盖了哪些、哪些还没真机测过，以及 iPhone 版的情况。">
+<title>手机锁着却要查两步验证码、开代理怎么办：涟漪对身份验证器和代理 App 的处理（安卓 v0.1.43 和 iPhone）</title>
+<meta name="description" content="手机开了严格锁定，电脑登录却要看手机里的两步验证码或切代理 App？看涟漪安卓 v0.1.43 如何在完全锁定期间默认放行常见身份验证器、Clash 代理和系统小工具，同时继续拦截系统设置与娱乐应用，以及 iPhone v0.1.5 的设置方法。">
 <link rel="canonical" href="https://ripple-focus-app.github.io/authenticator-during-lock-zh/">
 <link rel="alternate" hreflang="en" href="https://ripple-focus-app.github.io/authenticator-during-lock/">
 <link rel="alternate" type="application/atom+xml" title="Ripple guides" href="https://ripple-focus-app.github.io/feed.xml">
-<style>body{font:17px/1.8 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:26px}h2{font-size:20px;margin-top:28px}</style></head><body>
-<h1>手机锁着，偏偏要查验证码</h1>
-<p>先说明，我是涟漪的开发者，涟漪是免费的安卓和 iPhone 手机限制 App，没有广告，不用注册。很多人关掉严格限制，原因很小也很实际。电脑上登录公司系统要两步验证码，验证码在手机的身份验证器里，手机却锁到下午 6 点。或者要先打开代理 App 才能访问工作要用的网站。碰上一两次，不少人就把限制 App 卸了。家长也会遇到，孩子晚上锁定期间要登录学校账号，验证码在手机上。</p>
-<h2>安卓 v0.1.31 改了什么</h2>
-<p>v0.1.31 起，下面这些 App 默认放行，完全锁定期间也能打开：</p>
+<style>body{font:17px/1.8 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:26px}h2{font-size:20px;margin-top:28px}h3{font-size:18px;margin-top:20px}table{border-collapse:collapse;width:100%;margin:16px 0;font-size:15px}th,td{border:1px solid #d1d5db;padding:8px 10px;text-align:left;vertical-align:top}th{background:#f3f4f6}.box{background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:14px 16px;margin:16px 0}</style>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "手机锁着却要查两步验证码、开代理怎么办：涟漪对身份验证器和代理 App 的处理（安卓 v0.1.43 和 iPhone）",
+      "description": "手机开了严格锁定，电脑登录却要看手机里的两步验证码或切代理 App？看涟漪安卓 v0.1.43 如何在完全锁定期间默认放行常见身份验证器、Clash 代理和系统小工具，同时继续拦截系统设置与娱乐应用，以及 iPhone v0.1.5 的设置方法。",
+      "inLanguage": "zh-CN",
+      "url": "https://ripple-focus-app.github.io/authenticator-during-lock-zh/",
+      "mainEntityOfPage": "https://ripple-focus-app.github.io/authenticator-during-lock-zh/",
+      "author": {"@type": "Person", "name": "涟漪开发者"},
+      "datePublished": "2026-11-27T09:06:18+08:00",
+      "dateModified": "2026-12-24T10:15:00+08:00",
+      "about": {"@id": "https://ripplefocus.github.io/#ripple-software"}
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://ripplefocus.github.io/#ripple-software",
+      "name": "涟漪 (Ripple)",
+      "softwareVersion": "0.1.43",
+      "applicationCategory": "LifestyleApplication",
+      "operatingSystem": "Android 8.0+, iOS 16.0+",
+      "url": "https://ripplefocus.github.io/?ref=guides",
+      "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest",
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CNY"}
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "涟漪安卓版完全锁定时，哪些两步验证器默认能打开？",
+          "acceptedAnswer": {"@type": "Answer", "text": "涟漪安卓 v0.1.43 默认放行 Google 身份验证器、Microsoft Authenticator、Authy、Aegis、2FAS、FreeOTP 和 FreeOTP+，完全锁定期间也能直接打开，不占「专注时可用」名额，也不计入整机每日时长。使用其他验证器或公司单点登录 App 时，可以手动加入「专注时可用」。"}
+        },
+        {
+          "@type": "Question",
+          "name": "锁定期间能切代理或 VPN 吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "涟漪安卓 v0.1.43 默认放行 Clash for Android、Clash Meta for Android 和 FlClash，完全锁定时也能打开。其他代理或 VPN 客户端可在锁定前手动加入「专注时可用」。"}
+        },
+        {
+          "@type": "Question",
+          "name": "默认放行验证器会不会让锁定变松、容易绕过？",
+          "acceptedAnswer": {"@type": "Answer", "text": "不会。涟漪安卓 v0.1.43 在自律时段、完全锁定、每日限额、使用窗口和整机休息期间默认拦截系统「设置」；安卓 11 及以上开启防卸载后会拦截卸载与「重置应用偏好设置 / 恢复默认设置」确认框；分屏半窗、悬浮小窗、外接双屏和受限应用自绘悬浮层也会加遮罩并暂停音频。"}
+        },
+        {
+          "@type": "Question",
+          "name": "iPhone 版怎么保证锁定时能看验证码？",
+          "acceptedAnswer": {"@type": "Answer", "text": "涟漪 iPhone 版目前是 v0.1.5（iOS 16 及以上），没有安卓版的默认放行名单。开始屏蔽时段前，在要屏蔽的应用列表里不要勾选身份验证器和代理 App 即可。"}
+        }
+      ]
+    }
+  ]
+}</script>
+</head><body>
+<h1>手机锁着，偏偏要查两步验证码和开代理</h1>
+<p>先说明，我是<a href="https://ripplefocus.github.io/?ref=guides">涟漪</a>的开发者，涟漪是免费的安卓和 iPhone 手机限制 App，没有广告，不用注册账号。很多人放弃严格锁机，原因很小也很实际：电脑登录公司系统或网盘要填两步验证码，验证码在手机的身份验证器里，手机却锁到下午 6 点；或者要先切一下代理 App 才能打开工作网页。家长也会碰到同样的问题，孩子晚上锁定期间要登学校账号，验证码刚好在手机上。</p>
+
+<div class="box">
+<strong>简短回答（安卓 v0.1.43）：</strong>涟漪默认放行 7 款常见身份验证器、3 款 Clash 代理、系统电话和短信，以及主流国产和国际品牌的系统自带小工具（计算器、录音机、便签、天气、指南针、收音机、翻译），完全锁定期间也能直接打开，不占「专注时可用」名额，也不计入整机每日时长。系统「设置」和娱乐 App 照常受拦。iPhone 版（v0.1.5）在设屏蔽时段前，别把验证器勾进屏蔽名单即可。
+</div>
+
+<h2>完全锁定和受限期间，哪些一直能用、哪些照常受拦（安卓 v0.1.43）</h2>
+<table>
+<thead><tr><th>应用类型</th><th>锁定与受限期间的行为</th><th>说明</th></tr></thead>
+<tbody>
+<tr><td>常见两步验证器</td><td>默认一直放行</td><td>Google 身份验证器、Microsoft Authenticator、Authy、Aegis、2FAS、FreeOTP、FreeOTP+，不占「专注时可用」名额。</td></tr>
+<tr><td>Clash 类代理</td><td>默认一直放行</td><td>Clash for Android、Clash Meta for Android、FlClash。其他代理或 VPN 可在锁定前手动加入「专注时可用」。</td></tr>
+<tr><td>系统电话、短信与自带小工具</td><td>默认一直放行</td><td>系统电话、短信，以及 OPPO、一加、小米、vivo、华为、荣耀、三星、Pixel、魅族自带的计算器、录音机、便签、天气、指南针、收音机、翻译。</td></tr>
+<tr><td>其他工作或学校验证器</td><td>按普通 App 处理</td><td>如 Duo、Okta Verify、Steam 令牌、银行盾或公司专用客户端，锁定前加进「专注时可用」即可。</td></tr>
+<tr><td>带拨号功能的第三方 App</td><td>按普通 App 受拦</td><td>运营商营业厅这类自带拨号入口的第三方 App 不会再被当成系统电话放行。</td></tr>
+<tr><td>系统「设置」</td><td>受限与锁定时默认拦截</td><td>仅在涟漪自身发起权限引导、高级保护或无障碍恢复跳转时临时放行；也可在应用选择列表里按需放行或单独设每日限额。</td></tr>
+<tr><td>短视频、游戏、社交、购物</td><td>按你的规则严格拦截</td><td>覆盖全屏、分屏半窗、悬浮小窗、外接双屏和受限应用自绘悬浮层，触发时加遮罩并暂停音频。</td></tr>
+</tbody>
+</table>
+
+<h2>锁定前怎么确认哪些 App 会一直开着</h2>
+<p>打开涟漪安卓版的「专注时可用」页面，默认放行的应用会集中列在「这些 App 一直能用，不占名额」一组里，哪些一直能用一眼能看到，而且都不算进整台手机的每日使用时长。</p>
+<p>如果你工作或学习离不开某个不在默认名单里的验证器、企业令牌或 VPN，先把它们加进「专注时可用」，再设一个 2 分钟的短锁定试开一次，确认能正常打开再开长锁定。</p>
+
+<h2>放行必需工具的同时，怎么保证不容易一时冲动绕过</h2>
+<p>日常能查验证码、开代理，才用得住严格锁机。涟漪安卓 v0.1.43 的防护重点包括：</p>
 <ul>
-<li>身份验证器：Google 身份验证器、Microsoft Authenticator、Authy、Aegis、2FAS、FreeOTP 和 FreeOTP+。</li>
-<li>Clash 类代理：Clash for Android、Clash Meta for Android 和 FlClash。</li>
-<li>系统自带的计算器、录音机、便签、天气、指南针、收音机和翻译，覆盖 OPPO、一加、小米、vivo、华为、荣耀、三星、Pixel 和魅族。</li>
+<li><strong>改严立刻生效，放宽需要等：</strong>把限额调严马上生效；调松要等 15 分钟到 2 小时，或者输解锁码。纯解锁码严格模式下，每天最多用 3 次解锁码，72 小时重置。</li>
+<li><strong>默认拦截系统「设置」：</strong>在自律时段、完全锁定、每日限额、使用窗口和整机休息期间，直接拦截系统「设置」，防止顺手进去强行停止或关权限。</li>
+<li><strong>防卸载（安卓 11 及以上）：</strong>拦截卸载界面，并拦截设置与权限管理页里的「重置应用偏好设置 / 恢复默认设置」确认框。</li>
+<li><strong>多窗口与重连补扫：</strong>分屏半窗、悬浮小窗、外接双屏以及受限应用自绘悬浮层都会加遮罩并暂停音频，无障碍服务重连后立刻补扫当前窗口。</li>
+<li><strong>防改时间与细颗粒度限制：</strong>防范回拨系统时间，支持单应用每日分钟数、多应用共用每日总时长、打开次数、本机近 7 天使用习惯限额与时段推荐、短视频信息流拦截（微信视频号/朋友圈、QQ 频道、YouTube Shorts、Instagram Reels）以及 Chrome 域名拦截（最多 100 个域名）。</li>
 </ul>
-<p>这些 App 不占「专注时可用」的名额，也不算进整台手机的使用时长。在「专注时可用」页面，它们列在「这些 App 一直能用，不占名额」那一组，哪些一直开着一眼能看到。</p>
-<h2>哪些照样受限制</h2>
-<p>短视频、游戏、购物和你规则里的其他 App 跟以前一样。运营商营业厅这类自带拨号功能的第三方 App，以前会被当成电话一直放行，现在按普通 App 的规则来。系统自带的电话和短信照常能用。</p>
-<h2>已知限制</h2>
-<p>v0.1.31 在 OPPO 手机上覆盖安装过，无障碍服务正常连回。新放行的 App 还没在完全锁定时段逐个在真机上打开试过。工作上离不开某个验证器的话，先设一个几分钟的短锁定，自己打开试一次再放心用。有的手机自带天气里带资讯或广告入口，它也会一直能打开。不在上面名单里的验证器按普通 App 处理，需要的话自己加进「专注时可用」。</p>
-<h2>给孩子的手机</h2>
-<p>孩子登录学校账号要的验证码，现在不用把解锁码告诉孩子也能查。涟漪没有远程管理，规则要在孩子手机上设一次。解锁码家长自己留着，安卓 11 及以上打开防卸载。</p>
-<h2>iPhone</h2>
-<p>涟漪 iPhone 版仍是 v0.1.5（iOS 16 及以上），能按时段屏蔽 App，通过屏幕使用时间禁止删除 App，防改时间，用解锁码。它没有 v0.1.31 的默认放行名单。时段开始前，确认身份验证器不在你选的屏蔽 App 里。</p>
+
+<h2>给孩子的手机设置</h2>
+<p>孩子在晚上作业或睡前锁定期间需要登录学校账号查验证码，不用把解锁码告诉孩子也能直接看验证器。涟漪没有家长远程控制、定位或远程使用报告，需要家长当面在孩子手机上把规则设好，自己留好解锁码，并在安卓 11 及以上打开防卸载。</p>
+
+<h2>iPhone 版（v0.1.5）</h2>
+<p>涟漪 iPhone 版目前是 v0.1.5（iOS 16 及以上），支持按时段屏蔽 App、通过屏幕使用时间禁止删除 App、防改时间和解锁码。iPhone 版没有安卓的默认放行名单，开启时段前确认身份验证器、密码管理器和代理 App 没有勾进屏蔽列表即可。</p>
+
+<h2>已知限制与边界</h2>
+<ul>
+<li>没有任何安卓限制 App 能做到绝对无法绕过。安全模式、恢复出厂设置和通过电脑 ADB 卸载依然可以绕过或移除限制。</li>
+<li>部分手机自带天气 App 里带有资讯或广告卡片，它随系统自带小工具一起保持可打开状态。</li>
+<li>不在默认名单里的验证器、企业单点登录或 VPN 需要手动加入「专注时可用」。</li>
+<li>涟漪免费、无广告、免注册，目前未上架 Google Play 和 F-Droid（安卓通过官网直连 APK、GitHub Releases 或 Obtainium 自动更新安装），非开源，不支持云同步、桌面端、家长远程管理、成人内容过滤或应用内购买拦截。</li>
+</ul>
+
 <h2>链接</h2>
 <ul>
-<li><a href="https://ripplefocus.github.io/">涟漪官网</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk">安卓最新版 APK</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest">GitHub 最新发布</a></li>
+<li><a href="https://ripplefocus.github.io/?ref=guides">涟漪官网</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk">安卓最新版 APK（v0.1.43）</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest">GitHub 最新发布</a></li>
 <li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa">iPhone v0.1.5（.ipa）</a></li>
 <li><a href="../authenticator-during-lock/" lang="en">English</a></li>
 </ul>
