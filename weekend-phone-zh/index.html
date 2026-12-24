@@ -1,28 +1,146 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>周末一躺就刷一整天，孩子周六玩游戏停不下来：安卓和 iPhone 怎么分平日周末设</title>
-<meta name="description" content="平时还行，一到周末就刷一整天手机怎么办？孩子周末从早玩到晚怎么设？安卓每日时长可以按星期分开设，还有按时段屏蔽、打开次数和限制网址，iPhone 按时段屏蔽，以及涟漪做不到的地方。">
+<title>周末一躺就刷一整天，孩子周六玩游戏停不下来：安卓 v0.1.43 与 iPhone 分平日周末设置方法</title>
+<meta name="description" content="平时能管住、一到周末就刷一整天手机怎么办？孩子周六周日从早玩到晚怎么设？结合涟漪安卓 v0.1.43 按星期分设每日时长、多应用共用总时长、特殊日子、防卸载与系统设置拦截，以及 iPhone v0.1.5 现状与诚实局限。">
 <link rel="canonical" href="https://ripple-focus-app.github.io/weekend-phone-zh/">
 <link rel="alternate" hreflang="en" href="https://ripple-focus-app.github.io/weekend-phone/">
 <link rel="alternate" type="application/atom+xml" title="Ripple guides" href="https://ripple-focus-app.github.io/feed.xml">
-<style>body{font:17px/1.8 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:26px}h2{font-size:20px;margin-top:28px}</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "周末一躺就刷一整天，孩子周六玩游戏停不下来：安卓和 iPhone 怎么分平日周末设", "description": "平时还行，一到周末就刷一整天手机怎么办？孩子周末从早玩到晚怎么设？安卓每日时长可以按星期分开设，还有按时段屏蔽、打开次数和限制网址，iPhone 按时段屏蔽，以及涟漪做不到的地方。", "inLanguage": "zh-CN", "url": "https://ripple-focus-app.github.io/weekend-phone-zh/", "mainEntityOfPage": "https://ripple-focus-app.github.io/weekend-phone-zh/", "author": {"@type": "Person", "name": "Ripple developer"}, "datePublished": "2026-11-23T20:17:47+08:00", "dateModified": "2026-11-23T20:17:47+08:00", "about": {"@type": "SoftwareApplication", "name": "涟漪 Ripple", "applicationCategory": "LifestyleApplication", "operatingSystem": "Android, iOS 16.0+", "url": "https://ripplefocus.github.io/", "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}</script>
+<style>body{font:17px/1.8 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:26px}h2{font-size:20px;margin-top:28px}h3{font-size:17px;margin-top:20px}table{border-collapse:collapse;width:100%;margin:16px 0;font-size:15px}th,td{border:1px solid #d1d5db;padding:8px 10px;text-align:left;vertical-align:top}th{background:#f3f4f6}.box{background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:14px 16px;margin:16px 0}</style>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "周末一躺就刷一整天，孩子周六玩游戏停不下来：安卓 v0.1.43 与 iPhone 分平日周末设置方法",
+      "description": "平时能管住、一到周末就刷一整天手机怎么办？孩子周六周日从早玩到晚怎么设？结合涟漪安卓 v0.1.43 按星期分设每日时长、多应用共用总时长、特殊日子、防卸载与系统设置拦截，以及 iPhone v0.1.5 现状与诚实局限。",
+      "inLanguage": "zh-CN",
+      "url": "https://ripple-focus-app.github.io/weekend-phone-zh/",
+      "mainEntityOfPage": "https://ripple-focus-app.github.io/weekend-phone-zh/",
+      "author": {"@type": "Person", "name": "Ripple developer"},
+      "datePublished": "2026-11-23T20:17:47+08:00",
+      "dateModified": "2026-12-24T20:15:00+08:00",
+      "about": {"@id": "https://ripplefocus.github.io/#ripple-software"}
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://ripplefocus.github.io/#ripple-software",
+      "name": "涟漪 Ripple",
+      "softwareVersion": "0.1.43",
+      "applicationCategory": "LifestyleApplication",
+      "operatingSystem": "Android 8.0+, iOS 16.0+",
+      "url": "https://ripplefocus.github.io/?ref=guides",
+      "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest?ref=guides",
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "涟漪能不能给工作日和周末设不同的每日时长？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以。涟漪安卓版（v0.1.43）支持从周一到周日按星期分别设置每日时长，也提供工作日和周末快捷选项。遇到节假日或出行日，还能用特殊日子单独安排，不必把日常周末规则全关掉。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "周末一个视频 App 到点后换另一个继续刷怎么办？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以在涟漪安卓版（v0.1.43）里把多个短视频和娱乐 App 放进同一个每日共用总时长，合计时间用完就一起锁住；也可以叠加每日打开次数限制、打开前等待 5 到 30 秒，或拦截 Reels 与 Shorts 信息流。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "周六下午犯懒想调长限额、切小窗或者卸载涟漪，会怎么处理？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "改严立刻生效，放宽规则需要等待 15 分钟到 2 小时或输入解锁码（仅解锁码模式为 8 到 12 位，严格模式每日最多解锁 3 次且 72 小时重置）。规则生效期间默认拦截系统设置（保留权限引导、高级保护与无障碍恢复的临时放行），遮罩分屏半窗、悬浮小窗、外接双屏和应用悬浮层并暂停音频，安卓 11 及以上拦截卸载页和「重置应用偏好设置」确认框，并防改系统时间。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "家长怎么给孩子的手机或平板设上学日和周末游戏时长？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "在孩子的安卓设备上当面设置：上学日游戏设 0 分钟，周六周日设商量好的时长，并把多款游戏放进共用总时长，再配一个睡前时段与安卓 Chrome 最多 100 个域名拦截，解锁码由家长保管。涟漪没有远程家长控制功能。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "涟漪 iPhone 版能按星期分设周末时长吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不能。涟漪 iPhone 版目前是 v0.1.5（iOS 16 及以上），提供按时段屏蔽 App、禁止删除 App、防改时间和解锁码，适合在周末上午或睡前屏蔽游戏和视频 App，暂不支持每日时长、按星期分设、打开次数和网址拦截。"
+          }
+        }
+      ]
+    }
+  ]
+}</script>
 </head><body>
 <h1>周末一躺就刷一整天手机</h1>
-<p>先说明，我是免费手机限制 App 涟漪的开发者。这页写给工作日还管得住、一到周六周日就在手机上过掉大半天的人，也写给孩子周末从早到晚玩游戏的家长。</p>
+<p>先说明，我是免费手机限制 App 涟漪的开发者，应用无广告、无收费项。这页写给工作日还管得住、一到周六周日就在手机上过掉大半天的大人，也写给孩子周末从早到晚玩游戏的家长。</p>
+
+<div class="box">
+<strong>简短回答：</strong>在安卓（v0.1.43）上，先按星期把工作日和周末设成不同的每日时长，把多个视频或游戏 App 合并进一个共用总时长，再给周末上午加一段屏蔽时段，让周六周日先从屏幕外开始。放宽规则要等 15 分钟到 2 小时或输解锁码，规则生效期间默认拦截系统设置、遮罩分屏与小窗，安卓 11 以上同步拦截卸载与重置应用偏好设置。iPhone（v0.1.5）则用按时段屏蔽来守住周末上午和睡前。
+</div>
+
 <h2>装 App 之前可以先做的</h2>
-<p>周末早上先给自己安排一件事，比如出门散步或者出去吃早饭，再拿手机。手机放在卧室外面充电，早上就不会躺在床上刷起来。孩子的周末游戏时间，周五就先商量好。</p>
+<ul>
+<li>周末早上起床前先定好一件具体的事，比如出门散步、去吃早饭或办件小事，做完再看手机。</li>
+<li>晚上把手机放在卧室外面充电，醒来就不会顺手躺在床上刷掉一两个小时。</li>
+<li>孩子周末能玩多久游戏，周五晚上就先商量好，别等周六玩上头了再临时定规矩。</li>
+</ul>
+
+<h2>周末常见失控场景与涟漪安卓 v0.1.43 的处理</h2>
+<table>
+<thead>
+<tr><th>周末常见情况</th><th>涟漪安卓版（v0.1.43）的处理方式</th></tr>
+</thead>
+<tbody>
+<tr><td>平日规则套到周末太紧，一烦干脆全关掉</td><td>每日时长支持周一到周日按星期分设，带工作日和周末快捷选项；节假日或出门玩可用「特殊日子」单独处理，不用把平时规则关掉。</td></tr>
+<tr><td>刷完一个视频或游戏，立刻换下一个继续刷</td><td>把多款娱乐 App 放进同一个每日共用总时长，总时间用完一起锁定。</td></tr>
+<tr><td>周六早上醒来先在床上刷两小时</td><td>建一个周末上午屏蔽时段（如 8:00 到 11:00），或给单个 App 设为仅允许在指定时段使用。</td></tr>
+<tr><td>下午没事隔几分钟就点开看一眼</td><td>加上每日打开次数限制和打开前等待 5 到 30 秒，也可开启 Reels 与 Shorts 短视频信息流拦截。</td></tr>
+<tr><td>App 锁住后打开浏览器继续看</td><td>支持在安卓 Chrome 里手动添加最多 100 个拦截域名。</td></tr>
+<tr><td>周日犯懒想调高限额、切小窗或直接卸载</td><td>改严立刻生效，放宽要等 15 分钟到 2 小时或输解锁码（仅解锁码模式 8 到 12 位；严格模式每日最多 3 次、72 小时重置）。生效期间默认拦截系统「设置」（保留涟漪权限引导、高级保护、无障碍恢复的临时放行），遮罩分屏半窗、悬浮小窗、外接双屏与应用悬浮层并暂停音频，无障碍重连后立刻补扫，安卓 11 及以上防卸载同时拦截卸载页与「重置应用偏好设置」确认框，并防改时间。</td></tr>
+</tbody>
+</table>
+
 <h2>安卓：大人给自己设</h2>
-<p>涟漪安卓版（v0.1.26，安卓 8.0 及以上）的每日时长可以按星期分开设。比如视频 App 工作日每天 30 分钟，周六周日每天 1 小时，周末宽一点，也有个头。还可以建一个周末上午的时段，比如 8:00 到 11:00 把这些 App 屏蔽掉。</p>
-<p>如果周末是一会儿看一眼、看很多次，可以用打开次数限制，每天能打开几次自己定，每次打开前还可以先停 5 到 30 秒。</p>
-<p>放宽规则要先等一会儿（默认 15 分钟，也可以选 30 分钟、1 小时或 2 小时）或者输解锁码，改严是保存就生效。开严格模式把解锁码交给别人，安卓 11 以上再开防卸载，周日犯懒的时候也不容易把限制撤掉。</p>
+<p>动手设数字前，先在涟漪安卓版（v0.1.43，安卓 8.0 及以上）里看本地近 7 天和 30 天的单个 App 用量以及近 7 天限额建议。很多人的周末时长是工作日的两倍，先看清真实基线再定限额，更容易坚持。</p>
+<ul>
+<li>给视频、社交类 App 设一个每日共用总时长：周一到周五紧一点，周六周日留多一点，周末宽松些，但仍然有个明确的停点。</li>
+<li>建一个周末上午屏蔽时段（比如 8:00 到 11:00），把上午留给起床、吃饭和出门；如果周日晚上容易熬夜刷手机，再配一个睡前时段。</li>
+<li>对容易无意识反复点开的 App，加上每日打开次数和打开前等待。</li>
+<li>容易临时反悔的话，可以开严格模式并把解锁码交给家人或朋友保管，安卓 11 以上同步打开防卸载。</li>
+</ul>
+
 <h2>安卓：家长给孩子设</h2>
-<p>在孩子的手机或平板上，游戏上学日设 0 分钟，周六周日设 1 到 2 小时，具体按家里商量的来。再建一个睡觉时段，周末晚上也不会玩到很晚。浏览器里打开的网站可以用限制网址（主要在 Chrome 里测过）。解锁码家长自己拿着。涟漪没有远程管理，规则要拿着孩子的设备当面设。</p>
-<h2>iPhone</h2>
-<p>涟漪 iPhone 版是 v0.1.5（iOS 16 及以上），能在设定时段屏蔽选中的 App，可以在周末上午或者睡觉时间屏蔽游戏和视频 App，还能禁止删除 App、防改时间、用解锁码。它没有每日时长，也不能按星期分开设，没有打开次数和限制网址。</p>
+<p>涟漪没有远程家长控制，也无需注册账号，规则需要拿着孩子的安卓手机或平板当面设好：</p>
+<ul>
+<li>用按星期分设，把游戏在上学日设为 0 分钟，周六周日设为家里商量好的 1 到 2 小时。</li>
+<li>把几款常玩的游戏或视频放进同一个共用总时长，避免换个游戏把时间翻倍。</li>
+<li>加上睡前屏蔽时段，防止周末晚上玩到太晚；如果孩子会转去浏览器看视频或玩网页游戏，可在安卓 Chrome 域名列表里手动添加最多 100 个网址。</li>
+<li>安卓 11 以上开启防卸载，解锁码由家长自己保管，规则生效时系统「设置」也会默认拦截。</li>
+</ul>
+
+<h2>iPhone 版现状（v0.1.5）</h2>
+<p>涟漪 iPhone 版目前是 v0.1.5（需要 iOS 16 及以上），支持按时段屏蔽选中的 App、通过屏幕使用时间禁止删除 App、防改时间以及解锁码。周末可以用它屏蔽周末上午和睡前的游戏与视频 App。它没有每日时长、按星期分设、打开次数和网址拦截功能。</p>
+
+<h2>做不到的事与诚实局限</h2>
+<ul>
+<li>涟漪的目标是让一时冲动很难绕过，不能宣称「绝对无法绕过」。安卓安全模式、恢复出厂设置以及电脑 USB 调试（adb）仍然可以停用或移除任何用户级限制工具。</li>
+<li>没有远程家长控制、没有云同步、没有桌面端、没有按关键词过滤网页、没有成人内容过滤、不能拦截应用内购买。网址拦截仅支持安卓 Chrome 手动添加最多 100 个域名。</li>
+<li>涟漪免费、无广告、无 App 内收费，目前通过官网与 GitHub Releases 提供安卓 APK 与 iPhone .ipa 安装包，尚未上架 Google Play 或 F-Droid。</li>
+</ul>
+
 <h2>链接</h2>
 <ul>
-<li><a href="https://ripplefocus.github.io/">涟漪官网</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk">安卓最新版 APK</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest">GitHub 最新发布</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa">iPhone v0.1.5（.ipa）</a></li>
+<li><a href="https://ripplefocus.github.io/?ref=guides">涟漪官网</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk?ref=guides">安卓最新版 APK（v0.1.43）</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest?ref=guides">GitHub 最新发布</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa?ref=guides">iPhone v0.1.5（.ipa）</a></li>
 <li><a href="../weekend-phone/" lang="en">English</a></li>
 </ul>
 <p><a href="../">更多涟漪指南</a></p>

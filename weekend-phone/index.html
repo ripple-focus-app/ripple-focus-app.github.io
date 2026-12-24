@@ -1,28 +1,147 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Weekends that vanish into the phone, and a child who games all Saturday: weekday and weekend limits on Android and iPhone</title>
-<meta name="description" content="How to keep weekends from disappearing into short videos and games, for yourself and for a child, on Android and iPhone. Daily limits that differ by weekday, schedules, open limits and what Ripple cannot do.">
+<title>Stop losing weekends to your phone (and kids gaming all Saturday): weekday vs. weekend limits on Android and iPhone</title>
+<meta name="description" content="How to keep Saturdays and Sundays from disappearing into short videos and games on Android (v0.1.43) and iPhone (v0.1.5). Per-weekday daily limits, shared app pools, weekend morning schedules, Settings and uninstall protection, plus honest limits.">
 <link rel="canonical" href="https://ripple-focus-app.github.io/weekend-phone/">
 <link rel="alternate" hreflang="zh-CN" href="https://ripple-focus-app.github.io/weekend-phone-zh/">
 <link rel="alternate" type="application/atom+xml" title="Ripple guides" href="https://ripple-focus-app.github.io/feed.xml">
-<style>body{font:17px/1.6 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:28px}h2{font-size:21px;margin-top:28px}</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Weekends that vanish into the phone, and a child who games all Saturday: weekday and weekend limits on Android", "description": "How to keep weekends from disappearing into short videos and games, for yourself and for a child, on Android and iPhone. Daily limits that differ by weekday, schedules, open limits and what Ripple cannot do.", "inLanguage": "en", "url": "https://ripple-focus-app.github.io/weekend-phone/", "mainEntityOfPage": "https://ripple-focus-app.github.io/weekend-phone/", "author": {"@type": "Person", "name": "Ripple developer"}, "datePublished": "2026-11-23T20:17:47+08:00", "dateModified": "2026-11-23T20:17:47+08:00", "about": {"@type": "SoftwareApplication", "name": "Ripple", "applicationCategory": "LifestyleApplication", "operatingSystem": "Android, iOS 16.0+", "url": "https://ripplefocus.github.io/", "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}</script>
+<style>body{font:17px/1.6 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:28px}h2{font-size:21px;margin-top:28px}h3{font-size:18px;margin-top:20px}table{border-collapse:collapse;width:100%;margin:16px 0;font-size:15px}th,td{border:1px solid #d1d5db;padding:8px 10px;text-align:left;vertical-align:top}th{background:#f3f4f6}.box{background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:14px 16px;margin:16px 0}</style>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Stop losing weekends to your phone (and kids gaming all Saturday): weekday vs. weekend limits on Android and iPhone",
+      "description": "How to keep Saturdays and Sundays from disappearing into short videos and games on Android (v0.1.43) and iPhone (v0.1.5). Per-weekday daily limits, shared app pools, weekend morning schedules, Settings and uninstall protection, plus honest limits.",
+      "inLanguage": "en",
+      "url": "https://ripple-focus-app.github.io/weekend-phone/",
+      "mainEntityOfPage": "https://ripple-focus-app.github.io/weekend-phone/",
+      "author": {"@type": "Person", "name": "Ripple developer"},
+      "datePublished": "2026-11-23T20:17:47+08:00",
+      "dateModified": "2026-12-24T20:15:00+08:00",
+      "about": {"@id": "https://ripplefocus.github.io/#ripple-software"}
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://ripplefocus.github.io/#ripple-software",
+      "name": "Ripple",
+      "softwareVersion": "0.1.43",
+      "applicationCategory": "LifestyleApplication",
+      "operatingSystem": "Android 8.0+, iOS 16.0+",
+      "url": "https://ripplefocus.github.io/?ref=guides",
+      "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest?ref=guides",
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can Ripple set different Android app limits for weekdays and weekends?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. In Ripple for Android (v0.1.43), daily limits can be set separately for each day from Monday to Sunday, with quick options for Monday to Friday and Saturday and Sunday. You can also mark holidays or travel days with Special Days so rules adjust without manually turning off your weekend limits."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I stop myself from hopping between three video apps on a lazy Sunday?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Put all of those apps into one shared daily total in Ripple for Android (v0.1.43). Once the combined minutes run out, every app in the group locks together. You can also pair this with a daily open-count limit, a 5 to 30 second wait before opening, or Reels and Shorts feed blocking."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What stops someone from raising the weekend limit or uninstalling Ripple on Saturday afternoon?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tightening a rule takes effect right away, while loosening any limit requires a wait of 15 minutes to 2 hours or an unlock code (8 to 12 digits in unlock-code-only mode). Strict Mode caps unlocks at 3 per day with a 72-hour reset. While rules are active, Ripple blocks system Settings by default, masks split-screen, floating windows, external displays, and app overlays while pausing audio, blocks uninstall and Reset app preferences dialogs on Android 11+, and resists clock changes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can parents set school-day and weekend game limits on a child's Android phone or tablet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, in person on the child's device. Set games to 0 minutes on school days and an agreed allowance on Saturday and Sunday, add a bedtime schedule, block up to 100 distraction domains in Chrome if needed, and keep the unlock code yourself. Ripple has no remote parental management."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does Ripple for iPhone support for weekends?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ripple for iPhone (v0.1.5, iOS 16+) supports time-window app blocking, preventing app deletion through Screen Time, clock-change resistance, and an unlock code. It works for weekend morning or bedtime blocks, though it has no daily limits, no per-weekday limits, no open counts, and no website blocking."
+          }
+        }
+      ]
+    }
+  ]
+}</script>
 </head><body>
-<h1>Weekends that vanish into the phone</h1>
-<p>I am the developer of Ripple, a free app blocker, so keep that in mind. This page is for people who hold up fine on workdays and then lose most of Saturday and Sunday to the phone, and for parents whose child plays games from morning to night on the weekend.</p>
-<h2>Things that help before any app</h2>
-<p>Plan one thing for the weekend morning before you pick up the phone, like a walk or breakfast out. Charge the phone outside the bedroom so the day does not start in bed with a feed. For kids, agree on the weekend game time on Friday, before the weekend starts.</p>
-<h2>Android, for yourself</h2>
-<p>Ripple for Android (v0.1.26, Android 8.0 or later) lets a daily limit differ by weekday. You can give a video app 30 minutes on workdays and 1 hour on Saturday and Sunday, so the weekend has more room and still has an end. A schedule can also block apps on weekend mornings, for example 8:00 to 11:00.</p>
-<p>If the weekend goes to many short checks, an open limit sets how many times a day an app can be opened, and each open can start with a pause of 5 to 30 seconds.</p>
-<p>Loosening a rule needs a wait of 15 minutes by default (30 minutes, 1 hour or 2 hours can be chosen) or an unlock code. Making a rule stricter applies right away. Strict mode, with the code kept by someone else, and Anti-Uninstall on Android 11 and later make it harder to undo the limits on a lazy Sunday.</p>
-<h2>Android, for a child</h2>
-<p>On the child's phone or tablet, give games 0 minutes on school days and 1 or 2 hours on Saturday and Sunday, or whatever your family agrees on. A bedtime schedule keeps the weekend evening from running late. Blocked websites covers sites opened in the browser (tested mainly in Chrome). Keep the unlock code yourself. Ripple has no remote management, so rules are set on the child's device in person.</p>
-<h2>iPhone</h2>
-<p>Ripple for iPhone is v0.1.5 (iOS 16 or later). It blocks chosen apps during a time window, so you can block games or video apps on weekend mornings or at bedtime. It also prevents deleting apps, resists clock changes and uses an unlock code. It has no daily limits, no weekday based limits, no open limits and no website blocking.</p>
+<h1>Stop losing weekends to your phone</h1>
+<p>Disclosure: I am the developer of Ripple, a free app blocker with no ads or paid tiers. This page is for adults who stay disciplined on workdays and then lose most of Saturday and Sunday to feeds, and for parents whose child games from morning to night on weekends.</p>
+
+<div class="box">
+<strong>Short answer:</strong> On Android (v0.1.43), set separate daily limits for Monday to Friday and Saturday to Sunday, group your video and social apps under one shared daily total, and block entertainment apps on weekend mornings so the day starts off-screen. Loosening a rule takes a 15-minute to 2-hour wait or an unlock code, and active rules block system Settings, multi-window workarounds, and uninstall dialogs on Android 11+. On iPhone (v0.1.5), use time-window schedules for weekend mornings and bedtimes.
+</div>
+
+<h2>Habits that help before any app</h2>
+<ul>
+<li>Put one concrete plan on Saturday and Sunday morning before touching the phone, such as a walk, coffee outside, or an errand.</li>
+<li>Charge the phone outside the bedroom overnight so the weekend does not begin with an hour of scrolling in bed.</li>
+<li>For kids, agree on the weekend game budget on Friday evening before Saturday morning starts, so the limit is already settled.</li>
+</ul>
+
+<h2>Weekend phone traps and how Ripple Android v0.1.43 handles them</h2>
+<table>
+<thead>
+<tr><th>Common weekend problem</th><th>How Ripple Android (v0.1.43) handles it</th></tr>
+</thead>
+<tbody>
+<tr><td>Same strict workday limit feels too tight on Saturday, so you turn everything off</td><td>Per-weekday daily limits let Monday to Friday and Saturday to Sunday have different minutes, or 0 minutes on specific days. Special Days handles holidays without disabling your regular schedule.</td></tr>
+<tr><td>Finishing one video app's quota and jumping straight to another</td><td>Combine multiple entertainment apps into one shared daily total so all of them lock together when the pool runs out.</td></tr>
+<tr><td>Losing two hours in bed on Saturday morning</td><td>Set a weekend morning schedule (for example 8:00 to 11:00) or restrict an app to allowed windows only.</td></tr>
+<tr><td>Constant five-minute checks all afternoon</td><td>Add a daily open-count limit and a 5 to 30 second pause before each open. You can also block short-video feeds like Reels and Shorts without blocking the whole app.</td></tr>
+<tr><td>Opening the same site in Chrome after the app locks</td><td>Block up to 100 manually added domains in Android Chrome.</td></tr>
+<tr><td>Raising the limit, using split-screen, or uninstalling on impulse</td><td>Tightening applies immediately; loosening waits 15 minutes to 2 hours or needs an unlock code (8 to 12 digits in unlock-code-only mode; Strict Mode caps unlocks to 3 per day with a 72-hour reset). Active rules block system Settings by default (while temporarily allowing Ripple's permission setup, Advanced Protection, and Accessibility recovery), mask split-screen, floating windows, external displays, and app overlays while pausing audio, rescan right away if Accessibility reconnects, block uninstall and Reset app preferences dialogs on Android 11+, and resist clock changes.</td></tr>
+</tbody>
+</table>
+
+<h2>Android setup for yourself</h2>
+<p>Before picking numbers, open Ripple's local usage screen (Android 8.0+, v0.1.43) to inspect 7-day and 30-day per-app usage and 7-day limit suggestions. Weekends often run twice as high as weekdays, so seeing the real Saturday and Sunday baseline keeps your first limit realistic.</p>
+<p>A practical starting setup for adults:</p>
+<ul>
+<li>Give video and social apps a shared daily pool with shorter minutes Monday to Friday and a bit more room on Saturday and Sunday, so the weekend still has a clear stop.</li>
+<li>Add a weekend morning block (for example 8:00 to 11:00) to protect the first few hours of the day, and a night schedule if Sunday scrolling pushes bedtime late.</li>
+<li>Turn on an open-count cap or a short wait before opening for apps you check out of boredom.</li>
+<li>If you want stronger commitment, turn on Strict Mode and let a partner or friend hold the unlock code, and enable Anti-Uninstall on Android 11+.</li>
+</ul>
+
+<h2>Android setup for a child's phone or tablet</h2>
+<p>Ripple has no remote management or parent companion app, so setup happens in person on the child's Android device:</p>
+<ul>
+<li>Set games to 0 minutes on school days and an agreed allowance (such as 1 or 2 hours) on Saturday and Sunday using per-weekday limits.</li>
+<li>Group multiple games or video apps into one shared daily total so switching titles does not multiply screen time.</li>
+<li>Add a bedtime schedule so weekend evenings wind down on time, and block up to 100 distracting web domains in Chrome if the child switches to browser games or web video.</li>
+<li>Enable Anti-Uninstall on Android 11+, keep the unlock code yourself, and rely on default system Settings blocking while rules are active.</li>
+</ul>
+
+<h2>iPhone status (v0.1.5)</h2>
+<p>Ripple for iPhone is v0.1.5 (iOS 16 or later). It supports blocking selected apps during set time windows, preventing app deletion through Screen Time, resisting clock changes, and protecting changes with an unlock code. On weekends, you can block games or video apps during weekend mornings and bedtimes. It does not include daily limits, per-weekday limits, open counts, or website blocking.</p>
+
+<h2>What Ripple cannot do and honest limits</h2>
+<ul>
+<li>Ripple makes impulsive bypassing difficult, though no user-level app can honestly promise to be impossible to bypass. Android Safe Mode, a factory reset, or USB debugging (adb) from a computer can still disable or remove any user-level blocker.</li>
+<li>There is no remote parental control, no cloud sync, no desktop app, no keyword-based web filtering, no adult content filtering, and no in-app purchase blocking. Website blocking only covers up to 100 manually added domains in Android Chrome.</li>
+<li>Ripple is free with no ads and no in-app purchases. Android APK and iPhone .ipa files are distributed through the official website and GitHub Releases; it is not listed on Google Play or F-Droid.</li>
+</ul>
+
 <h2>Links</h2>
 <ul>
-<li><a href="https://ripplefocus.github.io/en/">Ripple website</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk">Latest Android APK</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest">Latest GitHub release</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa">iPhone v0.1.5 (.ipa)</a></li>
+<li><a href="https://ripplefocus.github.io/en/?ref=guides">Ripple website</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk?ref=guides">Latest Android APK (v0.1.43)</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest?ref=guides">Latest GitHub release</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa?ref=guides">iPhone v0.1.5 (.ipa)</a></li>
 <li><a href="../weekend-phone-zh/" lang="zh-CN">中文</a></li>
 </ul>
 <p><a href="../">More Ripple guides</a></p>
