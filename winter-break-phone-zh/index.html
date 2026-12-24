@@ -1,26 +1,139 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>寒假孩子在家一整天刷手机，大人放假也躺着刷：按天给 App 限时长</title>
-<meta name="description" content="寒假没有上课时间管着，手机一刷就是一天。用免费的涟漪给孩子手机和自己手机按天限制 App 时长，安卓 v0.1.22 和 iPhone v0.1.5 分别能做什么。">
+<title>寒假和长假怎么管住手机和游戏时间：安卓与 iPhone 设置指南</title>
+<meta name="description" content="寒假放假在家怕孩子整天玩游戏刷视频，或自己放长假越刷越晚。免费的多应用共用总时长、特殊日子、15 分钟至 12 小时放宽等待、重启不丢当天用时与防卸载方案（安卓 v0.1.44 / iPhone v0.1.5），附限制说明。">
 <link rel="canonical" href="https://ripple-focus-app.github.io/winter-break-phone-zh/">
 <link rel="alternate" hreflang="en" href="https://ripple-focus-app.github.io/winter-break-phone/">
 <link rel="alternate" type="application/atom+xml" title="Ripple guides" href="https://ripple-focus-app.github.io/feed.xml">
-<style>body{font:17px/1.7 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:28px}h2{font-size:21px;margin-top:28px}</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "寒假孩子在家一整天刷手机，大人放假也躺着刷：按天给 App 限时长", "description": "寒假没有上课时间管着，手机一刷就是一天。用免费的涟漪给孩子手机和自己手机按天限制 App 时长，安卓 v0.1.22 和 iPhone v0.1.5 分别能做什么。", "inLanguage": "zh-CN", "url": "https://ripple-focus-app.github.io/winter-break-phone-zh/", "mainEntityOfPage": "https://ripple-focus-app.github.io/winter-break-phone-zh/", "author": {"@type": "Person", "name": "Ripple developer"}, "datePublished": "2026-11-21T23:52:16+08:00", "dateModified": "2026-11-21T23:52:16+08:00", "about": {"@type": "SoftwareApplication", "name": "涟漪 Ripple", "applicationCategory": "LifestyleApplication", "operatingSystem": "Android, iOS 16.0+", "url": "https://ripplefocus.github.io/", "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}</script>
+<style>body{font:17px/1.7 system-ui,-apple-system,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:28px}h2{font-size:21px;margin-top:28px}h3{font-size:18px;margin-top:20px}table{border-collapse:collapse;width:100%;margin:16px 0;font-size:15px}th,td{border:1px solid #d1d5db;padding:8px 10px;text-align:left;vertical-align:top}th{background:#f3f4f6}.box{background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:14px 16px;margin:16px 0}</style>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "寒假和长假怎么管住手机和游戏时间：安卓与 iPhone 设置指南",
+      "description": "寒假放假在家怕孩子整天玩游戏刷视频，或自己放长假越刷越晚。免费的多应用共用总时长、特殊日子、15 分钟至 12 小时放宽等待、重启不丢当天用时与防卸载方案（安卓 v0.1.44 / iPhone v0.1.5），附限制说明。",
+      "inLanguage": "zh-CN",
+      "url": "https://ripple-focus-app.github.io/winter-break-phone-zh/",
+      "mainEntityOfPage": "https://ripple-focus-app.github.io/winter-break-phone-zh/",
+      "author": {"@type": "Person", "name": "涟漪开发者"},
+      "datePublished": "2026-11-21T23:52:16+08:00",
+      "dateModified": "2026-12-25T04:15:00+08:00",
+      "about": {"@id": "https://ripplefocus.github.io/#ripple-software"}
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://ripplefocus.github.io/#ripple-software",
+      "name": "涟漪 (Ripple)",
+      "softwareVersion": "0.1.44",
+      "applicationCategory": "LifestyleApplication",
+      "operatingSystem": "Android 8.0+, iOS 16.0+",
+      "url": "https://ripplefocus.github.io/?ref=guides",
+      "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest?ref=guides",
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CNY"}
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "寒假想给孩子单独放宽一点时长，又不想改乱平时上学规则怎么办？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "在涟漪安卓版（v0.1.44）里，可以保留平时的按星期每日限额，用「特殊日子」单独安排寒假或出行日期的规则，并把游戏和短视频放进同一个多应用每日共用总时长里。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "把手机重启或强行杀掉后台，当天已经刷掉的用时会不会清零？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不会。涟漪安卓版从 v0.1.44 起已修复进程被杀或重启后当天各 App 用时清零的问题，重启手机不会把当天的用时重新算成 0 分钟。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "假期在家时间长，15 分钟的等待期容易熬过去怎么办？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "涟漪安卓 v0.1.44 的「等一会儿」放宽等待可选 15 分钟、30 分钟、1 小时、2 小时、4 小时、8 小时或 12 小时；也可以改成「仅解锁码」（8 到 12 位），把解锁码交给家长或家人保管。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "家长能不能在自己手机上远程改孩子手机的寒假规则？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不能。涟漪没有远程家长管控，也没有云端同步和账号体系。需要家长当面在孩子手机或平板上设好规则、留好解锁码，并在安卓 11 及以上开启防卸载。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "涟漪 iPhone 版（v0.1.5）寒假能怎么用？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "涟漪 iPhone 版目前为 v0.1.5（iOS 16 及以上），支持按时段屏蔽选中 App、通过屏幕使用时间防止删除 App、防改时间和解锁码。暂不支持每日分钟限额、打开次数上限、一键专注和网页拦截。"
+          }
+        }
+      ]
+    }
+  ]
+}</script>
 </head><body>
-<h1>寒假在家，手机一刷就是一天</h1>
-<p>我是涟漪的开发者，先说明一下。上学的时候，一天里有大半时间手机碰不到。放了寒假，孩子从早到晚在家；大人到了年底放几天假，也很容易在沙发上刷一下午短视频。</p>
-<h2>孩子的手机（安卓）</h2>
-<p>假期每天没有固定安排，按天给每个 App 限时长比固定时段好用。比如短视频每天 1 小时，某个游戏每天 45 分钟，用完当天就打不开，第二天再恢复。完全不想让孩子玩的游戏，限额设成 0 分钟。</p>
-<p>晚上可以再加一个睡觉时段，比如 22:00 到第二天 7:00，免得假期变成天天熬夜。解锁码家长自己留着。改手机时间不能把限额清零，安卓 11 及以上可以开防卸载。涟漪没有远程管理，要在孩子手机上当面设好，以后改规则也在那台手机上改。</p>
-<h2>自己的手机（安卓）</h2>
-<p>放长假时也一样，挑出最占时间的两三个 App，给一个自己能接受的每日总时长。放松规则默认要先等 15 分钟，很多时候等着等着就不想刷了。如果知道自己会硬等过去，就开严格模式，把解锁码交给家里人保管。开严格模式会同时开防卸载。解锁码忘了可以申请解除，72 小时后解开。</p>
-<p>如果问题是一天打开某个 App 几十次，可以用打开次数上限，限制每天最多打开几次。</p>
-<h2>iPhone</h2>
-<p>涟漪 iPhone 版目前是 v0.1.5（iOS 16 及以上），能按时段屏蔽选中的 App，防止删除 App，防改时间，用解锁码放松规则。没有每日时长限制，所以假期里只能按时段来，比如中午 12 点前和晚上 21:30 以后关掉短视频。需要每日时长的话，可以再配合系统自带的屏幕使用时间。</p>
+<h1>寒假和长假怎么管住手机和游戏时间</h1>
+<p>说明：我是涟漪（Ripple）的开发者，这款应用免费、无广告、无内购。这篇指南同时给两类读者：放寒假想当面帮孩子设好手机边界的家长，以及放长假不想一整天被短视频和游戏拖走的大人。</p>
+
+<div class="box">
+<strong>简短回答：</strong>把游戏和短视频放进同一个每日共用总时长（例如每天 90 分钟），再配一个夜间睡觉时段（例如 22:00 到次日 7:00）。在安卓版涟漪（v0.1.44）里，手机重启后当天用时不清零，放松规则可设 15 分钟到 12 小时等待或输解锁码，规则生效期间默认拦截系统「设置」，安卓 11 及以上还能开防卸载。
+</div>
+
+<h2>为什么一到寒假或长假，手机时长特别容易失控</h2>
+<p>少了上课铃、通勤和固定作息，白天出现大段空白时间。只给某一个 App 设限额时，用完一个往往立刻换另一个继续刷，或者靠重启手机、改系统时间、熬夜刷视频把一整天耗掉。把常见绕过路子一起堵住，比靠口头提醒省心很多。</p>
+
+<h2>寒假常见绕过动作与涟漪（安卓 v0.1.44）的处理</h2>
+<table>
+<thead><tr><th>常见绕过动作</th><th>涟漪安卓版（v0.1.44）怎么处理</th></tr></thead>
+<tbody>
+<tr><td>一个游戏或视频到点后，马上换另一个继续刷</td><td>把多个娱乐 App 放进同一个「多应用每日共用总时长」，也可叠加每日打开次数上限，或打开前等待 5 到 30 秒。</td></tr>
+<tr><td>假期空闲多，硬熬过短时间等待去关规则</td><td>改严立刻生效；放宽或关闭规则需要等待 15 分钟、30 分钟、1 小时、2 小时、4 小时、8 小时或 12 小时，或输入 8 到 12 位解锁码。严格模式下每天最多放宽 3 次，忘码需等 72 小时重置。</td></tr>
+<tr><td>重启手机或杀掉后台，想让当天用时重新变回 0 分钟</td><td>v0.1.44 已修复进程被杀或重启后当天各 App 用时清零的问题。规则生效期间默认拦截系统「设置」（仅保留涟漪自身权限引导、高级保护与无障碍恢复的临时放行）。</td></tr>
+<tr><td>直接卸载软件或点「重置应用偏好设置」</td><td>安卓 11 及以上开启防卸载后，会同时拦截卸载页面与「重置应用偏好设置」确认框。</td></tr>
+<tr><td>把手机时间往后调，跳过睡前时段或提前进第二天</td><td>支持防改时间，改系统时钟不能把当天限额清零或跳过当前时段。</td></tr>
+<tr><td>切到浏览器刷视频，或用分屏、悬浮小窗继续看</td><td>支持在安卓 Chrome 手动添加最多 100 个域名拦截，并支持 Reels 与 Shorts 信息流拦截。分屏半窗、悬浮小窗、外接双屏与应用悬浮层都会遮罩并暂停音频，无障碍重连后立即补扫。</td></tr>
+</tbody>
+</table>
+
+<h2>家长怎么给孩子设置（当面在孩子安卓手机/平板操作，v0.1.44）</h2>
+<ul>
+<li><strong>设一个娱乐共用总时长：</strong>把所有游戏和短视频放进同一个每日共用总时长（例如每天 60 到 120 分钟）。孩子可以自己决定玩什么，但总时长封顶，不用天天反复催。</li>
+<li><strong>用「特殊日子」区分寒假与平时：</strong>平时按星期一到星期日设好的上学日与周末限额不用删，寒假、春节或外出旅游日期直接用「特殊日子」单独安排。</li>
+<li><strong>加上夜间睡觉时段：</strong>增加一个 22:00 到次日 7:00 的固定时段，避免假期变成天天熬夜。把电话、时钟和需要的学习工具放进放行名单。</li>
+<li><strong>留好解锁码并开防卸载：</strong>把放宽方式改成「仅解锁码」（8 到 12 位），密码由家长自己保管；安卓 11 及以上开启防卸载。如果孩子改用 Chrome 打开网页游戏或视频站，可把对应域名（最多 100 个）加入 Chrome 域名拦截。</li>
+<li><strong>没有远程管理：</strong>涟漪没有账号系统和远程家长端，初次设置和之后调整都需要当面在孩子设备上完成。</li>
+</ul>
+
+<h2>大人自己怎么用（安卓 v0.1.44，Android 8.0+）</h2>
+<ul>
+<li><strong>先看本地真实用量：</strong>打开本地 7 天与 30 天单应用用量统计和近 7 天限额建议，按自己的真实基线定一个假期预算。</li>
+<li><strong>把放宽等待调长：</strong>如果放假在家 15 分钟太容易熬过去，把「等一会儿」调成 2 小时、4 小时、8 小时或 12 小时；或者直接开严格模式，把解锁码交给家人保管（忘码可申请 72 小时后重置）。</li>
+<li><strong>守住上午和睡前：</strong>用单应用「仅允许在指定时段使用」或固定时段把短视频留在下午或晚饭后。想整段静下来看书或陪家人，可以在今日页开一键自律或完全锁定（可选带休息窗口）。</li>
+<li><strong>减少下意识点开：</strong>给高频信息流加上每日打开次数上限，或开启打开前等待 5 到 30 秒，并打开 Reels 与 Shorts 信息流拦截。</li>
+</ul>
+
+<h2>iPhone 版现状（v0.1.5，iOS 16+）</h2>
+<p>涟漪 iPhone 版目前为 v0.1.5，支持按时段屏蔽选中的 App、通过屏幕使用时间防止删除 App、防改时间和解锁码。寒假里可以按固定时段屏蔽，例如中午 12:00 前和晚上 21:30 后关闭短视频和游戏。iPhone 版暂不支持每日分钟限额、打开次数上限、一键专注和网页拦截；需要每日分钟限额时，可配合苹果系统自带的「屏幕使用时间」。</p>
+
+<h2>如实说明的限制</h2>
+<ul>
+<li>涟漪的目标是让一时冲动很难绕过，不能宣称「绝对无法绕过」。安卓安全模式、恢复出厂设置和连接电脑使用 USB 调试（adb），仍然可以移除或停用任何用户级应用拦截工具。</li>
+<li>不支持家长远程管理、云端同步、桌面端、按关键词过滤网页、成人内容过滤和拦截应用内购买。网页拦截目前仅支持在安卓 Chrome 中手动添加最多 100 个域名。</li>
+<li>涟漪完全免费、无广告、无内购。目前在官网和 GitHub Releases 提供安卓 APK 与 iPhone .ipa 安装包，尚未上架 Google Play 或 F-Droid。</li>
+</ul>
+
 <h2>链接</h2>
 <ul>
-<li><a href="https://ripplefocus.github.io/">涟漪官网</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk">安卓最新版安装包</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest">GitHub 最新版本</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa">iPhone v0.1.5（.ipa）</a></li>
+<li><a href="https://ripplefocus.github.io/?ref=guides">涟漪官网</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk?ref=guides">安卓最新版安装包（v0.1.44）</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest?ref=guides">GitHub 最新版本</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa?ref=guides">iPhone v0.1.5（.ipa）</a></li>
 <li><a href="../winter-break-phone/" lang="en">English version</a></li>
 </ul>
 <p><a href="../">更多涟漪指南</a></p>
