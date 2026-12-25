@@ -1,36 +1,151 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>When your parents scroll short videos until midnight: setting up their Android phone together (and the grandkids who stay with them)</title>
-<meta name="description" content="Older parents often scroll short video apps late into the night, and grandchildren staying with them join in. How to set up Ripple on an Android phone together with your parent: a daily time per app, a night window, the WeChat Channels switch, sleep sounds and a 15 minute wait. Also what Ripple for iPhone v0.1.5 can do.">
+<title>How to limit short videos on a parent's Android phone at night (free, v0.1.44)</title>
+<meta name="description" content="Older parents often scroll short video apps past midnight, and visiting grandchildren join in. Set up daily limits, bedtime windows, WeChat Channels blocking and sleep sounds together with Ripple for Android v0.1.44 (and iPhone v0.1.5), free with no ads or account.">
 <link rel="canonical" href="https://ripple-focus-app.github.io/parents-short-videos/">
 <link rel="alternate" hreflang="zh-CN" href="https://ripple-focus-app.github.io/parents-short-videos-zh/">
 <link rel="alternate" type="application/atom+xml" title="Ripple guides" href="https://ripple-focus-app.github.io/feed.xml">
-<style>body{font:17px/1.6 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:28px}h2{font-size:21px;margin-top:28px}</style></head><body>
-<h1>Your parents scroll short videos until midnight</h1>
-<p>I am the developer of Ripple, a free app blocker for Android and iPhone with no ads and no account, so keep that in mind. A lot of adult children see the same thing on visits home. A parent who used to go to bed at nine now watches short videos until past midnight, eyes tired, volume up. Taking the phone away does not work, and the system screen time settings are hard for older people to find and easy to switch off. When the grandchildren spend the holidays with them, the kids end up scrolling next to the grandparents.</p>
+<style>body{font:17px/1.6 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:28px}h2{font-size:21px;margin-top:28px}h3{font-size:18px;margin-top:20px}table{border-collapse:collapse;width:100%;margin:16px 0;font-size:15px}th,td{border:1px solid #d1d5db;padding:8px 10px;text-align:left;vertical-align:top}th{background:#f3f4f6}.box{background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:14px 16px;margin:16px 0}</style>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "How to limit short videos on a parent's Android phone at night (free, v0.1.44)",
+      "description": "Older parents often scroll short video apps past midnight, and visiting grandchildren join in. Set up daily limits, bedtime windows, WeChat Channels blocking and sleep sounds together with Ripple for Android v0.1.44 (and iPhone v0.1.5), free with no ads or account.",
+      "inLanguage": "en",
+      "url": "https://ripple-focus-app.github.io/parents-short-videos/",
+      "mainEntityOfPage": "https://ripple-focus-app.github.io/parents-short-videos/",
+      "author": {"@type": "Person", "name": "Ripple developer"},
+      "datePublished": "2026-11-27",
+      "dateModified": "2026-12-25",
+      "about": {"@id": "https://ripplefocus.github.io/#ripple-software"}
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://ripplefocus.github.io/#ripple-software",
+      "name": "Ripple",
+      "softwareVersion": "0.1.44",
+      "applicationCategory": "LifestyleApplication",
+      "operatingSystem": "Android 8.0+, iOS 16.0+",
+      "url": "https://ripplefocus.github.io/?ref=guides",
+      "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest?ref=guides",
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I limit short videos inside WeChat on a parent's Android phone without blocking chats or payments?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. In Ripple for Android v0.1.44 (Android 8.0+), turn on WeChat · Channels under in-app limits. Chats, voice calls, red packets and QR payments keep working while short video feeds inside WeChat are blocked."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I manage my parent's phone remotely with Ripple?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Ripple runs locally on the phone with no account and no remote management. Set up or adjust rules together in person, or walk your parent through the screen on a video call."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does restarting the phone or clearing background apps reset today's video timer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. In Ripple Android v0.1.44, today's per-app usage is preserved across process kills and device restarts, so rebooting does not clear today's timer back to 0 minutes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I keep visiting grandchildren from turning off the rules on their phone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Set daily limits and a bedtime window on the child's Android phone before the trip, keep an 8 to 12 character unlock code yourself with strict mode (at most 3 unlocks per day, 72-hour reset if forgotten), and turn on Anti-Uninstall on Android 11+."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What can Ripple do if my parent uses an iPhone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ripple for iPhone v0.1.5 (iOS 16+) blocks chosen apps during scheduled time windows, prevents deleting apps through Screen Time, resists clock changes and supports an unlock code. It has no daily time limits, no WeChat Channels switch and no sleep sounds."
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+</head><body>
+<h1>How to limit short videos on a parent's Android phone at night</h1>
+<p>I am the developer of Ripple, a free app blocker for Android and iPhone with no ads, no subscription and no account, so keep that in mind. Many adult children notice the same pattern on visits home. A parent who used to sleep at nine now watches short videos past midnight with tired eyes and full volume. Taking the phone away causes arguments, and built-in screen time settings are buried and easy to turn off. When grandchildren stay over for holidays, both generations end up scrolling together.</p>
+
+<div class="box">
+<strong>Short answer:</strong> Sit down with your parent, agree on one or two apps, and set a daily time limit plus an overnight window (for example 22:00 to 06:30) in Ripple for Android (v0.1.44, Android 8.0+). Calls, messages and payments stay normal. If they watch videos inside WeChat, turn on <strong>WeChat · Channels</strong> to close only that feed.
+</div>
+
 <h2>Talk first, then set it up together</h2>
-<p>This works better when your parent agrees. Sit with them, open the usage page and look at how long each app was used in the last 7 days. Pick one or two apps and one rule. A phone that suddenly refuses to open the app they like, with no explanation, tends to end with a call asking you to remove it.</p>
-<h2>What Ripple on Android can do (v0.1.31)</h2>
-<ul>
-<li>A daily time for each app, for example 60 minutes of the short video app. Since v0.1.25 each weekday can have its own time. Other apps, calls and messages stay normal.</li>
-<li>A night window, for example 22:00 to 6:30, in which the chosen apps do not open.</li>
-<li>If your parent watches videos inside WeChat, the WeChat Channels switch closes only that part. Chats, red packets and QR payments keep working.</li>
-<li>In overnight windows the block page can show a sleep sounds card with rain, waves, fire and white noise on a timer, plus slow breathing. Playing with the screen off for a long time, incoming calls during playback and unplugging headphones have not been tested on a real phone yet.</li>
-<li>Relaxing a rule waits 15 minutes by default (30 minutes, 1 hour or 2 hours are options), or takes the unlock code. Changing the phone clock does not add time.</li>
-</ul>
-<p>Decide with your parent who keeps the unlock code. Some parents want to keep it themselves and only need the 15 minute wait as a pause. Ripple has no remote control, so changes have to be made on their phone, in person or with them following along on a video call.</p>
-<h2>Grandchildren staying over</h2>
-<p>If a child stays with grandparents for a holiday and brings their own Android phone, set it up before they go. Give games and short videos a daily time, add a bedtime window, and keep the unlock code yourself so the grandparents do not have to argue about it. On Android 11 and later turn on uninstall protection. The grandparents then only need to say "the phone decides".</p>
+<p>This works far better when your parent agrees. Open the usage page together and look at how many minutes each app took over the last 7 days. Start with one or two short video apps and one simple rule. A phone that suddenly locks a favorite app without warning usually ends with a call asking you to remove the blocker.</p>
+
+<h2>Common night-time habits and how Ripple (Android v0.1.44) handles them</h2>
+<table>
+<thead><tr><th>Common habit or workaround</th><th>Ripple Android v0.1.44 behavior</th></tr></thead>
+<tbody>
+<tr><td>Watching short videos past bedtime</td><td>Set a daily time limit per app (each weekday can have its own limit, plus Special days for holidays) and an overnight window such as 22:00 to 06:30. Calls, texts and other apps stay unaffected.</td></tr>
+<tr><td>Scrolling videos inside WeChat, Instagram or YouTube, or opening video sites in Chrome</td><td>In-app switches can limit WeChat Channels, Moments and Mini Programs plus Instagram Reels and YouTube Shorts while keeping chats, red packets and QR payments working. Android Chrome supports blocking up to 100 website domains you add.</td></tr>
+<tr><td>Having trouble winding down once the video stops</td><td>In overnight windows, the block page can display a sleep sounds card with rain, waves, fire and white noise on a timer, along with slow breathing guidance.</td></tr>
+<tr><td>Restarting the phone or swiping away background apps to reset today's limit</td><td>In v0.1.44, today's per-app usage is preserved across process kills and device restarts, so rebooting does not reset today's timer to 0 minutes.</td></tr>
+<tr><td>Turning the rule off late at night on impulse</td><td>Tightening a rule takes effect immediately. Loosening requires Wait a while (15 minutes default; 15m, 30m, 1h, 2h, 4h, 8h or 12h selectable in v0.1.44) or an unlock code (code-only mode 8 to 12 characters; strict mode allows at most 3 unlocks per day, with a 72-hour reset if forgotten).</td></tr>
+<tr><td>Opening the video app in split screen, a floating window or an external display</td><td>Ripple masks split screen, floating windows, external displays and app overlays, pauses audio when blocking, and runs an immediate re-scan when accessibility reconnects.</td></tr>
+<tr><td>Opening Settings, uninstalling Ripple or changing the phone clock</td><td>System Settings is blocked by default during active limits, schedules, Complete Lock and rest windows (keeping temporary pass-through for permission setup, advanced protection and accessibility recovery). Anti-Uninstall on Android 11+ intercepts uninstall screens and "Reset app preferences" confirmation dialogs. Clock changes do not add extra time.</td></tr>
+</tbody>
+</table>
+
+<h2>Decide who holds the unlock code</h2>
+<p>Agree with your parent on how rules should be relaxed. Some parents prefer to keep control themselves and only want a 15 minute or 1 hour wait as a reminder to go to bed. Others ask an adult child to hold an 8 to 12 character unlock code. Because Ripple has no remote control, any rule change happens on their phone in person or with them tapping along on a video call.</p>
+
+<h2>Grandchildren staying with grandparents</h2>
+<p>If a child visits grandparents for a holiday with their own Android phone, set Ripple up before the trip. Give games and short video apps a daily limit and a bedtime window, keep the unlock code yourself, turn on strict mode (at most 3 unlocks per day) and enable Anti-Uninstall on Android 11+. Grandparents then do not have to negotiate screen time and can simply say the phone locks on schedule.</p>
+
 <h2>Your own phone</h2>
-<p>The same setup works for you. Many adults who worry about their parents' screen time are scrolling the same apps at 1 a.m. Start with one app and a daily time a little below your 7 day average.</p>
-<h2>iPhone</h2>
-<p>Ripple for iPhone is v0.1.5 and needs iOS 16 or later. It blocks chosen apps during time windows, stops deleting apps through Screen Time, resists clock changes and has an unlock code. It has no daily times, no WeChat Channels switch and no sleep sounds. For a parent with an iPhone, a night window that blocks the short video app is the simplest rule.</p>
-<h2>What it cannot do</h2>
-<p>Ripple only works on the phone it is installed on. On Android it blocks only the website domains you add, with no keyword filter. It is not in app stores yet, so it is installed from the website.</p>
+<p>The same setup helps adults who worry about their parents while scrolling past midnight themselves. Start with one app, set its daily limit slightly below your 7 day average, and use a 2, 4, 8 or 12 hour Wait a while delay so late-night urges pass before the rule can be loosened.</p>
+
+<h2>iPhone (v0.1.5)</h2>
+<p>Ripple for iPhone is v0.1.5 and requires iOS 16 or later. It blocks chosen apps during scheduled time windows, prevents deleting apps through Screen Time, resists clock changes and uses an unlock code. It has no daily time limits, no WeChat Channels switch, no sleep sounds and no website blocking. For a parent on iPhone, a simple overnight window on the short video app is the cleanest setup.</p>
+
+<h2>What Ripple cannot do</h2>
+<ul>
+<li>Ripple runs locally on the installed device only, with no remote management, no account and no cross-device sync.</li>
+<li>It cannot block in-app purchases, live-stream tipping or shopping checkouts inside apps that remain open.</li>
+<li>No ordinary Android app can stop Android Safe Mode, a factory reset or USB debugging (ADB) removal.</li>
+<li>Web blocking on Android only blocks the specific website domains you add in Chrome (up to 100 domains), with no keyword filtering or adult content filter.</li>
+<li>Ripple is distributed via GitHub Releases and the official website, and is not on Google Play or F-Droid.</li>
+</ul>
+
+<h2>Frequently asked questions</h2>
+<h3>Can I limit short videos inside WeChat on a parent's Android phone without blocking chats or payments?</h3>
+<p>Yes. Turn on WeChat · Channels under in-app limits in Ripple Android v0.1.44. Chats, voice calls, red packets and QR payments keep working normally.</p>
+
+<h3>Can I manage my parent's phone remotely with Ripple?</h3>
+<p>No. Ripple has no account and no remote control. Set up or edit rules together on their phone in person, or walk them through it on a video call.</p>
+
+<h3>Does restarting the phone or clearing background apps reset today's video timer?</h3>
+<p>No. Ripple Android v0.1.44 preserves today's per-app usage across process kills and device restarts.</p>
+
+<h3>How can I keep visiting grandchildren from turning off the rules on their phone?</h3>
+<p>Set daily limits and a bedtime window before the visit, keep an 8 to 12 character unlock code with strict mode (at most 3 unlocks per day, 72-hour reset if forgotten), and enable Anti-Uninstall on Android 11+.</p>
+
+<h3>What can Ripple do if my parent uses an iPhone?</h3>
+<p>Ripple for iPhone v0.1.5 blocks chosen apps during scheduled time windows, prevents deleting apps through Screen Time, resists clock changes and supports an unlock code.</p>
+
 <h2>Links</h2>
 <ul>
-<li><a href="https://ripplefocus.github.io/">Ripple website</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk">Latest Android APK</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest">Latest GitHub release</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa">iPhone v0.1.5 (.ipa)</a></li>
+<li><a href="https://ripplefocus.github.io/?ref=guides">Ripple website</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk?ref=guides">Latest Android APK (v0.1.44)</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest?ref=guides">Latest GitHub release</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa?ref=guides">iPhone v0.1.5 (.ipa)</a></li>
+<li><a href="../reels-shorts-android/">Block Instagram Reels and YouTube Shorts on Android</a></li>
 <li><a href="../parents-short-videos-zh/" lang="zh-CN">中文</a></li>
 </ul>
 <p><a href="../">More Ripple guides</a></p>
