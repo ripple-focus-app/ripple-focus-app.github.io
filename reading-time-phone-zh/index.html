@@ -1,33 +1,148 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>想看书却总拿起手机：给自己和孩子留一段读书时间，安卓和 iPhone 怎么设</title>
-<meta name="description" content="坐下来想看会儿书，翻两页就拿起手机。这篇讲怎么用涟漪安卓版留一段读书时间：时段里屏蔽最常拿起来刷的几个 App、单个 App 每天的时长、放松规则前等 15 分钟，孩子有阅读作业时怎么设，以及 iPhone 版 v0.1.5 能做什么。">
+<title>想看书却总拿起手机：安卓和 iPhone 读书时段怎么设（免费，v0.1.44）</title>
+<meta name="description" content="坐下来想看会儿书，翻两页就拿起手机刷。用涟漪安卓 v0.1.44（及 iPhone v0.1.5）设固定读书时段或手动专注模式，只拦短视频、信息流和最多 100 个 Chrome 网址，保留电话、词典和读书 App，免费无广告无账号。">
 <link rel="canonical" href="https://ripple-focus-app.github.io/reading-time-phone-zh/">
 <link rel="alternate" hreflang="en" href="https://ripple-focus-app.github.io/reading-time-phone/">
 <link rel="alternate" type="application/atom+xml" title="Ripple guides" href="https://ripple-focus-app.github.io/feed.xml">
-<style>body{font:17px/1.8 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:26px}h2{font-size:20px;margin-top:28px}</style></head><body>
-<h1>想看书却总拿起手机</h1>
-<p>先说明，我是涟漪的开发者，涟漪是免费的安卓和 iPhone 手机限制 App，没有广告，不用注册。很多以前爱看书的人，现在打开书读两页，就想拿手机查点东西，二十分钟后书还停在那一页。把手机放到别的房间有用，可是听音乐、查字典、等家里人消息又离不开它。</p>
-<h2>定一个时段，只拦最容易分心的几个 App</h2>
-<p>先定一个固定时间，比如工作日 21:00 到 22:00。再打开用量页看最近 7 天，挑出无聊时最常打开的两三个 App，一般是短视频、信息流和论坛。只拦这几个，电话、短信、读书 App 和词典照常能用。</p>
-<h2>安卓版怎么设（v0.1.31）</h2>
+<style>body{font:17px/1.8 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:26px}h2{font-size:20px;margin-top:28px}h3{font-size:17px;margin-top:20px}table{border-collapse:collapse;width:100%;margin:16px 0;font-size:15px}th,td{border:1px solid #d1d5db;padding:8px 10px;text-align:left;vertical-align:top}th{background:#f3f4f6}.box{background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:14px 16px;margin:16px 0}</style>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "想看书却总拿起手机：安卓和 iPhone 读书时段怎么设（免费，v0.1.44）",
+      "description": "坐下来想看会儿书，翻两页就拿起手机刷。用涟漪安卓 v0.1.44（及 iPhone v0.1.5）设固定读书时段或手动专注模式，只拦短视频、信息流和最多 100 个 Chrome 网址，保留电话、词典和读书 App，免费无广告无账号。",
+      "inLanguage": "zh-CN",
+      "url": "https://ripple-focus-app.github.io/reading-time-phone-zh/",
+      "mainEntityOfPage": "https://ripple-focus-app.github.io/reading-time-phone-zh/",
+      "author": {"@type": "Person", "name": "涟漪开发者"},
+      "datePublished": "2026-11-27",
+      "dateModified": "2026-12-26",
+      "about": {"@id": "https://ripplefocus.github.io/#ripple-software"}
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://ripplefocus.github.io/#ripple-software",
+      "name": "涟漪 Ripple",
+      "softwareVersion": "0.1.44",
+      "applicationCategory": "LifestyleApplication",
+      "operatingSystem": "Android 8.0+, iOS 16.0+",
+      "url": "https://ripplefocus.github.io/?ref=guides",
+      "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest?ref=guides",
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CNY"}
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "看书时只想拦住容易分心的 App，怎么保留电子书、词典和电话？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "在涟漪安卓 v0.1.44（Android 8.0+）里，只把最常拿起来刷的短视频、信息流、论坛或游戏放进固定读书时段或手动专注模式。电话、短信、读书 App、词典和音乐留在规则之外，照常能用。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "读书期间想留着微信或 QQ 收家里消息，但不想顺手刷视频号或频道怎么办？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "涟漪安卓 v0.1.44 支持单独限制微信视频号、朋友圈、小程序、QQ 频道以及短视频信息流（如 Reels、Shorts），单聊、群聊、通话和支付不受影响。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "清理后台或者重启手机，今天已用的时长会清零吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不会。涟漪安卓 v0.1.44 在进程被杀或手机重启后仍保留当天各应用已用时长，回调系统时间也不会让读书时段提前结束。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "孩子每天有阅读作业，家长怎么在孩子安卓手机上设读书时段？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "在孩子自己的安卓手机上当面商量好晚饭后的固定阅读时段，只屏蔽游戏和短视频，保留电话、短信和词典；8 到 12 位解锁码由家长保管并开严格模式（每天最多解锁 3 次，忘码需等 72 小时重置），安卓 11 及以上打开防卸载。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "iPhone 版涟漪能设读书时段吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "涟漪 iPhone 版 v0.1.5（iOS 16+）支持按时段屏蔽选中的 App、通过屏幕使用时间防卸载、防改时间和解锁码。暂不支持每日时长、手动专注模式、应用内开关和网址拦截。"
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+</head><body>
+<h1>想看书却总拿起手机：读书时段怎么设</h1>
+<p>先说明，我是涟漪的开发者，涟漪是免费的安卓和 iPhone 专注限制 App，没有广告、不订阅、不用注册。很多以前爱看书的人，现在翻两页书就想拿手机查点东西，二十分钟后书还停在同一页。把手机放到别的房间有用，但查词典、用电子书、听白噪音或者等家里人消息时又离不开它。</p>
+
+<div class="box">
+<strong>简短方案：</strong>先在涟漪安卓 v0.1.44 的本地用量页看近 7 天最常分心的两三个 App；只把这几个 App 放进固定读书时段（或临时看书时手动开一次专注模式），把常刷的网页加进安卓 Chrome 网址拦截（最多 100 个），电话、短信、读书 App 和词典照常保留。
+</div>
+
+<h2>先定一个时段，只拦最容易分心的几个 App</h2>
+<p>打开涟漪的本地用量页，看最近 7 天哪些 App 最常在无聊时被点开，一般是短视频、信息流、论坛或游戏。只把这几个放进固定读书时段，比如工作日 21:00 到 22:00，周末和特殊日子可以单独设。如果是下午临时想安静看会儿书，直接手动开一次 30 或 60 分钟的专注模式。电话、短信、读书 App 和词典都不受影响。</p>
+
+<h2>看书时常见分心或绕过动作与涟漪安卓 v0.1.44 处理方式</h2>
+<table>
+<thead><tr><th>常见情况或绕过动作</th><th>涟漪安卓 v0.1.44 的处理</th></tr></thead>
+<tbody>
+<tr><td>刚翻两页书就顺手点开短视频或信息流</td><td>设固定读书时段（支持按星期分设与特殊日子），不固定时间看书时直接手动开一次专注模式。</td></tr>
+<tr><td>读书时段之外想留一点刷手机的额度</td><td>支持单 App 每日时长、多 App 共用每日总时长、每日打开次数上限和打开前等待，周一到周日可分别设时长。</td></tr>
+<tr><td>想留着微信或 QQ 收消息，但总顺手点进视频号或频道</td><td>单独限制微信视频号、朋友圈、小程序、QQ 频道以及短视频信息流（如 Reels、Shorts），正常聊天、通话和支付不受影响。</td></tr>
+<tr><td>App 被锁后改去浏览器打开同一个社区或资讯网站</td><td>在安卓 Chrome 网址拦截里手动添加最多 100 个域名，或把浏览器放进读书屏蔽时段。</td></tr>
+<tr><td>清理后台或重启手机让当天用时归零</td><td>v0.1.44 在进程被杀或手机重启后仍保留当天各应用已用时长，重启不会清零。</td></tr>
+<tr><td>用分屏、悬浮小窗或外接屏偷刷被拦 App</td><td>分屏、悬浮小窗、外接双屏与自绘悬浮层都会弹出遮罩并暂停音频，无障碍服务重连后立即补扫。</td></tr>
+<tr><td>一时冲动想临时放松规则、进设置关权限或改系统时间</td><td>「等一会儿」支持 15 分钟到 12 小时（含 4、8、12 小时档位）；严格模式只认 8 到 12 位解锁码（每天最多解锁 3 次，忘码需等 72 小时重置）。限额生效时默认拦截系统「设置」（保留涟漪权限引导、高级保护和无障碍恢复临时放行），安卓 11 及以上防卸载会拦截卸载页和「重置应用偏好设置」确认框，回调系统时间也不会提前结束时段。</td></tr>
+</tbody>
+</table>
+
+<h2>成年人自己用：留出安静的晚间阅读时间</h2>
+<p>比较容易坚持的起步设置是：工作日 21:00 到 22:00 锁定短视频、信息流和论坛，放松规则设成至少等 15 分钟。多数时候等不到 15 分钟，想拿手机刷的劲就过去了。如果习惯睡前在床上看书，看完想顺便放松入睡，涟漪内置了本地助眠音和慢呼吸引导（支持 3、5、10、15、30 分钟自动停）。</p>
+
+<h2>家长给孩子设：每天的阅读作业时段</h2>
+<p>不少学校要求每天读 20 到 30 分钟。在孩子自己的安卓手机上，当面商量好晚饭后的固定阅读时段，只屏蔽游戏和短视频，电话、短信和词典留在白名单里。8 到 12 位解锁码由家长保管并打开严格模式，安卓 11 及以上打开防卸载。到点由手机自动拦住，每天就不用反复催促。涟漪没有账号也没有远程管理，调整规则要当面在孩子手机上改。</p>
+
+<h2>iPhone 版现状（v0.1.5）</h2>
+<p>涟漪 iPhone 版目前是 v0.1.5，需要 iOS 16 及以上。它支持按时段屏蔽选中的 App、通过屏幕使用时间防卸载、防改时间和解锁码。暂不支持每日时长、打开次数限制、手动专注模式、应用内开关和网址拦截。大多数人在 iPhone 上设一个固定读书时段，屏蔽最容易分心的两三个 App 就够用了。</p>
+
+<h2>诚实说明：涟漪做不到的地方</h2>
 <ul>
-<li>设一个时段，读书时间里选中的 App 打不开，每条规则可以只在某几天生效。</li>
-<li>想留一点刷的时间，可以给单个 App 设每天的时长，比如信息流每天 30 分钟。v0.1.25 起周一到周日可以各设一个时长。</li>
-<li>容易在微信里分心的话，可以只关「微信 · 视频号」或微信小程序，聊天不受影响。</li>
-<li>放松规则默认要等 15 分钟，也可以选 30 分钟、1 小时、2 小时，或者输解锁码。很多时候等不到 15 分钟，想刷的劲就过去了。</li>
-<li>改手机时间不能让时段提前结束。安卓 11 及以上可以打开防卸载。</li>
+<li>没有远程管理、账号和跨设备同步，也不支持电脑端。</li>
+<li>网址拦截仅限安卓 Chrome 手动添加最多 100 个域名，没有关键词过滤、成人内容过滤，也不覆盖所有第三方浏览器。</li>
+<li>不管应用内购买、打赏或订阅付费。</li>
+<li>防不了安全模式、恢复出厂设置或连接电脑走 ADB。它能让一时冲动很难绕过，但挡不住铁了心的技术绕过。</li>
+<li>目前通过官网和 GitHub Releases 下载安装，暂未上架 Google Play 或 F-Droid。</li>
 </ul>
-<h2>孩子有每天阅读的作业</h2>
-<p>不少学校要求每天读 20 到 30 分钟。孩子自己的安卓手机上，晚饭后加一个时段屏蔽游戏和短视频，解锁码家长留着。时间先和孩子商量好，告诉他是手机到点自己锁，读书就不用每天吵一次。涟漪没有远程管理，改规则要在孩子手机上改。</p>
-<h2>iPhone</h2>
-<p>涟漪 iPhone 版是 v0.1.5，需要 iOS 16 及以上，能按时段屏蔽选中的 App，通过屏幕使用时间禁止删除 App，防改时间，用解锁码。没有每日时长，也没有微信相关的开关。大多数人设一个读书时段，屏蔽最常拿起来刷的两个 App 就够了。</p>
-<h2>做不到的</h2>
-<p>涟漪只管装了它的这台手机，网页这边，安卓版只拦你加进「限制网址」的网站，不按关键词过滤，iPhone 版没有这个功能。它还没有上架应用商店，要从官网下载安装。</p>
+
+<h2>常见问题</h2>
+<h3>看书时只想拦住容易分心的 App，怎么保留电子书、词典和电话？</h3>
+<p>在涟漪安卓 v0.1.44 里，只把容易分心的 App 放进固定读书时段或手动专注模式，电话、短信、读书 App、词典和音乐留在规则之外即可。</p>
+
+<h3>读书期间想留着微信或 QQ 收家里消息，但不想顺手刷视频号或频道怎么办？</h3>
+<p>打开涟漪对微信视频号、朋友圈、小程序、QQ 频道或 Reels、Shorts 的应用内开关，正常聊天和通话不受影响。</p>
+
+<h3>清理后台或者重启手机，今天已用的时长会清零吗？</h3>
+<p>不会。涟漪安卓 v0.1.44 在进程被杀或手机重启后仍保留当天各应用已用时长，改系统时间也不会提前结束时段。</p>
+
+<h3>孩子每天有阅读作业，家长怎么在孩子安卓手机上设读书时段？</h3>
+<p>在孩子安卓手机上当面设好晚饭后的固定读书时段，家长留着 8 到 12 位解锁码并开严格模式（每天最多解锁 3 次，忘码需等 72 小时重置），安卓 11 及以上打开防卸载。</p>
+
+<h3>iPhone 版涟漪能设读书时段吗？</h3>
+<p>涟漪 iPhone 版 v0.1.5 支持按时段屏蔽选中的 App、通过屏幕使用时间防卸载、防改时间和解锁码，设一个晚间读书时段即可。</p>
+
 <h2>链接</h2>
 <ul>
-<li><a href="https://ripplefocus.github.io/">涟漪官网</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk">安卓最新版 APK</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest">GitHub 最新发布</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa">iPhone v0.1.5（.ipa）</a></li>
+<li><a href="https://ripplefocus.github.io/?ref=guides">涟漪官网</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk?ref=guides">安卓最新版 APK（v0.1.44）</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest?ref=guides">GitHub 最新发布</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa?ref=guides">iPhone v0.1.5（.ipa）</a></li>
+<li><a href="../app-blocker-cant-be-uninstalled-zh/">防卸载的安卓专注限制 App</a></li>
 <li><a href="../reading-time-phone/" lang="en">English</a></li>
 </ul>
 <p><a href="../">更多涟漪指南</a></p>

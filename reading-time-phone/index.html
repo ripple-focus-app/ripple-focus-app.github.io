@@ -1,33 +1,148 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Reading a book without picking up the phone: setting up Android and iPhone for reading time (and for kids doing reading homework)</title>
-<meta name="description" content="You sit down with a book and pick up the phone after two pages. How to keep an evening reading window with Ripple on Android: block the apps you reach for, a daily time for each app, a 15 minute wait before relaxing a rule, and the same setup for a child with reading homework. Also what Ripple for iPhone v0.1.5 can do.">
+<title>How to stop picking up your phone while reading on Android (free, v0.1.44)</title>
+<meta name="description" content="Set a reading window on Android without locking away calls, dictionary or e-reader apps. Block distracting apps, Reels/Shorts and up to 100 Chrome domains with Ripple for Android v0.1.44 (and iPhone v0.1.5), free with no ads or account.">
 <link rel="canonical" href="https://ripple-focus-app.github.io/reading-time-phone/">
 <link rel="alternate" hreflang="zh-CN" href="https://ripple-focus-app.github.io/reading-time-phone-zh/">
 <link rel="alternate" type="application/atom+xml" title="Ripple guides" href="https://ripple-focus-app.github.io/feed.xml">
-<style>body{font:17px/1.6 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:28px}h2{font-size:21px;margin-top:28px}</style></head><body>
-<h1>Reading a book without picking up the phone</h1>
-<p>I make Ripple, a free app blocker for Android and iPhone with no ads and no account, so take this with that in mind. Many people who used to read a lot now open a book, read two pages and reach for the phone to check one thing. Twenty minutes later the book is still on the same page. Putting the phone in another room helps, until you need it for music, a dictionary or a message from family.</p>
-<h2>Pick a window and the apps that pull you away</h2>
-<p>Choose a fixed time, for example 21:00 to 22:00 on weekdays. Then look at the usage page for the last 7 days and pick the two or three apps you open most when you get bored, usually short videos, a feed and a forum. Only those apps get blocked. Calls, messages, the e-reader app and a dictionary keep working.</p>
-<h2>On Android (v0.1.31)</h2>
+<style>body{font:17px/1.6 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:28px}h2{font-size:21px;margin-top:28px}h3{font-size:18px;margin-top:20px}table{border-collapse:collapse;width:100%;margin:16px 0;font-size:15px}th,td{border:1px solid #d1d5db;padding:8px 10px;text-align:left;vertical-align:top}th{background:#f3f4f6}.box{background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:14px 16px;margin:16px 0}</style>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "How to stop picking up your phone while reading on Android (free, v0.1.44)",
+      "description": "Set a reading window on Android without locking away calls, dictionary or e-reader apps. Block distracting apps, Reels/Shorts and up to 100 Chrome domains with Ripple for Android v0.1.44 (and iPhone v0.1.5), free with no ads or account.",
+      "inLanguage": "en",
+      "url": "https://ripple-focus-app.github.io/reading-time-phone/",
+      "mainEntityOfPage": "https://ripple-focus-app.github.io/reading-time-phone/",
+      "author": {"@type": "Person", "name": "Ripple developer"},
+      "datePublished": "2026-11-27",
+      "dateModified": "2026-12-26",
+      "about": {"@id": "https://ripplefocus.github.io/#ripple-software"}
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://ripplefocus.github.io/#ripple-software",
+      "name": "Ripple",
+      "softwareVersion": "0.1.44",
+      "applicationCategory": "LifestyleApplication",
+      "operatingSystem": "Android 8.0+, iOS 16.0+",
+      "url": "https://ripplefocus.github.io/?ref=guides",
+      "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest?ref=guides",
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I block distracting apps during reading time on Android while keeping my e-reader and dictionary usable?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In Ripple for Android v0.1.44 (Android 8.0+), add only the apps that pull you away (such as short videos, feeds, forums and games) to a fixed reading schedule or start a manual Focus Mode session. Calls, SMS, e-reader apps, dictionaries and music stay outside the rule and keep working."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if I want to keep messaging open during reading time without getting pulled into short videos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ripple for Android v0.1.44 can block Reels and Shorts feeds, WeChat Channels, Moments and mini programs, and QQ Channels separately while leaving normal chats and calls available."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does restarting my Android phone or clearing background apps reset today's reading or app limit timer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. In Ripple for Android v0.1.44, today's per-app usage is kept across process kills and device restarts, and changing the phone clock does not end a reading window early."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can a parent set a daily reading homework window on a child's Android phone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Set a fixed reading schedule after dinner directly on the child's Android phone, block games and short video apps while keeping calls and dictionary apps usable, keep an 8 to 12 character unlock code yourself with strict mode (up to 3 unlocks per day, 72-hour reset if forgotten), and turn on Anti-Uninstall on Android 11+."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What can Ripple do for reading time on iPhone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ripple for iPhone v0.1.5 (iOS 16+) supports scheduled time windows, preventing app deletion through Screen Time, clock-tamper resistance and an unlock code. It does not have daily time limits, manual Focus Mode, in-app switches or Chrome domain blocking."
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+</head><body>
+<h1>How to stop picking up your phone while reading on Android</h1>
+<p>I am the developer of Ripple, a free app blocker for Android and iPhone with no ads, no subscription and no account, so keep that in mind. Many people who used to read a lot now open a book, get through two pages and reach for the phone to check one quick thing. Twenty minutes later the book is still on the same page. Leaving the phone in another room works until you need a dictionary, an e-reader app, background music or a message from family.</p>
+
+<div class="box">
+<strong>Short answer:</strong> Check your local 7-day usage in Ripple for Android v0.1.44 to spot the two or three apps you open out of habit. Block only those apps in a fixed reading schedule (or start a manual Focus Mode session when you pick up a book), add distracting websites to Android Chrome blocking (up to 100 domains), and keep calls, SMS, e-reader apps and dictionaries outside the rule.
+</div>
+
+<h2>Pick a reading window and block only the apps that pull you away</h2>
+<p>Open Ripple's local usage page and look at the last 7 days. Most reading interruptions come from two or three specific apps, usually short videos, a social feed, a forum or a game. Put only those apps into a fixed reading window, such as 21:00 to 22:00 on weekdays, with different hours on weekends or special dates if needed. On afternoons when you decide to read on the spot, start a manual Focus Mode session for 30 or 60 minutes. Calls, text messages, e-reader apps and dictionaries remain available the whole time.</p>
+
+<h2>Common reading interruptions and how Ripple for Android v0.1.44 handles them</h2>
+<table>
+<thead><tr><th>Common interruption or workaround</th><th>How Ripple for Android v0.1.44 handles it</th></tr></thead>
+<tbody>
+<tr><td>Picking up the phone after two pages to check a feed or short video</td><td>Block the chosen apps during a fixed reading window (with per-weekday and special-date schedules), or start a manual Focus Mode session whenever you sit down to read.</td></tr>
+<tr><td>Wanting a small allowance outside reading time instead of a full block</td><td>Set a daily time limit per app or a shared daily total across several apps, plus daily open count caps and a short wait before opening. Each weekday can have its own limit.</td></tr>
+<tr><td>Keeping chat open while avoiding short videos inside the same app</td><td>Block Reels and Shorts feeds, WeChat Channels, Moments and mini programs, and QQ Channels separately so normal chats, calls and payments keep working.</td></tr>
+<tr><td>Opening the same social site or forum in Chrome after the app is blocked</td><td>Manually add up to 100 website domains to Ripple's Android Chrome block list, or include Chrome in your reading window.</td></tr>
+<tr><td>Swiping Ripple away in recents or rebooting to clear today's usage</td><td>v0.1.44 keeps today's per-app usage across process kills and device restarts, so rebooting does not reset the counter to zero.</td></tr>
+<tr><td>Opening a blocked app in split-screen, floating mini-window or external display</td><td>Split-screen, floating mini-windows, external displays and overlays are covered with a block screen and audio is paused; if accessibility reconnects, Ripple re-scans immediately.</td></tr>
+<tr><td>Impulse-relaxing the rule, uninstalling Ripple or rolling back the clock</td><td>Wait-a-while delays run from 15 minutes up to 12 hours (including 4, 8 and 12 hour options). Strict mode accepts only an 8 to 12 character unlock code (up to 3 unlocks per day, 72-hour reset if forgotten). Android Settings is blocked by default while limits are active (keeping Ripple permission setup, advanced protection and accessibility recovery usable), Anti-Uninstall on Android 11+ blocks the uninstall screen and the Reset app preferences confirmation, and changing the phone clock does not end a reading window early.</td></tr>
+</tbody>
+</table>
+
+<h2>For adults: building a quiet evening reading habit</h2>
+<p>A practical starting setup is one weekday evening window from 21:00 to 22:00 that blocks short videos, social feeds and forums, paired with a 15-minute wait before changing rules. Usually the urge to check passes before the wait finishes. If you read in bed and want to wind down after closing the book, Ripple also includes local sleep sounds and slow breathing guidance with 3, 5, 10, 15 and 30 minute auto-stop timers.</p>
+
+<h2>For parents: setting a reading homework window on a child's Android phone</h2>
+<p>Many schools ask for 20 to 30 minutes of daily reading. Sit down with your child, agree on a fixed window after dinner, and set the rule directly on the child's Android phone so games and short videos stay blocked while calls, SMS and dictionary apps keep working. Keep the 8 to 12 character unlock code yourself with strict mode on, and turn on Anti-Uninstall on Android 11+. Because the phone follows the schedule automatically, reading time turns into a routine rather than a nightly argument. Ripple has no remote control or account, so any rule change happens face-to-face on the child's phone.</p>
+
+<h2>iPhone status (v0.1.5)</h2>
+<p>Ripple for iPhone is v0.1.5 and requires iOS 16 or later. It blocks chosen apps during scheduled time windows, stops deleting apps through Screen Time, resists clock changes and uses an unlock code. It has no daily time limits, no open count limits, no manual Focus Mode, no in-app switches and no Chrome domain blocking. For most readers on iPhone, one fixed reading window blocking the two or three apps you reach for most is enough.</p>
+
+<h2>Honest limitations: what Ripple cannot do</h2>
 <ul>
-<li>A schedule that blocks the chosen apps during the reading window. Each rule can apply to some weekdays only.</li>
-<li>A daily time for each app if you would rather allow some scrolling, for example 30 minutes of the feed a day. Since v0.1.25 each weekday can have its own time.</li>
-<li>If the distraction is inside WeChat, the WeChat Channels and WeChat mini program switches close those parts only, so chats keep working.</li>
-<li>Relaxing a rule waits 15 minutes by default, or 30 minutes, 1 hour or 2 hours, or takes the unlock code. Usually the urge passes before the wait ends.</li>
-<li>Changing the phone clock does not end the window early. On Android 11 and later uninstall protection can be turned on.</li>
+<li>No remote management, no user account, no cloud sync and no desktop app.</li>
+<li>Website blocking works only in Android Chrome with up to 100 manually added domains. There is no keyword filter, no adult content filter and no coverage for every third-party browser.</li>
+<li>It does not block in-app purchases or subscriptions.</li>
+<li>It cannot stop Android Safe Mode, a factory reset or ADB commands from a computer. It makes impulse bypassing very difficult, though a determined technical bypass remains possible.</li>
+<li>It is not on Google Play or F-Droid yet and is installed from the official website or GitHub Releases.</li>
 </ul>
-<h2>For a child with reading homework</h2>
-<p>Many schools ask for 20 or 30 minutes of reading a day. On the child&#39;s own Android phone, add a window after dinner that blocks games and short videos, and keep the unlock code yourself. Agree on the time with the child first and explain that the phone decides, so the reading time is not a daily argument. Ripple has no remote control, so rules are changed on the child&#39;s phone.</p>
-<h2>iPhone</h2>
-<p>Ripple for iPhone is v0.1.5 and needs iOS 16 or later. It blocks chosen apps during time windows, stops deleting apps through Screen Time, resists clock changes and has an unlock code. It has no daily times and no WeChat switches. A reading window that blocks the two apps you reach for is enough for most people.</p>
-<h2>What it cannot do</h2>
-<p>Ripple only works on the phone it is installed on. On Android it blocks only the website domains you add, with no keyword filter. It is not in app stores yet, so it is installed from the website.</p>
+
+<h2>FAQ</h2>
+<h3>How do I block distracting apps during reading time on Android while keeping my e-reader and dictionary usable?</h3>
+<p>Add only the distracting apps to a fixed reading schedule or a manual Focus Mode session in Ripple for Android v0.1.44. Calls, SMS, e-reader apps, dictionaries and music stay outside the rule.</p>
+
+<h3>What if I want to keep messaging open during reading time without getting pulled into short videos?</h3>
+<p>Turn on Ripple's in-app switches for Reels and Shorts, WeChat Channels, Moments and mini programs, or QQ Channels so chats and calls stay open.</p>
+
+<h3>Does restarting my Android phone or clearing background apps reset today's reading or app limit timer?</h3>
+<p>No. Ripple for Android v0.1.44 keeps today's per-app usage across process kills and restarts, and rolling back the system clock does not shorten a schedule.</p>
+
+<h3>How can a parent set a daily reading homework window on a child's Android phone?</h3>
+<p>Add an after-dinner schedule directly on the child's Android phone, keep the 8 to 12 character unlock code yourself with strict mode (up to 3 unlocks per day, 72-hour reset if forgotten), and enable Anti-Uninstall on Android 11+.</p>
+
+<h3>What can Ripple do for reading time on iPhone?</h3>
+<p>Ripple for iPhone v0.1.5 supports scheduled time windows, preventing app deletion through Screen Time, clock-tamper resistance and an unlock code.</p>
+
 <h2>Links</h2>
 <ul>
-<li><a href="https://ripplefocus.github.io/">Ripple website</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk">Latest Android APK</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest">Latest GitHub release</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa">iPhone v0.1.5 (.ipa)</a></li>
+<li><a href="https://ripplefocus.github.io/?ref=guides">Ripple website</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk?ref=guides">Latest Android APK (v0.1.44)</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest?ref=guides">Latest GitHub release</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa?ref=guides">iPhone v0.1.5 (.ipa)</a></li>
+<li><a href="../app-blocker-cant-be-uninstalled/">Android app blocker with uninstall protection</a></li>
 <li><a href="../reading-time-phone-zh/" lang="zh-CN">中文</a></li>
 </ul>
 <p><a href="../">More Ripple guides</a></p>
