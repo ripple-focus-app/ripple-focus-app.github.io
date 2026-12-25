@@ -1,35 +1,149 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Refreshing news and forum apps all day: limiting feed apps on Android and iPhone (for yourself and for a teenager reading threads at night)</title>
-<meta name="description" content="Opening a news or forum app for a quick look dozens of times a day adds up, and the feed never runs out. How to cap how many times feed apps open per day, give them a shared daily time and close them at night with Ripple on Android, a setup for a teenager reading threads in bed, and what Ripple for iPhone v0.1.5 can do.">
+<title>How to limit news and forum apps on Android (free, v0.1.44)</title>
+<meta name="description" content="Opening a news or forum app for a quick check dozens of times a day adds up fast. Cap daily opens, set a shared daily limit across feed apps, block news domains in Chrome and set bedtime rules with Ripple for Android v0.1.44 (and iPhone v0.1.5), free with no ads or account.">
 <link rel="canonical" href="https://ripple-focus-app.github.io/news-feed-apps/">
 <link rel="alternate" hreflang="zh-CN" href="https://ripple-focus-app.github.io/news-feed-apps-zh/">
 <link rel="alternate" type="application/atom+xml" title="Ripple guides" href="https://ripple-focus-app.github.io/feed.xml">
-<style>body{font:17px/1.6 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:28px}h2{font-size:21px;margin-top:28px}</style></head><body>
-<h1>Refreshing news and forum apps all day</h1>
-<p>I make Ripple, a free app blocker for Android and iPhone with no ads and no account, so keep that in mind. News and forum apps rarely take a long block of time. They take a minute here and two minutes there, while waiting for a kettle or between two emails, and the feed always has one more story. By evening the phone may have been unlocked for them forty times.</p>
-<h2>Count the opens first</h2>
-<p>Open the usage page and look at the last 7 days for each feed app. If the minutes are modest but the number of opens is high, the habit is checking, and a limit on opens fits better than a daily time. If both are high, use both.</p>
-<h2>On Android (v0.1.31)</h2>
+<style>body{font:17px/1.6 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:28px}h2{font-size:21px;margin-top:28px}h3{font-size:18px;margin-top:20px}table{border-collapse:collapse;width:100%;margin:16px 0;font-size:15px}th,td{border:1px solid #d1d5db;padding:8px 10px;text-align:left;vertical-align:top}th{background:#f3f4f6}.box{background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:14px 16px;margin:16px 0}</style>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "How to limit news and forum apps on Android (free, v0.1.44)",
+      "description": "Opening a news or forum app for a quick check dozens of times a day adds up fast. Cap daily opens, set a shared daily limit across feed apps, block news domains in Chrome and set bedtime rules with Ripple for Android v0.1.44 (and iPhone v0.1.5), free with no ads or account.",
+      "inLanguage": "en",
+      "url": "https://ripple-focus-app.github.io/news-feed-apps/",
+      "mainEntityOfPage": "https://ripple-focus-app.github.io/news-feed-apps/",
+      "author": {"@type": "Person", "name": "Ripple developer"},
+      "datePublished": "2026-11-28",
+      "dateModified": "2026-12-26",
+      "about": {"@id": "https://ripplefocus.github.io/#ripple-software"}
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://ripplefocus.github.io/#ripple-software",
+      "name": "Ripple",
+      "softwareVersion": "0.1.44",
+      "applicationCategory": "LifestyleApplication",
+      "operatingSystem": "Android 8.0+, iOS 16.0+",
+      "url": "https://ripplefocus.github.io/?ref=guides",
+      "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest?ref=guides",
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I stop opening news and forum apps dozens of times a day on Android?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In Ripple for Android v0.1.44 (Android 8.0+), check your local 7-day usage first, then set a daily open count limit (for example 5 opens per day), a short wait before opening, and a shared daily time limit across all your news and forum apps."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if I just open the same news site or forum in Chrome after the app is blocked?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ripple for Android v0.1.44 lets you manually block up to 100 website domains in Android Chrome. Add the news or forum domains you usually fall back to, or include the browser itself in your schedule."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does clearing background apps or restarting my phone reset today's feed usage back to zero?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. In Ripple for Android v0.1.44, today's per-app usage is kept across process kills and device restarts, so rebooting does not clear today's counter back to 0 minutes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can a parent limit a teenager's forum reading at night without remote control?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Set up a bedtime window and daily feed limit directly on the teenager's Android phone, keep messaging and calls outside the rules, keep an 8 to 12 character unlock code yourself with strict mode (up to 3 unlocks a day, 72-hour reset if forgotten), and turn on Anti-Uninstall on Android 11+."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What can Ripple do for news and forum apps on iPhone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ripple for iPhone v0.1.5 (iOS 16+) blocks chosen apps during scheduled time windows, prevents deleting apps through Screen Time, resists clock changes and supports an unlock code. It has no open count limits, no daily time limits and no website domain blocking."
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+</head><body>
+<h1>How to limit news and forum apps on Android</h1>
+<p>I am the developer of Ripple, a free app blocker for Android and iPhone with no ads, no subscription and no account, so keep that in mind. News and forum apps rarely take one long block of time. They take a minute while waiting for a kettle and two minutes between emails, and the feed always has one more thread. By evening you may have unlocked the phone for them forty times.</p>
+
+<div class="box">
+<strong>Short answer:</strong> Check your local 7-day opens and minutes in Ripple for Android v0.1.44 first. Cap daily opens for apps you refresh out of habit, group all news and forum apps under one shared daily total, add their web domains to Android Chrome blocking (up to 100 domains), and block the first hour after waking up plus bedtime.
+</div>
+
+<h2>Check opens before picking a limit</h2>
+<p>Open the local usage page in Ripple and look at the last 7 days for each news or forum app, along with the suggested limits. If the minutes look small while the number of opens is high, the habit is reflex checking, so an open count cap plus a wait before opening works better than a loose minute cap. If both opens and minutes are high, combine them.</p>
+
+<h2>Common feed habits and how Ripple Android v0.1.44 handles them</h2>
+<table>
+<thead><tr><th>Habit or workaround</th><th>How Ripple Android v0.1.44 handles it</th></tr></thead>
+<tbody>
+<tr><td>Refreshing one news app 30 times a day</td><td>Set a daily open count limit (for example 5 opens per day) and a short wait before opening so automatic taps slow down.</td></tr>
+<tr><td>Hopping from a news app to a forum app</td><td>Put all feed apps into one shared daily total, with separate per-app limits by weekday or special days if needed.</td></tr>
+<tr><td>Reading threads in bed or right after waking up</td><td>Add scheduled time windows such as 23:00 to 07:00 and the first hour after waking up, or start a manual focus session during work.</td></tr>
+<tr><td>Opening the same news site in Chrome</td><td>Add up to 100 website domains manually in Android Chrome blocking, or include Chrome in the night schedule.</td></tr>
+<tr><td>Scrolling feeds inside WeChat, QQ or video apps</td><td>Turn on in-app limits for WeChat Channels, Moments or Mini Programs, QQ Channels, Instagram Reels and YouTube Shorts while keeping chats and calls open.</td></tr>
+<tr><td>Killing the app or rebooting to zero today's usage</td><td>In v0.1.44, today's per-app usage is preserved across process kills and device restarts, so rebooting does not reset today's timer.</td></tr>
+<tr><td>Opening a feed app in split-screen, floating window or external display</td><td>Ripple masks split-screen, floating windows, external displays and overlays, pauses audio, and re-scans immediately when accessibility reconnects.</td></tr>
+<tr><td>Loosening rules on impulse or turning off permissions</td><td>"Wait a bit" delays changes from 15 minutes up to 12 hours (including 4, 8 and 12 hour options). Strict mode allows only an 8 to 12 character unlock code (up to 3 unlocks per day, 72-hour reset if forgotten). System Settings is blocked by default during active limits (with temporary access for Ripple permission setup and recovery), Anti-Uninstall on Android 11+ intercepts uninstall screens and "Reset app preferences" dialogs, and clock rollback does not restore time.</td></tr>
+</tbody>
+</table>
+
+<h2>For yourself during workdays and evenings</h2>
+<p>A practical starting setup on Android is 5 daily opens per news app, one 25-minute shared daily budget across all news and forum apps on weekdays (with a slightly higher budget on weekends if you want), a morning window so the phone stays quiet for the first hour, and a bedtime window starting at 23:00. Keep phone calls, SMS, maps, calendar and work messaging outside the rules. If you tend to stay up reading comments, Ripple also includes local sleep sounds and slow breathing timers (3, 5, 10, 15 or 30 minutes, auto-stop).</p>
+
+<h2>For a teenager reading forum threads in bed</h2>
+<p>Forum threads and comment sections are easy to keep reading after lights out. Sit down with your teenager and set the bedtime window and daily feed limit together on their Android phone. Leave calls, SMS and family messaging outside the rules. Keep the 8 to 12 character unlock code yourself, turn on strict mode, and enable Anti-Uninstall on Android 11+. Ripple has no account and no remote management, so any later change is made in person on that phone.</p>
+
+<h2>iPhone (v0.1.5)</h2>
+<p>Ripple for iPhone is v0.1.5 and needs iOS 16 or later. It blocks chosen apps during scheduled time windows, prevents deleting apps through Screen Time, resists clock changes and supports an unlock code. It has no open count limits, no daily time limits, no website blocking and no in-app feed switches, so on iPhone a morning window and a night window do the work.</p>
+
+<h2>Honest limits: what Ripple cannot do</h2>
 <ul>
-<li>A limit on how many times each app opens per day, for example 5 opens for a news app.</li>
-<li>A daily time for each app, which can differ by weekday.</li>
-<li>One shared daily total for several feed apps, so moving from the news app to the forum app keeps counting.</li>
-<li>A schedule when the apps do not open at all, for example the first hour after waking up or 23:00 to 07:00.</li>
-<li>Loosening a rule means waiting 15 minutes by default, or 30 minutes, 1 hour or 2 hours, or entering the unlock code. In strict mode only the unlock code works, at most 3 successful unlocks a day.</li>
-<li>Setting the phone clock back does not give the time back. Uninstall protection is available on Android 11 and later.</li>
-<li>If the articles you keep reading open inside WeChat, Ripple on Android can limit WeChat Channels and mini programs separately while WeChat chat keeps working.</li>
+<li>No remote management, no cloud account and no sync across phones or desktop computers.</li>
+<li>Android website blocking only covers up to 100 manually added domains in Android Chrome. It has no keyword filtering, no adult content filter and does not cover every third-party browser.</li>
+<li>Cannot block in-app purchases or subscriptions.</li>
+<li>Cannot stop Safe Mode, a factory reset or ADB commands from a computer. It makes impulsive bypassing much harder, while determined technical bypasses remain possible.</li>
+<li>Currently installed from the website or GitHub Releases, not on Google Play or F-Droid yet.</li>
 </ul>
-<h2>For a teenager reading threads in bed</h2>
-<p>Forum threads and comment sections are easy to keep reading after lights out. On the teenager&#39;s Android phone, agree on a night window that starts at bedtime and a daily time for the forum apps, and keep the unlock code yourself. Messaging apps and calls can stay outside the rules. There is no remote control, so changes are made on the teenager&#39;s phone.</p>
-<h2>iPhone</h2>
-<p>Ripple for iPhone is v0.1.5 and needs iOS 16 or later. It blocks chosen apps during time windows, prevents deleting apps through Screen Time, resists clock changes and has an unlock code. It has no open count limits and no daily times, so on iPhone a morning window and a night window do the work.</p>
-<h2>What it cannot do</h2>
-<p>Ripple works on apps and, on Android, on website domains you add, so add the same news site to Blocked websites or limit the browser too. It only covers the phone it is installed on. It is not in app stores yet and is installed from the website.</p>
+
+<h2>FAQ</h2>
+<h3>How do I stop opening news and forum apps dozens of times a day on Android?</h3>
+<p>Check your local 7-day opens in Ripple for Android v0.1.44 first, then cap daily opens (for example 5 opens per day), add a wait before opening, and group your feed apps under one shared daily total.</p>
+
+<h3>What if I just open the same news site or forum in Chrome after the app is blocked?</h3>
+<p>Add those domains to Ripple's Android Chrome website block list (up to 100 manually added domains), or include Chrome in your bedtime schedule.</p>
+
+<h3>Does clearing background apps or restarting my phone reset today's feed usage back to zero?</h3>
+<p>No. Ripple for Android v0.1.44 keeps today's per-app usage across process kills and device restarts.</p>
+
+<h3>How can a parent limit a teenager's forum reading at night without remote control?</h3>
+<p>Set a bedtime window and daily feed cap directly on the teenager's Android phone, keep the 8 to 12 character unlock code yourself with strict mode (up to 3 unlocks per day, 72-hour reset if forgotten), and turn on Anti-Uninstall on Android 11+.</p>
+
+<h3>What can Ripple do for news and forum apps on iPhone?</h3>
+<p>Ripple for iPhone v0.1.5 supports scheduled time windows, preventing app deletion through Screen Time, clock-tamper resistance and an unlock code.</p>
+
 <h2>Links</h2>
 <ul>
-<li><a href="https://ripplefocus.github.io/">Ripple website</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk">Latest Android APK</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest">Latest GitHub release</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa">iPhone v0.1.5 (.ipa)</a></li>
+<li><a href="https://ripplefocus.github.io/?ref=guides">Ripple website</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk?ref=guides">Latest Android APK (v0.1.44)</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest?ref=guides">Latest GitHub release</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa?ref=guides">iPhone v0.1.5 (.ipa)</a></li>
+<li><a href="../app-blocker-cant-be-uninstalled/">Android app blocker with uninstall protection</a></li>
 <li><a href="../news-feed-apps-zh/" lang="zh-CN">中文</a></li>
 </ul>
 <p><a href="../">More Ripple guides</a></p>

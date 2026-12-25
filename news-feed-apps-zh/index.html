@@ -1,35 +1,149 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>新闻和论坛 App 一天刷几十遍：安卓和 iPhone 怎么限制资讯 App（自己用和孩子半夜刷帖）</title>
-<meta name="description" content="每次只是打开新闻或论坛 App 看一眼，一天下来几十次，信息流也永远刷不完。这篇讲怎么用涟漪安卓版限制资讯 App 每天打开几次、几个 App 共用一个每日时长、夜里打不开，孩子半夜躺床上刷帖怎么设，以及 iPhone 版 v0.1.5 能做什么。">
+<title>新闻和论坛 App 一天刷几十遍：安卓限制资讯 App 打开次数与时长（免费，v0.1.44）</title>
+<meta name="description" content="每次只是打开新闻或论坛 App 看一眼，一天下来几十次，信息流永远刷不完。用涟漪安卓 v0.1.44（及 iPhone v0.1.5）限制每日打开次数、多款资讯 App 共用每日总时长、Chrome 拦截新闻域名与夜间时段，免费无广告免注册。">
 <link rel="canonical" href="https://ripple-focus-app.github.io/news-feed-apps-zh/">
 <link rel="alternate" hreflang="en" href="https://ripple-focus-app.github.io/news-feed-apps/">
 <link rel="alternate" type="application/atom+xml" title="Ripple guides" href="https://ripple-focus-app.github.io/feed.xml">
-<style>body{font:17px/1.8 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:26px}h2{font-size:20px;margin-top:28px}</style></head><body>
-<h1>新闻和论坛 App 一天刷几十遍</h1>
-<p>先说明，我是涟漪的开发者，涟漪是免费的安卓和 iPhone 手机限制 App，没有广告，不用注册。新闻和论坛 App 很少一次占掉很长时间，都是烧水时看一分钟，两封邮件中间看两分钟，信息流里永远还有下一条。到了晚上，可能已经为它们解锁了四十次手机。</p>
-<h2>先数一数打开了几次</h2>
-<p>打开用量页，看最近 7 天每个资讯 App 的情况。分钟数不多但打开次数很多，说明是习惯性去看，限制打开次数比限制时长更合适。两个都多，就两个一起设。</p>
-<h2>安卓版怎么设（v0.1.31）</h2>
+<style>body{font:17px/1.8 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:26px}h2{font-size:20px;margin-top:28px}h3{font-size:17px;margin-top:20px}table{border-collapse:collapse;width:100%;margin:16px 0;font-size:15px}th,td{border:1px solid #d1d5db;padding:8px 10px;text-align:left;vertical-align:top}th{background:#f3f4f6}.box{background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:14px 16px;margin:16px 0}</style>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "新闻和论坛 App 一天刷几十遍：安卓限制资讯 App 打开次数与时长（免费，v0.1.44）",
+      "description": "每次只是打开新闻或论坛 App 看一眼，一天下来几十次，信息流永远刷不完。用涟漪安卓 v0.1.44（及 iPhone v0.1.5）限制每日打开次数、多款资讯 App 共用每日总时长、Chrome 拦截新闻域名与夜间时段，免费无广告免注册。",
+      "inLanguage": "zh-CN",
+      "url": "https://ripple-focus-app.github.io/news-feed-apps-zh/",
+      "mainEntityOfPage": "https://ripple-focus-app.github.io/news-feed-apps-zh/",
+      "author": {"@type": "Person", "name": "涟漪开发者"},
+      "datePublished": "2026-11-28",
+      "dateModified": "2026-12-26",
+      "about": {"@id": "https://ripplefocus.github.io/#ripple-software"}
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://ripplefocus.github.io/#ripple-software",
+      "name": "涟漪 (Ripple)",
+      "softwareVersion": "0.1.44",
+      "applicationCategory": "LifestyleApplication",
+      "operatingSystem": "Android 8.0+, iOS 16.0+",
+      "url": "https://ripplefocus.github.io/?ref=guides",
+      "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest?ref=guides",
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "新闻和论坛 App 总是下意识点开，安卓上怎么限制最管用？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "先在涟漪安卓 v0.1.44 里看近 7 天本地用量与打开次数，给频繁刷新的资讯 App 设每日打开次数上限（比如每天 5 次）和打开前等待，再把所有新闻、论坛 App 放进同一个每日共用总时长。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "App 锁住后顺手用浏览器看同一个新闻或论坛网站怎么办？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "涟漪安卓 v0.1.44 支持在安卓 Chrome 里手动添加最多 100 个拦截域名，把常去的新闻站和论坛域名加进去，或者把浏览器也放进夜间时段。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "清理后台或者重启手机，今天刷资讯的用时会清零吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不会。涟漪安卓 v0.1.44 在进程被杀或手机重启后仍保留当天各应用已用时长，重启不会把计时归零。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "孩子半夜在床上刷论坛帖子，家长怎么当面设好规则？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "在孩子安卓手机上商量好睡前时段和每日资讯时长，保留电话和家庭聊天白名单，家长自己留着 8 到 12 位解锁码并开启严格模式（每天最多解锁 3 次，忘码需等 72 小时重置），安卓 11 及以上打开防卸载。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "iPhone 上能限制新闻和论坛 App 的打开次数吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "涟漪 iPhone 版 v0.1.5（需要 iOS 16 及以上）支持按时段屏蔽选中的 App、通过屏幕使用时间防卸载、防改时间和解锁码，暂不支持打开次数限制、每日时长和网址拦截。"
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+</head><body>
+<h1>新闻和论坛 App 一天刷几十遍怎么限制</h1>
+<p>先说明，我是涟漪的开发者。涟漪是免费的安卓和 iPhone 专注限制 App，没有广告，没有订阅收费，也不用注册账号。新闻和论坛 App 很少一次占掉很长时间，往往是烧水时看一分钟、两封邮件之间看两分钟，信息流里永远还有下一条。到了晚上，可能已经为它们解锁了三四十次手机。</p>
+
+<div class="box">
+<strong>简短方案：</strong>先在涟漪安卓 v0.1.44 的本地用量页看近 7 天打开次数和分钟数；给习惯性点开的资讯 App 设每日打开次数上限与打开前等待，把几款新闻和论坛 App 放进同一个每日共用总时长，把对应网页域名加进安卓 Chrome 拦截（最多 100 个），再锁住起床后一小时和夜间睡前时段。
+</div>
+
+<h2>先数一数近 7 天打开了几次</h2>
+<p>打开涟漪的本地用量页，看最近 7 天每个资讯和论坛 App 的用时、打开次数和限额建议。分钟数不多但打开次数很高，说明问题在频繁点开，设每日打开次数加上打开前等待比单纯设分钟数更直接。如果次数和时长都高，就两个一起设。</p>
+
+<h2>常见刷资讯习惯与涟漪安卓 v0.1.44 处理方式</h2>
+<table>
+<thead><tr><th>常见情况或绕过动作</th><th>涟漪安卓 v0.1.44 的处理</th></tr></thead>
+<tbody>
+<tr><td>一个新闻 App 一天顺手点开三四十次</td><td>设每日打开次数上限（例如每天 5 次）并开启打开前等待，打断顺手点开的惯性。</td></tr>
+<tr><td>新闻 App 到点后换去刷论坛或社区 App</td><td>把多款新闻、论坛 App 放进同一个每日共用总时长；各应用也可以按星期分设时长或给特殊日子单独设。</td></tr>
+<tr><td>刚起床或关灯后躺床上一直翻评论区</td><td>设置夜间时段（例如 23:00 到次日 07:00）和起床后第一小时时段；白天工作或学习时也能手动开一次专注模式。</td></tr>
+<tr><td>App 被锁后改去浏览器看同一个新闻站或论坛</td><td>在安卓 Chrome 网址拦截里手动添加最多 100 个域名，或把浏览器放进夜间屏蔽时段。</td></tr>
+<tr><td>在微信或 QQ 里点进文章、信息流和频道</td><td>单独限制微信视频号、朋友圈、小程序、QQ 频道以及短视频信息流（如 Reels、Shorts），聊天、通话和扫码付款照常用。</td></tr>
+<tr><td>清理后台或重启手机让当天用时归零</td><td>v0.1.44 在进程被杀或手机重启后仍保留当天各应用已用时长，重启不会清零。</td></tr>
+<tr><td>用分屏半窗、悬浮小窗或外接屏接着刷</td><td>分屏、悬浮小窗、外接双屏与自绘悬浮层都会弹出遮罩并暂停音频，无障碍服务重连后立即补扫。</td></tr>
+<tr><td>一时冲动想临时放松规则或进系统设置关权限</td><td>「等一会儿」支持 15 分钟到 12 小时（含 4、8、12 小时档位）；严格模式只认 8 到 12 位解锁码（每天最多解锁 3 次，忘码需等 72 小时重置）。限额生效时默认拦截系统「设置」（保留涟漪权限引导、高级保护和无障碍恢复临时放行），安卓 11 及以上防卸载会拦截卸载页和「重置应用偏好设置」确认框，回调系统时间也不会恢复时长。</td></tr>
+</tbody>
+</table>
+
+<h2>成年人自己用：工作日和睡前怎么配</h2>
+<p>比较容易坚持的起步设置是：每款新闻 App 每天 5 次打开上限，所有新闻和论坛 App 共用每天 25 分钟（周末可以单独放宽一点），起床后第一小时和 23:00 之后完全打不开。电话、短信、地图、日历和工作聊天留在规则之外。如果晚上容易因为刷评论睡不着，涟漪内置了本地助眠音和慢呼吸引导（3、5、10、15、30 分钟自动停）。</p>
+
+<h2>家长给孩子设：管住半夜在床上刷论坛</h2>
+<p>论坛帖子和评论区很容易在关灯后一直往下翻。在孩子自己的安卓手机上，当面商量好睡前开始时间和每天的资讯时长，把电话、短信和家庭聊天留在白名单里。8 到 12 位解锁码由家长保管，打开严格模式，安卓 11 及以上打开防卸载。涟漪没有账号也没有远程控制，后续调整规则要当面在孩子手机上改。</p>
+
+<h2>iPhone 版现状（v0.1.5）</h2>
+<p>涟漪 iPhone 版目前是 v0.1.5，需要 iOS 16 及以上。它支持按时段屏蔽选中的 App、通过屏幕使用时间防卸载、防改时间和解锁码。没有打开次数限制、每日时长、网址拦截和应用内开关，所以在 iPhone 上主要靠早晨和夜间两个时段来管。</p>
+
+<h2>诚实说明：涟漪做不到的地方</h2>
 <ul>
-<li>限制每个 App 每天能打开几次，比如新闻 App 一天 5 次。</li>
-<li>给每个 App 设每天的时长，可以按星期分开设。</li>
-<li>几个资讯 App 共用一个每日总时长，从新闻 App 换到论坛 App 照样算时间。</li>
-<li>加一个打不开的时段，比如起床后第一个小时，或者 23:00 到第二天 07:00。</li>
-<li>放松规则默认要等 15 分钟，也可以选 30 分钟、1 小时、2 小时，或者输解锁码。严格模式下只能用解锁码，每天最多成功解锁 3 次。</li>
-<li>把手机时间往回调，时长也不会回来。安卓 11 及以上可以打开防卸载。</li>
-<li>如果常看的文章是在微信里打开的，涟漪安卓版可以单独限制视频号和小程序，微信聊天照常能用。</li>
+<li>没有远程管理、账号和跨设备同步，也不支持电脑端。</li>
+<li>网址拦截仅限安卓 Chrome 手动添加最多 100 个域名，没有关键词过滤、成人内容过滤，也不覆盖所有第三方浏览器。</li>
+<li>不管应用内购买、打赏或订阅付费。</li>
+<li>防不了安全模式、恢复出厂设置或连接电脑走 ADB。它能让一时冲动很难绕过，但挡不住铁了心的技术绕过。</li>
+<li>目前通过官网和 GitHub Releases 下载安装，暂未上架 Google Play 或 F-Droid。</li>
 </ul>
-<h2>孩子半夜躺床上刷帖</h2>
-<p>论坛帖子和评论区很容易关灯以后还一直往下翻。在孩子自己的安卓手机上，和孩子商量好从睡觉时间开始的夜间时段，再给论坛 App 设每天时长，解锁码家长留着。聊天 App 和电话可以不放进规则。涟漪没有远程管理，改规则要在孩子手机上改。</p>
-<h2>iPhone</h2>
-<p>涟漪 iPhone 版是 v0.1.5，需要 iOS 16 及以上，能按时段屏蔽选中的 App，通过屏幕使用时间禁止删除 App，防改时间，用解锁码。没有打开次数限制和每日时长，所以在 iPhone 上靠早上和夜里两个时段。</p>
-<h2>做不到的</h2>
-<p>同一个新闻网站在浏览器里打开，安卓版可以把它加进「限制网址」，或者把浏览器也限制上，iPhone 版没有限制网址。它只管装了它的这台手机。它还没有上架应用商店，要从官网下载安装。</p>
+
+<h2>常见问题</h2>
+<h3>新闻和论坛 App 总是下意识点开，安卓上怎么限制最管用？</h3>
+<p>先在涟漪安卓 v0.1.44 里看近 7 天打开次数，给频繁点开的 App 设每日打开次数上限和打开前等待，再把同类资讯 App 合并到一个每日共用总时长。</p>
+
+<h3>App 锁住后顺手用浏览器看同一个新闻或论坛网站怎么办？</h3>
+<p>把常去的新闻站和论坛域名加进涟漪安卓 Chrome 网址拦截（最多 100 个），或者把浏览器放进夜间屏蔽时段。</p>
+
+<h3>清理后台或者重启手机，今天刷资讯的用时会清零吗？</h3>
+<p>不会。涟漪安卓 v0.1.44 在进程被杀或手机重启后仍保留当天各应用已用时长。</p>
+
+<h3>孩子半夜在床上刷论坛帖子，家长怎么当面设好规则？</h3>
+<p>在孩子安卓手机上当面设好睡前时段和每日时长，家长留着 8 到 12 位解锁码并开严格模式（每天最多解锁 3 次，忘码需等 72 小时重置），安卓 11 及以上打开防卸载。</p>
+
+<h3>iPhone 上能限制新闻和论坛 App 的打开次数吗？</h3>
+<p>涟漪 iPhone 版 v0.1.5 只支持按时段屏蔽选中的 App、通过屏幕使用时间防卸载、防改时间和解锁码，暂不支持打开次数和每日时长。</p>
+
 <h2>链接</h2>
 <ul>
-<li><a href="https://ripplefocus.github.io/">涟漪官网</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk">安卓最新版 APK</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest">GitHub 最新发布</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa">iPhone v0.1.5（.ipa）</a></li>
+<li><a href="https://ripplefocus.github.io/?ref=guides">涟漪官网</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk?ref=guides">安卓最新版 APK（v0.1.44）</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest?ref=guides">GitHub 最新发布</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa?ref=guides">iPhone v0.1.5（.ipa）</a></li>
+<li><a href="../app-blocker-cant-be-uninstalled-zh/">防卸载的安卓专注限制 App</a></li>
 <li><a href="../news-feed-apps/" lang="en">English</a></li>
 </ul>
 <p><a href="../">更多涟漪指南</a></p>
