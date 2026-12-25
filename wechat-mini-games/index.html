@@ -1,29 +1,142 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Limiting WeChat Mini Programs and mini games on Android without blocking WeChat chats, for kids and adults, plus the iPhone option</title>
-<meta name="description" content="Mini games and Mini Programs live inside WeChat, so blocking the whole app also cuts off chats and payments. Ripple for Android can limit only WeChat Mini Programs, block them right away or after a few minutes, and keep chats, Moments and Pay working. Setup for a child and for yourself, and what iPhone v0.1.5 can do.">
+<title>How to block WeChat mini games and Mini Programs on Android without blocking WeChat chats (free, v0.1.44)</title>
+<meta name="description" content="Block or limit WeChat mini games and Mini Programs on Android without blocking WeChat chats, Moments or Pay. Free, ad-free, no account or subscription. Setup for adults and parents in Ripple Android v0.1.44, plus iPhone v0.1.5 limits.">
 <link rel="canonical" href="https://ripple-focus-app.github.io/wechat-mini-games/">
 <link rel="alternate" hreflang="zh-CN" href="https://ripple-focus-app.github.io/wechat-mini-games-zh/">
 <link rel="alternate" type="application/atom+xml" title="Ripple guides" href="https://ripple-focus-app.github.io/feed.xml">
-<style>body{font:17px/1.6 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:28px}h2{font-size:21px;margin-top:28px}</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Limiting WeChat Mini Programs and mini games on Android without blocking WeChat chats, for kids and adults, pl", "description": "Mini games and Mini Programs live inside WeChat, so blocking the whole app also cuts off chats and payments. Ripple for Android can limit only WeChat Mini Programs, block them right away or after a few minutes, and keep chats, Moments and Pay working. Setup for a child and for yourself, and what iPhone v0.1.5 can do.", "inLanguage": "en", "url": "https://ripple-focus-app.github.io/wechat-mini-games/", "mainEntityOfPage": "https://ripple-focus-app.github.io/wechat-mini-games/", "author": {"@type": "Person", "name": "Ripple developer"}, "datePublished": "", "dateModified": "", "about": {"@type": "SoftwareApplication", "name": "Ripple", "applicationCategory": "LifestyleApplication", "operatingSystem": "Android, iOS 16.0+", "url": "https://ripplefocus.github.io/", "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}</script>
+<style>body{font:17px/1.6 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:28px}h2{font-size:21px;margin-top:28px}h3{font-size:18px;margin-top:20px}table{border-collapse:collapse;width:100%;margin:16px 0;font-size:15px}th,td{border:1px solid #d1d5db;padding:8px 10px;text-align:left;vertical-align:top}th{background:#f3f4f6}.box{background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:14px 16px;margin:16px 0}</style>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "How to block WeChat mini games and Mini Programs on Android without blocking WeChat chats (free, v0.1.44)",
+      "description": "Block or limit WeChat mini games and Mini Programs on Android without blocking WeChat chats, Moments or Pay. Free, ad-free, no account or subscription. Setup for adults and parents in Ripple Android v0.1.44, plus iPhone v0.1.5 limits.",
+      "inLanguage": "en",
+      "url": "https://ripple-focus-app.github.io/wechat-mini-games/",
+      "mainEntityOfPage": "https://ripple-focus-app.github.io/wechat-mini-games/",
+      "author": {"@type": "Person", "name": "Ripple developer"},
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-12-25",
+      "about": {"@id": "https://ripplefocus.github.io/#ripple-software"}
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://ripplefocus.github.io/#ripple-software",
+      "name": "Ripple",
+      "softwareVersion": "0.1.44",
+      "applicationCategory": "LifestyleApplication",
+      "operatingSystem": "Android 8.0+, iOS 16.0+",
+      "url": "https://ripplefocus.github.io/?ref=guides",
+      "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest?ref=guides",
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I block WeChat mini games without blocking WeChat chats and Pay?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes on Android. In Ripple Android v0.1.44 (Android 8.0+), turn on WeChat · Mini Programs under in-app limits. You can block Mini Programs right away or set a short daily allowance. When time runs out, Ripple returns you to the main WeChat screen while chats, Moments and WeChat Pay keep working."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does restarting the phone or killing Ripple reset today's mini game timer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Ripple Android v0.1.44 preserves today's per-app usage across process kills and device restarts, so rebooting the phone does not reset today's timer back to 0 minutes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a child or an adult bypass the Mini Program block in split screen or a floating window?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ripple Android v0.1.44 covers split screen, floating windows, external displays and app overlays, pauses audio when blocking, and runs an immediate re-scan when accessibility reconnects."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I stop myself or a child from turning off the WeChat mini game limit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tightening a rule applies right away, while loosening requires Wait a while (15 minutes default; 15m, 30m, 1h, 2h, 4h, 8h or 12h selectable in v0.1.44) or an unlock code (code-only mode 8 to 12 characters; strict mode caps unlocks at 3 per day with a 72-hour reset if forgotten). On Android 11+, Anti-Uninstall intercepts uninstall screens and Reset app preferences confirmation dialogs, and system Settings is blocked by default."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Ripple for iPhone block WeChat Mini Programs separately?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Ripple for iPhone (v0.1.5, iOS 16+) only blocks whole apps during scheduled time windows, along with Screen Time delete prevention, clock-change resistance and an unlock code. Blocking WeChat in a time window on iPhone blocks chats as well."
+          }
+        }
+      ]
+    }
+  ]
+}</script>
 </head><body>
-<h1>Limiting WeChat mini games without blocking WeChat</h1>
-<p>I am the developer of Ripple, a free app blocker with no ads and no account, so keep that in mind. In China a lot of casual games run as Mini Programs inside WeChat. A child borrows a parent's phone to message a classmate and ends up playing a mini game for an hour. Adults do the same on the bus or in bed. Blocking WeChat entirely is rarely an option, because school groups, work chats and payments all happen there.</p>
-<h2>What Ripple does here</h2>
-<p>Since Android v0.1.22, Ripple has a WeChat · Mini Programs item under in-app limits. It is off by default. When you turn it on you choose to block Mini Programs right away or allow a few minutes first. All Mini Programs and mini games share one allowance. When it runs out you go back to the main WeChat screen, and chats, Moments and WeChat Pay keep working. WeChat Channels and Moments have their own items in the same place if you want to limit them too. The current version is v0.1.29.</p>
-<p>This item is still new. I have not tested every mini game or Mini Program one by one, so after setting it up, open the few you use most and check that they get blocked.</p>
-<h2>For a child's phone</h2>
-<p>Turn on WeChat · Mini Programs with a short allowance or block it outright. Keep the unlock code yourself and turn on strict mode, so only the code can loosen the rule. On Android 11 and later Anti-Uninstall stops the app from being removed, and changing the clock does not add time. If the problem is mostly the evening, a time window can block game apps and other video apps after bedtime as well. There is no remote control, so you set it up on the child's phone.</p>
-<h2>For yourself</h2>
-<p>A few minutes a day is often enough to clear a daily reward without losing the evening. Loosening the rule means waiting first, 15 minutes by default, or 30 minutes, 1 hour or 2 hours if you pick a longer wait. You can also give the unlock code to a family member or friend. If you lose it, you can request removal and it unlocks after 72 hours.</p>
-<h2>iPhone</h2>
-<p>Ripple for iPhone is v0.1.5 and needs iOS 16 or later. It has no Mini Program limit. It can block whole apps during time windows you choose, prevent deleting apps through Screen Time, resist clock changes and use an unlock code. On iPhone, blocking WeChat in a time window blocks chats too, so pick the hours carefully.</p>
-<h2>What it cannot do</h2>
-<p>Ripple only works on the phone it is installed on. On Android it blocks only the website domains you add, and a future WeChat update may need changes to the Mini Program detection.</p>
+<h1>How to block WeChat mini games and Mini Programs on Android without blocking WeChat chats</h1>
+<p>I am the developer of Ripple, a free app blocker with no ads, no subscription and no account, so keep that in mind. Many casual games run as Mini Programs inside WeChat. A child borrows a phone to message a classmate and stays inside a mini game for an hour. Adults do the same on the commute or in bed. Blocking WeChat as a whole app rarely works because school groups, work messages and payments all live inside it.</p>
+
+<div class="box">
+<strong>Short answer:</strong> In Ripple for Android (v0.1.44, Android 8.0+), turn on <strong>WeChat · Mini Programs</strong> under in-app limits. You can block Mini Programs immediately or set one shared daily allowance for all Mini Programs and mini games. When the limit hits, Ripple returns you to the main WeChat screen while chats, Moments and WeChat Pay keep working. WeChat Channels and Moments have separate switches in the same section.
+</div>
+
+<h2>Common workarounds and how Ripple (Android v0.1.44) handles them</h2>
+<table>
+<thead><tr><th>Common workaround</th><th>Ripple Android v0.1.44 behavior</th></tr></thead>
+<tbody>
+<tr><td>Playing mini games inside WeChat while keeping chats open</td><td>WeChat · Mini Programs (off by default) blocks Mini Programs outright or after a shared daily allowance, returning to the main WeChat screen so chats and Pay stay usable.</td></tr>
+<tr><td>Switching from mini games to WeChat Channels, Reels, Shorts or browser games</td><td>WeChat Channels and Moments have separate in-app switches, Reels and Shorts feeds can be blocked in-app, and Android Chrome supports blocking up to 100 website domains you add.</td></tr>
+<tr><td>Killing Ripple or restarting the phone to clear today's timer</td><td>In v0.1.44, today's per-app usage is preserved across process kills and device restarts, so rebooting does not clear today's timer back to 0 minutes.</td></tr>
+<tr><td>Loosening the limit on impulse</td><td>Tightening a rule takes effect immediately. Loosening requires Wait a while (15 minutes default; 15m, 30m, 1h, 2h, 4h, 8h or 12h selectable in v0.1.44) or an unlock code (code-only mode 8 to 12 characters; strict mode allows at most 3 unlocks per day, with a 72-hour reset if forgotten).</td></tr>
+<tr><td>Opening WeChat in split screen, a floating window or an external display</td><td>Ripple covers split screen, floating windows, external displays and app overlays, pauses audio when blocking, and runs an immediate re-scan when accessibility reconnects.</td></tr>
+<tr><td>Uninstalling Ripple, opening Settings or changing the system clock</td><td>Anti-Uninstall (Android 11+) intercepts uninstall screens and "Reset app preferences" confirmation dialogs. System Settings is blocked by default during active limits, schedules, Complete Lock and rest windows (keeping temporary pass-through for permission setup, advanced protection and accessibility recovery). Clock changes do not add extra time.</td></tr>
+</tbody>
+</table>
+
+<h2>For a child's Android phone</h2>
+<p>Ripple has no remote management and no cloud account, so you set it up directly on the child's phone. Turn on <strong>WeChat · Mini Programs</strong> with a short daily allowance or block it outright. Set an 8 to 12 character unlock code that only you know and enable strict mode so loosening requires the code (at most 3 unlocks per day). Turn on Anti-Uninstall on Android 11+ and keep bedtime schedules for standalone game and video apps as well.</p>
+
+<h2>For your own Android phone</h2>
+<p>If you only want a few minutes a day for daily check-ins without losing the evening, set a short allowance under WeChat · Mini Programs. Pick a longer Wait a while duration (up to 12 hours in v0.1.44) so you cannot drop the rule on impulse, or hand the unlock code to a family member or friend. If the code is lost, you can request removal and wait 72 hours.</p>
+
+<h2>iPhone (v0.1.5)</h2>
+<p>Ripple for iPhone is v0.1.5 and requires iOS 16 or later. It has no separate Mini Program limit. It can block whole apps during scheduled time windows, prevent deleting apps through Screen Time, resist clock changes and use an unlock code. On iPhone, blocking WeChat in a time window blocks chats too, so choose the hours carefully.</p>
+
+<h2>What Ripple cannot do</h2>
+<ul>
+<li>Ripple only runs on the device where it is installed, with no remote control, no account and no cross-device sync.</li>
+<li>No ordinary Android app can stop Android Safe Mode, a factory reset or USB debugging (ADB) removal.</li>
+<li>Web blocking on Android only blocks the specific website domains you add in Chrome (up to 100 domains), with no keyword filtering or adult content filter.</li>
+<li>A future WeChat update may change how Mini Programs appear on screen and require an update to detection.</li>
+</ul>
+
+<h2>Frequently asked questions</h2>
+<h3>Can I block WeChat mini games without blocking WeChat chats and Pay?</h3>
+<p>Yes on Android. Turn on WeChat · Mini Programs under in-app limits in Ripple Android v0.1.44. All Mini Programs and mini games share one allowance, and when time runs out Ripple returns to the main WeChat screen while chats, Moments and Pay keep working.</p>
+
+<h3>Does restarting the phone or killing Ripple reset today's mini game timer?</h3>
+<p>No. Ripple Android v0.1.44 keeps today's per-app usage across process kills and device restarts.</p>
+
+<h3>Can a child or an adult bypass the Mini Program block in split screen or a floating window?</h3>
+<p>Ripple Android v0.1.44 masks split screen, floating windows, external displays and app overlays, pauses audio, and re-scans immediately when accessibility reconnects.</p>
+
+<h3>How can I stop myself or a child from turning off the WeChat mini game limit?</h3>
+<p>Use Wait a while (15 minutes to 12 hours) or an 8 to 12 character unlock code with strict mode (at most 3 unlocks per day, 72-hour reset if forgotten), plus Anti-Uninstall on Android 11+.</p>
+
+<h3>Does Ripple for iPhone block WeChat Mini Programs separately?</h3>
+<p>No. Ripple for iPhone v0.1.5 only blocks whole apps during scheduled time windows, plus Screen Time delete prevention, clock-change resistance and an unlock code.</p>
+
 <h2>Links</h2>
 <ul>
-<li><a href="https://ripplefocus.github.io/">Ripple website</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk">Latest Android APK</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest">Latest GitHub release</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa">iPhone v0.1.5 (.ipa)</a></li>
+<li><a href="https://ripplefocus.github.io/?ref=guides">Ripple website</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk?ref=guides">Latest Android APK (v0.1.44)</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest?ref=guides">Latest GitHub release</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa?ref=guides">iPhone v0.1.5 (.ipa)</a></li>
 <li><a href="../wechat-mini-games-zh/" lang="zh-CN">中文</a></li>
 </ul>
 <p><a href="../">More Ripple guides</a></p>

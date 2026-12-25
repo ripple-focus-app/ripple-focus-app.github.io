@@ -1,29 +1,142 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>微信小游戏、小程序一玩就停不下来：只限制小程序，聊天和支付照常用（孩子和大人，附 iPhone 做法）</title>
-<meta name="description" content="小游戏和小程序都在微信里面，整个微信禁掉连聊天和支付也用不了。涟漪安卓版可以只限制微信小程序，直接拦或先给几分钟，聊天、朋友圈和支付照常用。孩子手机和自己手机怎么设，iPhone v0.1.5 能做什么。">
+<title>怎么限制微信小游戏和小程序、不禁微信聊天和支付（安卓免费，v0.1.44）</title>
+<meta name="description" content="只限制微信小游戏和小程序，不影响微信聊天、朋友圈和支付。涟漪安卓 v0.1.44 免费无广告无账号，支持直接拦或每日额度、重启不清零、15分钟到12小时等待与防卸载，附孩子与大人设置及 iPhone v0.1.5 说明。">
 <link rel="canonical" href="https://ripple-focus-app.github.io/wechat-mini-games-zh/">
 <link rel="alternate" hreflang="en" href="https://ripple-focus-app.github.io/wechat-mini-games/">
 <link rel="alternate" type="application/atom+xml" title="Ripple guides" href="https://ripple-focus-app.github.io/feed.xml">
-<style>body{font:17px/1.8 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:26px}h2{font-size:20px;margin-top:28px}</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "微信小游戏、小程序一玩就停不下来：只限制小程序，聊天和支付照常用（孩子和大人，附 iPhone 做法）", "description": "小游戏和小程序都在微信里面，整个微信禁掉连聊天和支付也用不了。涟漪安卓版可以只限制微信小程序，直接拦或先给几分钟，聊天、朋友圈和支付照常用。孩子手机和自己手机怎么设，iPhone v0.1.5 能做什么。", "inLanguage": "zh-CN", "url": "https://ripple-focus-app.github.io/wechat-mini-games-zh/", "mainEntityOfPage": "https://ripple-focus-app.github.io/wechat-mini-games-zh/", "author": {"@type": "Person", "name": "Ripple developer"}, "datePublished": "", "dateModified": "", "about": {"@type": "SoftwareApplication", "name": "涟漪 Ripple", "applicationCategory": "LifestyleApplication", "operatingSystem": "Android, iOS 16.0+", "url": "https://ripplefocus.github.io/", "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}</script>
+<style>body{font:17px/1.8 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:26px}h2{font-size:20px;margin-top:28px}h3{font-size:17px;margin-top:20px}table{border-collapse:collapse;width:100%;margin:16px 0;font-size:15px}th,td{border:1px solid #d1d5db;padding:8px 10px;text-align:left;vertical-align:top}th{background:#f3f4f6}.box{background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:14px 16px;margin:16px 0}</style>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "怎么限制微信小游戏和小程序、不禁微信聊天和支付（安卓免费，v0.1.44）",
+      "description": "只限制微信小游戏和小程序，不影响微信聊天、朋友圈和支付。涟漪安卓 v0.1.44 免费无广告无账号，支持直接拦或每日额度、重启不清零、15分钟到12小时等待与防卸载，附孩子与大人设置及 iPhone v0.1.5 说明。",
+      "inLanguage": "zh-CN",
+      "url": "https://ripple-focus-app.github.io/wechat-mini-games-zh/",
+      "mainEntityOfPage": "https://ripple-focus-app.github.io/wechat-mini-games-zh/",
+      "author": {"@type": "Person", "name": "Ripple developer"},
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-12-25",
+      "about": {"@id": "https://ripplefocus.github.io/#ripple-software"}
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://ripplefocus.github.io/#ripple-software",
+      "name": "涟漪 Ripple",
+      "softwareVersion": "0.1.44",
+      "applicationCategory": "LifestyleApplication",
+      "operatingSystem": "Android 8.0+, iOS 16.0+",
+      "url": "https://ripplefocus.github.io/?ref=guides",
+      "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest?ref=guides",
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "能不能只限制微信小游戏，不拦微信聊天和付款？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "安卓版可以。在涟漪安卓 v0.1.44（安卓 8.0 及以上）的「应用内限制」里打开「微信 · 小程序」，可选直接拦截或每天共用一份额度。到点后退回微信主界面，聊天、朋友圈和支付照常用。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "把手机重启或强杀涟漪，当天微信小游戏的计时会清零吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不会。涟漪安卓 v0.1.44 修复了进程被杀或重启后当天各 App 用时清零的问题，重启不会把当天的用时归零。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "把微信拖成分屏或悬浮小窗，能绕开小程序拦截吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "涟漪安卓 v0.1.44 会对分屏半窗、悬浮小窗、外接双屏和应用悬浮层加遮罩并暂停音频，无障碍重连后会立刻补扫。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "怎么防止自己或孩子顺手关掉小程序限制？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "改严规则立刻生效，放松规则需要「等一会儿」（默认 15 分钟，v0.1.44 支持 15 分钟、30 分钟、1 小时、2 小时、4 小时、8 小时、12 小时）或 8 到 12 位解锁码（严格模式每天最多成功解锁 3 次，忘了可申请 72 小时后解除）。安卓 11 及以上开启防卸载后会拦截卸载页和「重置应用偏好设置」确认框，默认也会拦截系统「设置」。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "涟漪 iPhone 版能单独限制微信小程序吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不能。涟漪 iPhone 版（v0.1.5，需要 iOS 16 及以上）目前只支持按时段屏蔽整个 App、通过屏幕使用时间防删除、防改时间和解锁码，时段内屏蔽微信会连聊天一起屏蔽。"
+          }
+        }
+      ]
+    }
+  ]
+}</script>
 </head><body>
-<h1>只限制微信小游戏，不禁微信</h1>
-<p>先说明，我是涟漪的开发者，涟漪是免费的手机限制 App，没有广告，不用注册。很多小游戏都是微信里的小程序。孩子借家长手机说要给同学发个消息，结果在小游戏里玩了一个小时。大人在公交上、躺在床上也一样。微信又不能整个禁掉，班级群、工作群和付款都在里面。</p>
-<h2>涟漪能做什么</h2>
-<p>安卓 v0.1.22 起，「应用内限制」里有「微信 · 小程序」，默认关。打开后可以选直接拦，也可以先给几分钟再拦。所有小程序和小游戏合用一份额度，到点后退回微信主页面，聊天、朋友圈和支付照常用。视频号和朋友圈也在同一个地方，可以分别设置。现在的最新版是 v0.1.29。</p>
-<p>这个功能还比较新，小游戏和各类小程序我没有逐个测过。装好后建议把常用的几个打开试一下，看有没有拦住。</p>
-<h2>孩子的手机</h2>
-<p>打开「微信 · 小程序」，额度给少一点，或者直接拦。解锁码家长自己留着，打开严格模式，只有解锁码能放松规则。安卓 11 及以上可以开防卸载，改系统时间也不会多出时间。如果主要是晚上的问题，可以再建一个睡觉时段，把游戏和视频 App 一起放进去。涟漪没有远程管理，要在孩子的手机上设置。</p>
-<h2>自己的手机</h2>
-<p>每天留几分钟，一般够领完每日奖励，又不会搭进去一整晚。想放松规则要先等一会儿，默认 15 分钟，也可以选 30 分钟、1 小时、2 小时。也可以把解锁码交给家人或朋友保管，忘了可以申请，72 小时后解除。</p>
-<h2>iPhone</h2>
-<p>涟漪 iPhone 版是 v0.1.5，需要 iOS 16 及以上。它没有小程序限制，只能在设定的时段屏蔽整个 App，能通过屏幕使用时间禁止删除 App，防改时间，用解锁码。iPhone 上在时段里屏蔽微信，聊天也会一起被屏蔽，时段要选好。</p>
-<h2>做不到的</h2>
-<p>涟漪只管装了它的这台手机。网页这边，安卓版只拦你加进「限制网址」的网站，不按关键词过滤，iPhone 版没有这个功能。微信以后改版，小程序的识别可能要跟着调整。</p>
+<h1>只限制微信小游戏和小程序，不禁微信聊天和支付</h1>
+<p>先说明，我是涟漪的开发者。涟漪是免费的手机限制 App，没有广告、没有订阅，也不用注册账号。很多小游戏都跑在微信小程序里。孩子借手机说要给同学发消息，结果在小游戏里玩了一个小时；大人在通勤路上或睡前也容易停不下来。整个微信又不能禁掉，班级群、工作群和付款都在里面。</p>
+
+<div class="box">
+<strong>一句话做法：</strong>在涟漪安卓 v0.1.44（安卓 8.0 及以上）的「应用内限制」里打开<strong>「微信 · 小程序」</strong>，可以选直接拦，也可以给所有小程序和小游戏设一份每日共用额度。到点后退回微信主界面，聊天、朋友圈和微信支付照常用。视频号和朋友圈在同一个位置有单独开关。
+</div>
+
+<h2>常见绕过动作与涟漪安卓 v0.1.44 的处理</h2>
+<table>
+<thead><tr><th>常见绕过动作</th><th>涟漪安卓 v0.1.44 处理方式</th></tr></thead>
+<tbody>
+<tr><td>在微信里点开小游戏，又不能把整个微信禁掉</td><td>「微信 · 小程序」（默认关闭）支持直接拦截或每日共用额度，到点退回微信主界面，聊天、朋友圈和支付继续可用。</td></tr>
+<tr><td>关掉小游戏后转去刷视频号、Reels/Shorts 或网页小游戏</td><td>视频号与朋友圈可分别设限；Reels、Shorts 信息流支持应用内拦截；安卓 Chrome 支持添加最多 100 个网址域名拦截。</td></tr>
+<tr><td>强杀涟漪或重启手机把当天用时清零</td><td>v0.1.44 修复了进程被杀或重启后当天各 App 用时清零的问题，重启不会把当天计时清空。</td></tr>
+<tr><td>一时冲动想把限制调松或关掉</td><td>改严立刻生效。放松需要先「等一会儿」（默认 15 分钟，v0.1.44 新增 4 小时、8 小时、12 小时选项，共 15 分钟到 12 小时）或输入解锁码（仅解锁码模式 8 到 12 位；严格模式每天最多成功解锁 3 次，忘了可申请 72 小时后解除）。</td></tr>
+<tr><td>用分屏、悬浮小窗或外接屏打开微信</td><td>支持分屏半窗、悬浮小窗、外接双屏与应用悬浮层遮罩并暂停音频，无障碍服务重连后立即补扫。</td></tr>
+<tr><td>卸载涟漪、进系统「设置」乱改或改系统时间</td><td>安卓 11 及以上防卸载拦截卸载页与「重置应用偏好设置」确认框；受限、定时、完全锁定与休息期间默认拦截系统「设置」（保留权限引导、高级保护与无障碍恢复的临时放行）；改系统时间不会多出时长。</td></tr>
+</tbody>
+</table>
+
+<h2>给孩子手机设置（家长当面操作）</h2>
+<p>涟漪没有账号和远程管理，需要在孩子的安卓手机上当面设置。打开<strong>「微信 · 小程序」</strong>，设一个较短的每日额度或者直接拦截。设好 8 到 12 位解锁码由家长保管，打开严格模式（每天最多解锁 3 次）。安卓 11 及以上开启防卸载，再配好晚上的休息时段，把独立游戏和视频 App 一起管住。</p>
+
+<h2>给自己手机设置（大人自律）</h2>
+<p>如果只是想每天留几分钟领签到奖励、不想搭进去一整晚，可以给「微信 · 小程序」设一份短额度。把「等一会儿」拉长到 2 小时、4 小时、8 小时或 12 小时，能挡住大半夜一时兴起关规则的冲动；也可以把解锁码交给家人或朋友保管，忘了可以申请，72 小时后解除。</p>
+
+<h2>iPhone 版现状（v0.1.5）</h2>
+<p>涟漪 iPhone 版目前是 v0.1.5，需要 iOS 16 及以上。它没有单独的小程序限制，只支持按时段屏蔽整个 App、通过屏幕使用时间防删除、防改时间和解锁码。iPhone 上在时段里屏蔽微信，聊天也会一起被屏蔽，时段需要选好。</p>
+
+<h2>做不到的地方</h2>
+<ul>
+<li>涟漪只在装了它的这台手机本地运行，没有远程管理、没有账号，也没有跨设备同步。</li>
+<li>普通安卓应用管不了安全模式、恢复出厂设置和电脑 USB 调试（ADB）卸载。</li>
+<li>安卓网页拦截只在 Chrome 里拦截你手动加进去的域名（最多 100 个），不做关键词过滤，也没有成人内容过滤。</li>
+<li>微信以后如果大改界面，小程序的识别规则可能需要跟着更新。</li>
+</ul>
+
+<h2>常见问题</h2>
+<h3>能不能只限制微信小游戏，不拦微信聊天和付款？</h3>
+<p>安卓版可以。在涟漪安卓 v0.1.44 的「应用内限制」里打开「微信 · 小程序」，所有小程序和小游戏合用一份额度，到点后退回微信主界面，聊天、朋友圈和支付照常用。</p>
+
+<h3>把手机重启或强杀涟漪，当天微信小游戏的计时会清零吗？</h3>
+<p>不会。涟漪安卓 v0.1.44 会在进程被杀或设备重启后保留当天各 App 的用时。</p>
+
+<h3>把微信拖成分屏或悬浮小窗，能绕开小程序拦截吗？</h3>
+<p>涟漪安卓 v0.1.44 会对分屏半窗、悬浮小窗、外接双屏和应用悬浮层加遮罩并暂停音频，无障碍重连后会立刻补扫。</p>
+
+<h3>怎么防止自己或孩子顺手关掉小程序限制？</h3>
+<p>可以配合 15 分钟到 12 小时的「等一会儿」或 8 到 12 位解锁码与严格模式（每天最多解锁 3 次，忘了 72 小时后解除），安卓 11 及以上再开防卸载。</p>
+
+<h3>涟漪 iPhone 版能单独限制微信小程序吗？</h3>
+<p>不能。涟漪 iPhone 版 v0.1.5 只支持按时段屏蔽整个 App、防删除、防改时间和解锁码。</p>
+
 <h2>链接</h2>
 <ul>
-<li><a href="https://ripplefocus.github.io/">涟漪官网</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk">安卓最新版 APK</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest">GitHub 最新发布</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa">iPhone v0.1.5（.ipa）</a></li>
+<li><a href="https://ripplefocus.github.io/?ref=guides">涟漪官网</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk?ref=guides">安卓最新版 APK（v0.1.44）</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest?ref=guides">GitHub 最新发布</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa?ref=guides">iPhone v0.1.5（.ipa）</a></li>
 <li><a href="../wechat-mini-games/" lang="en">English</a></li>
 </ul>
 <p><a href="../">更多涟漪指南</a></p>
