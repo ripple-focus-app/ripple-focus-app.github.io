@@ -1,34 +1,132 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>看直播一看就是几个小时：安卓和 iPhone 怎么限制直播 App（自己用和孩子看游戏直播）</title>
-<meta name="description" content="直播没有最后一集，开着就容易一看几个小时。这篇讲怎么用涟漪安卓版给直播 App 设每天时长、每天打开次数和睡前截止时间，孩子爱看游戏直播怎么设，以及 iPhone 版 v0.1.5 能做什么。">
+<title>晚上刷直播停不下来怎么限制（安卓 v0.1.44，免费）</title>
+<meta name="description" content="直播没有最后一集，睡前一看容易熬到后半夜。介绍如何用免费、无广告、免登录的涟漪安卓 v0.1.44 给直播 App 设每日共用时长、打开次数与睡前时段，兼顾大人自律和家长当面给孩子设置，以及 iPhone v0.1.5 现状。">
 <link rel="canonical" href="https://ripple-focus-app.github.io/live-stream-apps-zh/">
 <link rel="alternate" hreflang="en" href="https://ripple-focus-app.github.io/live-stream-apps/">
-<link rel="alternate" type="application/atom+xml" title="Ripple guides" href="https://ripple-focus-app.github.io/feed.xml">
-<style>body{font:17px/1.8 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:26px}h2{font-size:20px;margin-top:28px}</style></head><body>
-<h1>看直播一看就是几个小时</h1>
-<p>先说明，我是涟漪的开发者，涟漪是免费的安卓和 iPhone 手机限制 App，没有广告，不用注册。直播没有最后一集，总还有下一局、下一轮抽奖、下一条弹幕，本来想看十分钟，回过神已经很晚。也有人一天点开好多次，就为了看看谁在播。</p>
-<h2>先看看自己的数据</h2>
-<p>打开用量页看最近 7 天，看两个数：直播 App 每天开了多久，每天打开了几次。时间太长就设每日时长；总忍不住点进去看谁在播，限制打开次数更管用。</p>
-<h2>安卓版怎么设（v0.1.31）</h2>
+<link rel="alternate" type="application/atom+xml" title="涟漪指南" href="https://ripple-focus-app.github.io/feed.xml">
+<style>body{font:17px/1.6 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:28px}h2{font-size:21px;margin-top:28px}h3{font-size:18px;margin-top:20px}table{border-collapse:collapse;width:100%;margin:16px 0;font-size:15px}th,td{border:1px solid #d1d5db;padding:8px 10px;text-align:left;vertical-align:top}th{background:#f3f4f6}.box{background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:14px 16px;margin:16px 0}</style>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "晚上刷直播停不下来怎么限制（安卓 v0.1.44，免费）",
+      "description": "直播没有最后一集，睡前一看容易熬到后半夜。介绍如何用免费、无广告、免登录的涟漪安卓 v0.1.44 给直播 App 设每日共用时长、打开次数与睡前时段，兼顾大人自律和家长当面给孩子设置，以及 iPhone v0.1.5 现状。",
+      "inLanguage": "zh-CN",
+      "url": "https://ripple-focus-app.github.io/live-stream-apps-zh/",
+      "mainEntityOfPage": "https://ripple-focus-app.github.io/live-stream-apps-zh/",
+      "author": {"@type": "Person", "name": "涟漪开发者"},
+      "datePublished": "2026-11-27",
+      "dateModified": "2026-12-25",
+      "about": {"@id": "https://ripplefocus.github.io/#ripple-software"}
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://ripplefocus.github.io/#ripple-software",
+      "name": "涟漪 (Ripple)",
+      "softwareVersion": "0.1.44",
+      "applicationCategory": "LifestyleApplication",
+      "operatingSystem": "Android 8.0+, iOS 16.0+",
+      "url": "https://ripplefocus.github.io/?ref=guides",
+      "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest?ref=guides",
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CNY"}
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "晚上看直播总是停不下来，安卓手机上怎么限制更管用？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "在涟漪安卓 v0.1.44（安卓 8.0 及以上）里，可以把几个直播 App 放进同一个每日共用总时长，再配一个睡前时段（例如 23:30 到次日 07:00）。同时把放宽规则的「等一会儿」设在 15 分钟到 12 小时（含 4、8、12 小时档位），或开启严格模式 8 到 12 位解锁码，避免困了顺手放行。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "如果一个直播 App 到点后换另一个，或者改去浏览器看直播怎么办？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "把常用的几个直播 App 设成一个每日共用总时长，换 App 看会继续累计时间。网页版直播可以在涟漪安卓 v0.1.44 里通过安卓 Chrome 域名拦截功能，把常用直播域名加入限制（最多 100 个域名，含子域名）。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "把涟漪进程杀掉或者重启手机，今天看直播的用时会清零吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不会。安卓 v0.1.44 修复了进程被杀或重启后当天用时清零的问题，改系统时间也不会把时长或时段改回来。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "涟漪能帮家长拦住孩子在直播里打赏或充值吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不能。涟漪只管 App 使用时长和打开限制，不管付款。打赏和充值需要在直播 App 里的青少年模式、应用商店或手机支付设置里单独关闭。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "iPhone 上能限制直播 App 吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "涟漪 iPhone 版当前是 v0.1.5（iOS 16.0 及以上），支持按固定时段屏蔽选中的 App、通过屏幕使用时间防卸载、防改时间和使用解锁码，适合设睡前时段。每日时长、共用总额度、打开次数和 Chrome 域名拦截仅安卓版支持。"
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+</head><body>
+<h1>晚上刷直播停不下来怎么限制（安卓 v0.1.44，免费）</h1>
+<p>先说明我是<a href="https://ripplefocus.github.io/?ref=guides">涟漪</a>的开发者，这是一个免费、无广告、免登录、本地离线的 App 拦截工具。直播没有最后一集，打完这局还有下一局，发完这轮福利还有下一轮，睡前想着看十分钟，一抬头常常已经过了两点。也有人白天反复点开直播 App 看谁开播了，时间被切得很碎。</p>
+
+<div class="box">
+<strong>一句话做法：</strong>在涟漪安卓 v0.1.44（安卓 8.0 及以上）里，把几个直播 App 放进同一个每日共用总时长，再加一个睡前时段（比如 23:30 到次日 07:00），并把常去的直播网站加进安卓 Chrome 域名拦截（最多 100 个域名）。配合 15 分钟到 12 小时的「等一会儿」或严格模式解锁码，夜里犯困时不容易一时冲动关掉限制。
+</div>
+
+<h2>看直播常见的绕过动作，涟漪安卓 v0.1.44 怎么处理</h2>
+<table>
+<thead><tr><th>常见绕过动作</th><th>涟漪安卓 v0.1.44 的处理方式</th></tr></thead>
+<tbody>
+<tr><td>一个直播 App 用完额度，换另一个平台继续看</td><td>支持把多个直播 App 合并为一个每日共用总时长，换 App 看照样累计。还可按星期区分工作日和周末额度，并用「特殊日子」适配节假日或调休。</td></tr>
+<tr><td>白天总忍不住点进去看主播开播没</td><td>支持限制每天最多打开几次，以及打开前等待 5 到 30 秒，减少顺手点开的冲动。</td></tr>
+<tr><td>改去手机 Chrome 看网页版直播，或刷短视频里的直播入口</td><td>支持在安卓 Chrome 里拦截最多 100 个域名（含子域名）；「应用内限制」支持单独拦截微信视频号、朋友圈、小程序以及 Reels / Shorts 信息流。</td></tr>
+<tr><td>夜里看上头，直接把规则改松或关掉</td><td>改严立刻生效；放宽需要走「等一会儿」（15 分钟到 12 小时，含 4、8、12 小时档位）或输入 8 到 12 位解锁码（支持仅解锁码模式；严格模式下每天最多成功解锁 3 次，忘记解锁码 72 小时后解除）。</td></tr>
+<tr><td>开分屏、悬浮小窗或画中画继续听声音、看画面</td><td>对分屏半窗、悬浮小窗、外接双屏和应用悬浮层弹出拦截遮罩并暂停音频；无障碍服务重连后立即补扫。</td></tr>
+<tr><td>清理后台进程、重启手机或手动改系统时间</td><td>v0.1.44 在进程被杀或重启手机后当天用时不清零；防改时间避免通过调时钟把额度改回来。</td></tr>
+<tr><td>进系统「设置」强行卸载涟漪或重置应用偏好设置</td><td>保护生效时默认拦截系统「设置」（保留权限引导、高级保护和无障碍恢复时的临时放行）；安卓 11 及以上开启防卸载后拦截卸载页和「重置应用偏好设置」确认框。</td></tr>
+</tbody>
+</table>
+
+<h2>大人自律怎么设（安卓 v0.1.44）</h2>
+<ol>
+<li><strong>先看近 7 天和 30 天用量：</strong>打开涟漪本地统计页，看每天看直播的总时长、打开次数和近 7 天限额建议。如果主要问题是看太久，先定每日共用总时长；如果主要问题是反复进 App 刷谁开播，加上打开次数和打开前等待。</li>
+<li><strong>每日共用时长配睡前时段：</strong>把所有常看的直播 App 放进同一个每日共用额度，周末想多看一点可以按星期分开设，再加一条 23:30 到次日 07:00 的夜里时段。</li>
+<li><strong>堵住浏览器后门：</strong>把常看的网页直播域名加入安卓 Chrome 域名拦截（最多 100 个域名，含子域名），防止 App 锁了以后顺手转去浏览器。</li>
+<li><strong>选合适的放宽门槛：</strong>默认「等一会儿」是 15 分钟，也可以调高到 4、8 或 12 小时。如果自己总会硬等过去，可以开启严格模式，把 8 到 12 位解锁码交给家人或朋友保管，并在安卓 11 及以上打开防卸载。</li>
+</ol>
+
+<h2>孩子爱看游戏直播怎么设（安卓）</h2>
+<p>在孩子自己的安卓手机上，和孩子当面商量好每天的共用时长，把写作业和睡前时段锁住，并把网页直播域名加入安卓 Chrome 拦截。开启严格模式和防卸载（安卓 11 及以上），解锁码由家长留着。涟漪不管付款，打赏和充值需要在直播 App 或手机支付设置里另外关掉。涟漪本地离线运行，没有远程管理，设规则和改规则要在孩子手机上当面操作。</p>
+
+<h2>iPhone 上能用哪些（v0.1.5）</h2>
+<p>涟漪 iPhone 版当前是 v0.1.5（iOS 16.0 及以上），支持按固定时段屏蔽选中的 App、通过屏幕使用时间防卸载、防改时间和使用解锁码，适合设夜里或写作业时段。每日时长、共用额度、打开次数和 Chrome 域名拦截目前仅安卓版有。</p>
+
+<h2>诚实说明：做不到的地方</h2>
 <ul>
-<li>给每个直播 App 设每天的时长，周末看得多可以周一到周日分开设。</li>
-<li>限制每个 App 每天能打开几次。</li>
-<li>几个直播 App 可以共用一个每日总时长，换个 App 看照样算时间。</li>
-<li>再加一个夜里的时段，比如 23:30 到第二天 07:00 打不开。</li>
-<li>放松规则默认要等 15 分钟，也可以选 30 分钟、1 小时、2 小时，或者输解锁码。严格模式下只能用解锁码，每天最多成功解锁 3 次。</li>
-<li>改手机时间不能把时长改回来。安卓 11 及以上可以打开防卸载。</li>
+<li><strong>不是绝对无法绕过：</strong>安卓安全模式、恢复出厂设置或 USB 调试（ADB）仍能卸载或停用普通用户安装的拦截工具。</li>
+<li><strong>只管装了涟漪的这台手机：</strong>管不到电视、电脑或游戏机上的直播；网页域名拦截目前针对安卓 Chrome，其他第三方浏览器管不到。</li>
+<li><strong>不管付款，也没有远程管理：</strong>不能拦截应用内打赏和充值，也没有账号同步或家长远程后台。</li>
+<li><strong>暂未上架应用商店：</strong>目前未上架 Google Play、App Store 或 F-Droid，需从官网或 GitHub Releases 直接下载安装。</li>
 </ul>
-<h2>孩子爱看游戏直播</h2>
-<p>在孩子自己的安卓手机上，和孩子商量一个每天的时长，睡觉时间和写作业时间把直播 App 锁上，解锁码家长留着。涟漪管不了付款，打赏和充值要在直播 App 里或手机支付设置里另外关。涟漪没有远程管理，改规则要在孩子手机上改。</p>
-<h2>iPhone</h2>
-<p>涟漪 iPhone 版是 v0.1.5，需要 iOS 16 及以上，能按时段屏蔽选中的 App，通过屏幕使用时间禁止删除 App，防改时间，用解锁码。没有每日时长和打开次数限制，所以在 iPhone 上主要靠夜里的时段。</p>
-<h2>做不到的</h2>
-<p>涟漪只管装了它的这台手机，在浏览器里看直播，安卓版要把网站加进「限制网址」才管得到，iPhone 版没有这个功能，电视上看直播管不到。它还没有上架应用商店，要从官网下载安装。</p>
+
 <h2>链接</h2>
 <ul>
-<li><a href="https://ripplefocus.github.io/">涟漪官网</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk">安卓最新版 APK</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest">GitHub 最新发布</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa">iPhone v0.1.5（.ipa）</a></li>
+<li><a href="https://ripplefocus.github.io/?ref=guides">涟漪官网</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk?ref=guides">安卓最新版 APK（v0.1.44）</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest?ref=guides">GitHub 最新发布</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa?ref=guides">iPhone v0.1.5（.ipa）</a></li>
 <li><a href="../live-stream-apps/" lang="en">English</a></li>
 </ul>
 <p><a href="../">更多涟漪指南</a></p>

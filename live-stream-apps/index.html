@@ -1,34 +1,132 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Watching live streams for hours every night: limiting live stream apps on Android and iPhone (for yourself and for a teenager watching game streams)</title>
-<meta name="description" content="A live stream has no last episode, so it is easy to keep it on for hours. How to give live stream apps a daily time, a cap on how many times they open, and a bedtime cutoff with Ripple on Android, a setup for a teenager who watches game streams, and what Ripple for iPhone v0.1.5 can do.">
+<title>How to limit live stream apps on Android (free app blocker, v0.1.44)</title>
+<meta name="description" content="Set daily time limits, shared caps across live stream apps, open count limits and bedtime cutoffs on Android without ads, accounts or subscriptions. Covers Ripple Android v0.1.44 and iPhone v0.1.5, for adults and parents.">
 <link rel="canonical" href="https://ripple-focus-app.github.io/live-stream-apps/">
 <link rel="alternate" hreflang="zh-CN" href="https://ripple-focus-app.github.io/live-stream-apps-zh/">
 <link rel="alternate" type="application/atom+xml" title="Ripple guides" href="https://ripple-focus-app.github.io/feed.xml">
-<style>body{font:17px/1.6 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:28px}h2{font-size:21px;margin-top:28px}</style></head><body>
-<h1>Watching live streams for hours every night</h1>
-<p>I make Ripple, a free app blocker for Android and iPhone with no ads and no account, so take this with that in mind. A live stream never reaches a last episode. There is always one more round, one more giveaway or one more chat message, so the stream stays on long after you meant to stop. Some people also check in many times a day to see who is live.</p>
-<h2>Look at the numbers first</h2>
-<p>Open the usage page and look at the last 7 days. Two things matter: how long the live stream apps were open each day, and how many times you opened them. If the time is the problem, set a daily time. If you keep checking who is live, an open count limit helps more.</p>
-<h2>On Android (v0.1.31)</h2>
+<style>body{font:17px/1.6 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:28px}h2{font-size:21px;margin-top:28px}h3{font-size:18px;margin-top:20px}table{border-collapse:collapse;width:100%;margin:16px 0;font-size:15px}th,td{border:1px solid #d1d5db;padding:8px 10px;text-align:left;vertical-align:top}th{background:#f3f4f6}.box{background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:14px 16px;margin:16px 0}</style>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "How to limit live stream apps on Android (free app blocker, v0.1.44)",
+      "description": "Set daily time limits, shared caps across live stream apps, open count limits and bedtime cutoffs on Android without ads, accounts or subscriptions. Covers Ripple Android v0.1.44 and iPhone v0.1.5, for adults and parents.",
+      "inLanguage": "en",
+      "url": "https://ripple-focus-app.github.io/live-stream-apps/",
+      "mainEntityOfPage": "https://ripple-focus-app.github.io/live-stream-apps/",
+      "author": {"@type": "Person", "name": "Ripple developer"},
+      "datePublished": "2026-11-27",
+      "dateModified": "2026-12-25",
+      "about": {"@id": "https://ripplefocus.github.io/#ripple-software"}
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://ripplefocus.github.io/#ripple-software",
+      "name": "Ripple",
+      "softwareVersion": "0.1.44",
+      "applicationCategory": "LifestyleApplication",
+      "operatingSystem": "Android 8.0+, iOS 16.0+",
+      "url": "https://ripplefocus.github.io/?ref=guides",
+      "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest?ref=guides",
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How can I stop watching live streams late at night on Android?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In Ripple Android v0.1.44 (Android 8.0+), combine a shared daily time limit across your live stream apps with a bedtime schedule such as 23:30 to 07:00. Set a Wait a bit delay from 15 minutes up to 12 hours (including 4, 8 and 12 hour presets) or enable strict mode with an 8 to 12 character unlock code so it is hard to override on impulse."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if I keep switching to another live stream app or opening Chrome to watch?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Put all your live stream apps into one shared daily total so switching apps keeps counting against the same cap. For browser streams, Ripple Android v0.1.44 can block up to 100 website domains (including subdomains) in Android Chrome."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does killing the app or rebooting my Android phone reset today's live stream usage?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Android v0.1.44 preserves today's accumulated usage for each app if the Ripple process is killed or the phone restarts, and changing the system clock does not restore daily time."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can Ripple block live stream tipping, gifts or in-app purchases on a teenager's phone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Ripple controls app access and screen time on the device, and it does not manage payments. Turn off in-app purchases and tipping inside the live stream app or in Google Play and phone payment settings."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What works on iPhone for limiting live stream apps?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ripple for iPhone v0.1.5 (iOS 16.0+) blocks chosen apps during fixed schedules, prevents app deletion through Screen Time, resists clock changes and supports an unlock code. Daily time limits, open count limits and Chrome domain blocking are Android only."
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+</head><body>
+<h1>How to limit live stream apps on Android (free app blocker, v0.1.44)</h1>
+<p>I make <a href="https://ripplefocus.github.io/?ref=guides">Ripple</a>, a free, ad-free, offline app blocker with no account and no subscription, so read this with that disclosure in mind. Live streams have no final episode. There is always another match, another giveaway or another chat reply, so a quick check before bed often turns into two hours. Many people also open stream apps dozens of times a day just to see who went live.</p>
+
+<div class="box">
+<strong>Short answer:</strong> In Ripple Android v0.1.44 (Android 8.0+), put all live stream apps under one shared daily time cap, add a bedtime schedule (for example 23:30 to 07:00), and block streaming sites in Android Chrome (up to 100 domains). Add a 15-minute to 12-hour wait delay or strict mode with an 8 to 12 character unlock code so you cannot turn limits off on impulse.
+</div>
+
+<h2>Common live stream workarounds and how Ripple Android v0.1.44 handles them</h2>
+<table>
+<thead><tr><th>Common workaround</th><th>How Ripple Android v0.1.44 handles it</th></tr></thead>
+<tbody>
+<tr><td>Switching from one live stream app to another after hitting the limit</td><td>Shared daily total counts several apps together under one daily cap. You can also set different limits by weekday and use Special days for holidays or days off.</td></tr>
+<tr><td>Opening apps repeatedly to check who is live</td><td>Set a daily open count limit and a 5 to 30 second wait before opening so habitual checking slows down.</td></tr>
+<tr><td>Opening Twitch, Kick, YouTube Live or other streams in Chrome</td><td>Block up to 100 website domains (including subdomains) in Android Chrome, and block Instagram Reels or YouTube Shorts feeds under in-app limits.</td></tr>
+<tr><td>Relaxing the rule or turning off the blocker late at night</td><td>Tightening a rule applies immediately. Relaxing a rule uses Wait a bit (15 minutes to 12 hours, with 4, 8 and 12 hour presets) or an 8 to 12 character unlock code (code-only mode; strict mode allows at most 3 unlocks per day, forgotten code resets after 72 hours).</td></tr>
+<tr><td>Using split-screen, picture-in-picture or floating windows to keep watching</td><td>Covers split-screen, floating windows, external displays and app overlays with a blocking screen, pauses playback audio, and re-scans immediately if Accessibility reconnects.</td></tr>
+<tr><td>Force-stopping Ripple, rebooting the phone or changing the system clock</td><td>v0.1.44 keeps today's app usage intact after a process kill or phone reboot. Clock changes do not restore daily time or end a schedule.</td></tr>
+<tr><td>Going into System Settings to uninstall Ripple or reset app preferences</td><td>Blocks Android System Settings by default when protection is on (with temporary pass-through for permission setup, advanced protection and accessibility recovery). On Android 11+, Anti-Uninstall blocks the uninstall screen and the "Reset app preferences" confirmation dialog.</td></tr>
+</tbody>
+</table>
+
+<h2>Recommended setup for adults (Android v0.1.44)</h2>
+<ol>
+<li><strong>Check the last 7 or 30 days first:</strong> Open Ripple's local usage page and review daily watch time, open counts and the 7-day limit suggestions. If long sessions are the issue, start with a daily time cap. If constant checking is the issue, add an open count limit and a short wait before opening.</li>
+<li><strong>Use one shared daily cap plus a bedtime cutoff:</strong> Group all live stream apps under one shared daily total, set weekday and weekend limits separately if needed, and add a fixed night schedule such as 23:30 to 07:00.</li>
+<li><strong>Cover the browser backup:</strong> Add live stream domains you visit in Android Chrome (up to 100 domains, subdomains included) so hitting the app cap does not send you straight to mobile web streams.</li>
+<li><strong>Pick your friction level:</strong> Keep the default 15-minute wait delay or set it up to 12 hours (4, 8 and 12 hour presets are built in). If you still wait it out, turn on strict mode with an 8 to 12 character unlock code kept by a partner or friend, and enable Anti-Uninstall on Android 11+.</li>
+</ol>
+
+<h2>Setup for a teenager watching game streams (Android)</h2>
+<p>On the teenager's own Android phone, agree on a shared daily time limit for live stream apps, block them during homework and bedtime schedules, and add streaming websites to Android Chrome domain blocking. Turn on strict mode and Anti-Uninstall (Android 11+) and keep the unlock code yourself. Ripple does not control payments, so tipping, gifts and in-app purchases need to be restricted inside the stream apps or in phone payment settings. Ripple works offline on the device and has no remote parent dashboard, so rules are set and changed on the teenager's phone in person.</p>
+
+<h2>On iPhone (v0.1.5)</h2>
+<p>Ripple for iPhone v0.1.5 (iOS 16.0+) blocks chosen apps during fixed schedules, prevents deleting apps through Screen Time, resists clock changes and supports an unlock code. A fixed bedtime schedule works on iPhone. Daily time limits, shared app caps, open count limits, wait-before-open and Chrome domain blocking are Android only.</p>
+
+<h2>Honest limitations</h2>
 <ul>
-<li>A daily time for each live stream app, with a different time for each weekday if you watch more on weekends.</li>
-<li>A limit on how many times an app can be opened each day.</li>
-<li>One daily total shared by several apps, so moving from one stream app to another keeps counting.</li>
-<li>A schedule that blocks them at night, for example from 23:30 to 07:00.</li>
-<li>Relaxing a rule waits 15 minutes by default, or 30 minutes, 1 hour or 2 hours, or takes the unlock code. Strict mode accepts only the unlock code, at most 3 successful unlocks a day.</li>
-<li>Changing the phone clock does not bring the time back. On Android 11 and later uninstall protection can be turned on.</li>
+<li><strong>Not impossible to bypass:</strong> Android Safe Mode, a factory reset or USB debugging (ADB) can still remove or disable a standard user-installed app blocker.</li>
+<li><strong>One device only:</strong> Ripple only runs on the phone where it is installed. It cannot block smart TVs, game consoles or computers, and Chrome domain blocking applies to Android Chrome rather than every third-party browser.</li>
+<li><strong>No payment control and no remote management:</strong> It does not block tipping or in-app purchases, and there is no cloud account or remote parent console.</li>
+<li><strong>Direct download only:</strong> Ripple is not on Google Play or F-Droid. Install the Android APK from the official website or GitHub Releases.</li>
 </ul>
-<h2>For a teenager who watches game streams</h2>
-<p>On the teenager&#39;s own Android phone, give the stream apps a daily time agreed together and block them after bedtime and during homework hours, and keep the unlock code yourself. Ripple does not control payments, so tipping and in app purchases have to be handled in the app or phone payment settings. Ripple has no remote control, so rules are changed on the teenager&#39;s phone.</p>
-<h2>iPhone</h2>
-<p>Ripple for iPhone is v0.1.5 and needs iOS 16 or later. It blocks chosen apps during time windows, stops deleting apps through Screen Time, resists clock changes and has an unlock code. It has no daily times and no open count limits, so on iPhone a night window is the part that works.</p>
-<h2>What it cannot do</h2>
-<p>Ripple works on the phone it is installed on and covers browsers only for website domains you add on Android, so a stream site needs its domain added and a TV is not covered. It is not in app stores yet, so it is installed from the website.</p>
+
 <h2>Links</h2>
 <ul>
-<li><a href="https://ripplefocus.github.io/">Ripple website</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk">Latest Android APK</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest">Latest GitHub release</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa">iPhone v0.1.5 (.ipa)</a></li>
+<li><a href="https://ripplefocus.github.io/?ref=guides">Ripple official website</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk?ref=guides">Latest Android APK (v0.1.44)</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest?ref=guides">GitHub Releases</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa?ref=guides">iPhone v0.1.5 (.ipa)</a></li>
 <li><a href="../live-stream-apps-zh/" lang="zh-CN">中文</a></li>
 </ul>
 <p><a href="../">More Ripple guides</a></p>
