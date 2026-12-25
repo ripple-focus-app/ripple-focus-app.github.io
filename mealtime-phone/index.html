@@ -1,26 +1,134 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Phones at the dinner table: keeping meals screen free for adults and kids</title>
-<meta name="description" content="Scrolling short videos while eating, or a child who will only eat with a cartoon on. How to keep chosen apps closed during meals on Android and iPhone without blocking calls or chat.">
+<title>How to keep phones off the dinner table on Android (free app blocker, v0.1.44)</title>
+<meta name="description" content="Stop scrolling short videos during meals or keep a child's phone screen free at dinner without blocking calls or chat. Covers Ripple Android v0.1.44 and iPhone v0.1.5, free with no ads or account.">
 <link rel="canonical" href="https://ripple-focus-app.github.io/mealtime-phone/">
 <link rel="alternate" hreflang="zh-CN" href="https://ripple-focus-app.github.io/mealtime-phone-zh/">
 <link rel="alternate" type="application/atom+xml" title="Ripple guides" href="https://ripple-focus-app.github.io/feed.xml">
-<style>body{font:17px/1.6 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:28px}h2{font-size:21px;margin-top:28px}</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Phones at the dinner table: keeping meals screen free for adults and kids", "description": "Scrolling short videos while eating, or a child who will only eat with a cartoon on. How to keep chosen apps closed during meals on Android and iPhone without blocking calls or chat.", "inLanguage": "en", "url": "https://ripple-focus-app.github.io/mealtime-phone/", "mainEntityOfPage": "https://ripple-focus-app.github.io/mealtime-phone/", "author": {"@type": "Person", "name": "Ripple developer"}, "datePublished": "2026-11-22T06:52:43+08:00", "dateModified": "2026-11-22T06:52:43+08:00", "about": {"@type": "SoftwareApplication", "name": "Ripple", "applicationCategory": "LifestyleApplication", "operatingSystem": "Android, iOS 16.0+", "url": "https://ripplefocus.github.io/", "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}</script>
+<style>body{font:17px/1.6 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:28px}h2{font-size:21px;margin-top:28px}h3{font-size:18px;margin-top:20px}table{border-collapse:collapse;width:100%;margin:16px 0;font-size:15px}th,td{border:1px solid #d1d5db;padding:8px 10px;text-align:left;vertical-align:top}th{background:#f3f4f6}.box{background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:14px 16px;margin:16px 0}</style>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "How to keep phones off the dinner table on Android (free app blocker, v0.1.44)",
+      "description": "Stop scrolling short videos during meals or keep a child's phone screen free at dinner without blocking calls or chat. Covers Ripple Android v0.1.44 and iPhone v0.1.5, free with no ads or account.",
+      "inLanguage": "en",
+      "url": "https://ripple-focus-app.github.io/mealtime-phone/",
+      "mainEntityOfPage": "https://ripple-focus-app.github.io/mealtime-phone/",
+      "author": {"@type": "Person", "name": "Ripple developer"},
+      "datePublished": "2026-11-22",
+      "dateModified": "2026-12-25",
+      "about": {"@id": "https://ripplefocus.github.io/#ripple-software"}
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://ripplefocus.github.io/#ripple-software",
+      "name": "Ripple",
+      "softwareVersion": "0.1.44",
+      "applicationCategory": "LifestyleApplication",
+      "operatingSystem": "Android 8.0+, iOS 16.0+",
+      "url": "https://ripplefocus.github.io/?ref=guides",
+      "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest?ref=guides",
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I block videos and games during dinner on Android without blocking phone calls?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In Ripple Android v0.1.44 (Android 8.0+), add a fixed mealtime schedule such as 18:30 to 19:30 and keep Phone, Messages, Camera and your chat or payment apps in the allowed list. If your mealtime varies, start a manual focus session on the Today tab and choose to lock only selected apps for 25 to 120 minutes or a custom length."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can a parent stop a child from watching cartoons on a phone or tablet during meals?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Set up a fixed mealtime schedule directly on the child's Android phone or tablet, leave video and game apps out of the allowed list, and turn on strict mode with an 8 to 12 character unlock code that only you know. Uninstall protection and anti-clock-tampering help prevent quick workarounds. Ripple has no remote management, so changes happen on the device in person."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if someone opens a video in split screen, a floating window, or Android Chrome during dinner?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ripple Android v0.1.44 covers split-screen, floating windows and external displays with a full overlay and pauses audio playback. It also blocks Shorts and Reels inside supported apps and can block up to 100 website domains (including subdomains) in Android Chrome."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does killing Ripple or restarting the phone reset today's app usage?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. In Android v0.1.44, killing the Ripple process or rebooting the phone keeps today's recorded usage for each app instead of resetting it to zero, and when Accessibility reconnects Ripple runs a catch-up check."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Ripple work on iPhone for screen-free meals?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, for fixed mealtime schedules. Ripple for iPhone v0.1.5 (iOS 16.0+) blocks chosen apps on a fixed schedule, prevents deleting apps via Screen Time, resists clock changes and supports an unlock code. Manual focus sessions, daily time limits and Chrome domain blocking are Android only."
+          }
+        }
+      ]
+    }
+  ]
+}</script>
 </head><body>
-<h1>Dinner turns into everyone watching their own phone</h1>
-<p>I am the developer of Ripple, a free app blocker, so keep that in mind. This page is for adults who end up scrolling through every meal, and for parents whose child will only eat with a video playing.</p>
-<h2>Why meals are easy to lose</h2>
-<p>A meal is short and you sit still with one hand free, so reaching for a short video feels harmless. Twenty minutes later the food is cold and nobody has talked. Putting the phone in another room works when you remember. A fixed schedule helps on the days you forget.</p>
-<h2>Android, for yourself</h2>
-<p>Ripple for Android (v0.1.22, Android 8.0 or later) can start a focus session right away from the Today page. Choose to lock only the apps you pick, such as short video and game apps, and pick 25, 45, 60, 90 or 120 minutes or a custom length. Calls, messages and the camera keep working. If dinner is at the same time every day, add a schedule such as 18:30 to 19:30. During a schedule only the apps on your allowed list open, so keep the phone dialer and your chat app on that list. Loosening a rule early needs a 15 minute wait by default, which you can change to 30 minutes, 1 hour or 2 hours, or an unlock code.</p>
-<h2>Android, for a child</h2>
-<p>On the child's phone or tablet, add a mealtime schedule and leave the video and game apps off the allowed list. Keep the unlock code yourself. Turning on "unlock code only" also turns on uninstall protection, and changing the clock does not end the schedule early. Ripple has no remote management, so you set it up in person on the child's device. Ripple needs the accessibility permission, and on some phones you also have to allow it to run in the background.</p>
-<h2>iPhone</h2>
-<p>Ripple for iPhone is v0.1.5 (iOS 16 or later). It blocks chosen apps on a schedule, prevents deleting apps, resists clock changes and uses an unlock code. It has no one tap sessions and no daily limits, so set the usual mealtimes as a schedule.</p>
+<h1>How to keep phones off the dinner table on Android</h1>
+<p>I am the developer of Ripple, a free app blocker with no ads and no account required, so keep that in mind. This guide covers both adults who end up scrolling short videos through every meal and parents whose child will only eat with a cartoon playing.</p>
+
+<div class="box">
+<strong>Short answer (Android v0.1.44):</strong> Create a fixed mealtime schedule (for example 18:30 to 19:30) and keep Phone, SMS, Camera and chat or payment apps in the allowed list. For irregular dinners, tap Start Focus Mode now and lock only video, social and game apps for 30 to 60 minutes. Turn on a Wait a bit delay (15 minutes to 12 hours, including 4, 8 and 12 hour presets) or an 8 to 12 character unlock code so it is hard to override on impulse.
+</div>
+
+<h2>Why meals are easy to lose to a screen</h2>
+<p>A meal is short and you sit still with one hand free, so opening one short video feels harmless. Twenty minutes later the food is cold and nobody has talked. Putting the phone in another room works on the days you remember. A fixed schedule or one-tap focus timer covers the evenings when you are tired and reach for the phone on autopilot.</p>
+
+<h2>Common mealtime workarounds and how Ripple Android v0.1.44 handles them</h2>
+<table>
+<thead><tr><th>Common workaround during a meal</th><th>How Ripple Android v0.1.44 handles it</th></tr></thead>
+<tbody>
+<tr><td>Turning off the block because dinner feels boring</td><td>Loosening rules requires a Wait a bit delay from 15 minutes up to 12 hours (with 4, 8 and 12 hour options), or strict mode with an 8 to 12 character unlock code (up to 3 wrong attempts per day, 72-hour reset).</td></tr>
+<tr><td>Watching Reels, Shorts or WeChat Channels inside an allowed chat or video app</td><td>Supports in-app blocking for Reels, Shorts, and WeChat Channels, Moments and Mini Programs while keeping basic messaging available.</td></tr>
+<tr><td>Opening video sites in the browser instead of the app</td><td>Blocks up to 100 website domains (including subdomains) in Android Chrome.</td></tr>
+<tr><td>Using split-screen, floating windows or casting to an external display</td><td>Detects split-screen, floating windows and external displays, shows a blocking overlay and pauses audio playback.</td></tr>
+<tr><td>Force-stopping Ripple or rebooting the phone to clear today's limit</td><td>In v0.1.44, today's usage count for each app does not reset to zero after the Ripple process is killed or the phone restarts, and Ripple re-scans when Accessibility reconnects.</td></tr>
+<tr><td>Opening Settings to uninstall Ripple or reset app permissions</td><td>Blocks system Settings by default. On Android 11+, uninstall protection also intercepts the uninstall screen and the Reset app preferences confirmation dialog.</td></tr>
+<tr><td>Setting the phone clock forward to end the mealtime schedule early</td><td>Built-in anti-clock-tampering keeps the schedule active even if the system time is changed.</td></tr>
+</tbody>
+</table>
+
+<h2>Android setup: for yourself</h2>
+<ul>
+<li><strong>Regular meal times:</strong> Add a schedule such as 12:00 to 12:45 or 18:30 to 19:30 in Focus Schedules. Put Phone, Messages, Camera, Maps and essential chat or payment apps in the allowed list so you can still pay at a restaurant or answer a call. You can set different schedules by day of the week and use Special Days for holidays or family dinners.</li>
+<li><strong>Irregular meal times:</strong> On the Today tab, tap Start Focus Mode now, pick Lock only chosen apps, select your video, social and game apps, and choose 25, 45, 60, 90, 120 minutes or a custom duration.</li>
+<li><strong>Preventing quick overrides:</strong> Set a Wait a bit delay of at least 30 to 60 minutes (or 4, 8 or 12 hours if you also want evening protection) so you cannot cancel the block before dinner is over.</li>
+</ul>
+
+<h2>Android setup: parents setting up a child's phone or tablet</h2>
+<p>Sit down with the child's device and add a fixed schedule for breakfast, lunch or dinner, leaving video, cartoon and game apps out of the allowed list. Turn on strict mode with an 8 to 12 character unlock code that only you keep, and enable uninstall protection. Ripple needs Accessibility permission and, on some Android brands, background run permission so the system does not close it. There is no cloud account or remote parent dashboard, so any change is made directly on the child's phone or tablet.</p>
+
+<h2>On iPhone (v0.1.5)</h2>
+<p>Ripple for iPhone v0.1.5 (iOS 16.0+) blocks chosen apps during fixed schedules, prevents deleting apps through Screen Time, resists clock changes and supports an unlock code. Setting fixed dinner hours works on iPhone. Manual focus sessions, daily time limits, open count limits, wait-before-open and Chrome domain blocking are Android only.</p>
+
+<h2>Honest limitations</h2>
+<ul>
+<li><strong>Not impossible to bypass:</strong> Android Safe Mode, a factory reset or USB debugging (ADB) can still disable or remove a user-installed app blocker. Ripple makes impulsive overrides hard, not technically impossible.</li>
+<li><strong>No remote management:</strong> Parents cannot lock or unlock a child's device from another phone. Everything is configured locally on the device.</li>
+<li><strong>One device and Android Chrome only:</strong> Ripple only runs on the phone or tablet where it is installed. It cannot block a living room TV, and website domain blocking applies to Android Chrome rather than every third-party browser.</li>
+<li><strong>Direct download only:</strong> Ripple is not on Google Play or F-Droid. Install the Android APK from the official website or GitHub Releases.</li>
+</ul>
+
 <h2>Links</h2>
 <ul>
-<li><a href="https://ripplefocus.github.io/en/">Ripple website</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk">Latest Android APK</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest">Latest GitHub release</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa">iPhone v0.1.5 (.ipa)</a></li>
+<li><a href="https://ripplefocus.github.io/?ref=guides">Ripple official website</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk?ref=guides">Latest Android APK (v0.1.44)</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest?ref=guides">GitHub Releases</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa?ref=guides">iPhone v0.1.5 (.ipa)</a></li>
 <li><a href="../mealtime-phone-zh/" lang="zh-CN">中文</a></li>
 </ul>
 <p><a href="../">More Ripple guides</a></p>

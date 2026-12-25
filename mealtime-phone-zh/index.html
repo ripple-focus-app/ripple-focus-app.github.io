@@ -1,26 +1,134 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>吃饭时总刷手机，孩子不看视频不吃饭：安卓和 iPhone 怎么设</title>
-<meta name="description" content="一边吃饭一边刷短视频，孩子要开着动画片才肯吃。安卓和 iPhone 上让选中的应用在吃饭时打不开，电话和聊天照常能用，大人管自己和家长管孩子分开说。">
+<title>吃饭时总刷手机怎么限制，孩子不看视频不吃饭怎么办（安卓 v0.1.44，免费）</title>
+<meta name="description" content="大人每顿饭边吃边刷短视频，或孩子必须开着动画片才肯吃饭。介绍如何用免费、无广告、免登录的涟漪安卓 v0.1.44 在饭点屏蔽娱乐 App 且不耽误电话、微信聊天和付款，兼顾大人自律与家长当面给孩子设置，以及 iPhone v0.1.5 现状。">
 <link rel="canonical" href="https://ripple-focus-app.github.io/mealtime-phone-zh/">
 <link rel="alternate" hreflang="en" href="https://ripple-focus-app.github.io/mealtime-phone/">
-<link rel="alternate" type="application/atom+xml" title="Ripple guides" href="https://ripple-focus-app.github.io/feed.xml">
-<style>body{font:17px/1.7 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:28px}h2{font-size:21px;margin-top:28px}</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "吃饭时总刷手机，孩子不看视频不吃饭：安卓和 iPhone 怎么设", "description": "一边吃饭一边刷短视频，孩子要开着动画片才肯吃。安卓和 iPhone 上让选中的应用在吃饭时打不开，电话和聊天照常能用，大人管自己和家长管孩子分开说。", "inLanguage": "zh-CN", "url": "https://ripple-focus-app.github.io/mealtime-phone-zh/", "mainEntityOfPage": "https://ripple-focus-app.github.io/mealtime-phone-zh/", "author": {"@type": "Person", "name": "Ripple developer"}, "datePublished": "2026-11-22T06:52:43+08:00", "dateModified": "2026-11-22T06:52:43+08:00", "about": {"@type": "SoftwareApplication", "name": "涟漪 Ripple", "applicationCategory": "LifestyleApplication", "operatingSystem": "Android, iOS 16.0+", "url": "https://ripplefocus.github.io/", "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}</script>
+<link rel="alternate" type="application/atom+xml" title="涟漪指南" href="https://ripple-focus-app.github.io/feed.xml">
+<style>body{font:17px/1.6 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:28px}h2{font-size:21px;margin-top:28px}h3{font-size:18px;margin-top:20px}table{border-collapse:collapse;width:100%;margin:16px 0;font-size:15px}th,td{border:1px solid #d1d5db;padding:8px 10px;text-align:left;vertical-align:top}th{background:#f3f4f6}.box{background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:14px 16px;margin:16px 0}</style>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "吃饭时总刷手机怎么限制，孩子不看视频不吃饭怎么办（安卓 v0.1.44，免费）",
+      "description": "大人每顿饭边吃边刷短视频，或孩子必须开着动画片才肯吃饭。介绍如何用免费、无广告、免登录的涟漪安卓 v0.1.44 在饭点屏蔽娱乐 App 且不耽误电话、微信聊天和付款，兼顾大人自律与家长当面给孩子设置，以及 iPhone v0.1.5 现状。",
+      "inLanguage": "zh-CN",
+      "url": "https://ripple-focus-app.github.io/mealtime-phone-zh/",
+      "mainEntityOfPage": "https://ripple-focus-app.github.io/mealtime-phone-zh/",
+      "author": {"@type": "Person", "name": "涟漪开发者"},
+      "datePublished": "2026-11-22",
+      "dateModified": "2026-12-25",
+      "about": {"@id": "https://ripplefocus.github.io/#ripple-software"}
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://ripplefocus.github.io/#ripple-software",
+      "name": "涟漪 (Ripple)",
+      "softwareVersion": "0.1.44",
+      "applicationCategory": "LifestyleApplication",
+      "operatingSystem": "Android 8.0+, iOS 16.0+",
+      "url": "https://ripplefocus.github.io/?ref=guides",
+      "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest?ref=guides",
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CNY"}
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "吃饭时想屏蔽短视频和游戏，但又不能耽误接电话、回消息和扫码付款，安卓上怎么设？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "在涟漪安卓 v0.1.44（安卓 8.0 及以上）里，可以加一个固定饭点时段（比如 18:30 到 19:30），把电话、短信、相机、微信和支付软件放进「自律期间可用的应用」名单。如果吃饭时间不固定，在「今天」页点「立即开启自律模式」，选「只锁我选的 App」，把短视频和游戏锁 25 到 120 分钟或自定义时长即可。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "孩子吃饭必须看动画片，家长怎么在孩子手机或平板上限制？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "当面在孩子的安卓手机或平板上设好饭点自律时段，不把视频和游戏放进可用名单，同时开启严格模式 8 到 12 位解锁码（仅家长掌握）和防卸载，配合防改时间减少顺手绕过。涟漪没有远程管理功能，需要在孩子设备上现场设置。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "如果微信留在可用名单里，吃饭时顺手点进微信视频号、朋友圈或小程序怎么办？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "涟漪安卓 v0.1.44 支持应用内限制微信视频号、朋友圈和小程序（以及海外平台的 Reels 和 Shorts），同时保留基础聊天和收付款不受影响；浏览器看视频也可以在安卓 Chrome 里拦截最多 100 个域名（含子域名）。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "把涟漪进程杀掉或者重启手机，当天的应用用时会清零吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不会。涟漪安卓 v0.1.44 修复了进程被杀或重启后当天用时归零的问题，各 App 当天已用时长会保留；无障碍服务重新连接后也会自动补扫当前前台界面。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "iPhone 上能设饭点屏蔽吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以按固定时段屏蔽。涟漪 iPhone 版 v0.1.5（iOS 16.0 及以上）支持按时段屏蔽选中的应用、防卸载、防改时间和解锁码。手动专注、每日时长上限、打开次数和 Chrome 域名拦截目前仅安卓版支持。"
+          }
+        }
+      ]
+    }
+  ]
+}</script>
 </head><body>
-<h1>一家人吃饭，各看各的手机</h1>
-<p>我是涟漪（Ripple）的开发者，先说明一下。这篇写给每顿饭都边吃边刷的人，也写给孩子不放视频就不肯吃饭的家长。</p>
-<h2>吃饭这段时间为什么容易丢</h2>
-<p>一顿饭时间不长，人坐着不动，空着一只手，顺手点开短视频好像没什么。等回过神来，饭凉了，一家人一句话也没说。把手机放到别的房间是好办法，可惜经常忘。固定的时段可以替你记着。</p>
+<h1>吃饭时总刷手机，孩子不看视频不吃饭</h1>
+<p>我是免费软件涟漪（Ripple）的开发者，先说明立场。软件免费、无广告、免登录。这篇写给两类人：每顿饭都要开着短视频配饭的大人，以及家里孩子不看动画片就不肯动筷子的家长。</p>
+
+<div class="box">
+<strong>简短回答（安卓 v0.1.44）：</strong>饭点固定就在「自律时段」里加一段（比如 18:30 到 19:30），把电话、短信、相机、微信和支付 App 放进可用名单；饭点不固定就用「立即开启自律模式」选「只锁我选的 App」。把放宽规则的「等一会儿」设在 15 分钟到 12 小时（含 4、8、12 小时档位），或开启严格模式 8 到 12 位解锁码，吃饭时就不容易顺手关掉。
+</div>
+
+<h2>为什么吃饭时间最容易被手机占掉</h2>
+<p>一顿饭也就二三十分钟，坐着不动又空出一只手，顺手点开一个短视频看起来没什么负担。等抬头时饭菜已经凉了，一桌子人也没说上几句话。记得的时候把手机放客厅管用，累了一天忘了放的时候，固定时段或一键锁定能帮上忙。</p>
+
+<h2>饭点常见绕过动作与涟漪安卓 v0.1.44 处理对照</h2>
+<table>
+<thead><tr><th>饭点常见的绕过动作</th><th>涟漪安卓 v0.1.44 的处理方式</th></tr></thead>
+<tbody>
+<tr><td>吃到一半觉得无聊，顺手把限制关掉</td><td>放宽规则默认要走「等一会儿」，可选 15 分钟到 12 小时（含 4、8、12 小时档位）；也可以开严格模式「只能用解锁码」（8 到 12 位，每日最多试错 3 次，72 小时重置）。</td></tr>
+<tr><td>聊天软件在白名单里，顺手刷视频号、朋友圈或小程序</td><td>支持应用内拦截微信视频号、朋友圈和小程序，以及 Reels 和 Shorts，基础聊天和扫码付款照常用。</td></tr>
+<tr><td>不开视频 App，改用浏览器看网页视频</td><td>支持在安卓 Chrome 里拦截最多 100 个网站域名（含子域名）。</td></tr>
+<tr><td>用分屏、小窗或外接屏偷偷挂着看视频</td><td>覆盖分屏、小窗和外接屏，触发全屏遮罩并暂停音频播放。</td></tr>
+<tr><td>杀掉涟漪后台进程或重启手机，想清空当天用时</td><td>v0.1.44 在进程被杀或手机重启后，各 App 当天已用时长不会清零；无障碍服务重连后会自动补扫。</td></tr>
+<tr><td>进系统「设置」强行卸载涟漪或重置应用权限</td><td>默认拦截系统「设置」；安卓 11 及以上开启防卸载后，会同时拦截卸载页和「重置应用偏好设置」确认框。</td></tr>
+<tr><td>把手机系统时间往后调，提前跳过饭点时段</td><td>内置防改时间机制，手动改系统时钟不会提前解开时段。</td></tr>
+</tbody>
+</table>
+
 <h2>安卓，大人管自己</h2>
-<p>涟漪安卓版（v0.1.22，安卓 8.0 及以上）在「今天」页点「立即开启自律模式」，选「只锁我选的 App」，挑好短视频和游戏，时长有 25、45、60、90、120 分钟，也可以自定义。电话、短信、相机照常能用。每天差不多同一时间吃饭的话，可以在「自律时段」里加一个，比如 18:30 到 19:30。时段里只有「自律期间可用的应用」名单里的 App 能打开，记得把电话和聊天软件放进名单。想提前放宽，默认要先等 15 分钟，可以在设置里改成 30 分钟、1 小时或 2 小时，也可以输解锁码。</p>
-<h2>安卓，家长管孩子</h2>
-<p>在孩子的手机或平板上加一个吃饭的自律时段，视频和游戏不放进名单。解锁码家长自己留着。打开「只能用解锁码」会同时开启防卸载，孩子把手机时间往后调也不会提前放开。涟漪没有远程管理，要拿着孩子的设备设置。涟漪需要开无障碍权限，有些手机还要允许后台运行。</p>
-<h2>iPhone</h2>
-<p>涟漪 iPhone 版是 v0.1.5（iOS 16 及以上），可以按时段屏蔽选中的应用，有禁止删除 App、防改时间和解锁码，没有「立即开启自律模式」和每日时长。把平常吃饭的时间设成时段就行。</p>
+<ul>
+<li><strong>饭点比较固定：</strong>在「自律时段」里加一个时段，比如 12:00 到 12:45 或 18:30 到 19:30。把电话、短信、相机、微信和支付宝放进「自律期间可用的应用」名单，外出吃饭接电话、回消息、扫码买单都不受影响。工作日和周末可以按星期分设，节假日或聚餐可以用「特殊日子」单独安排。</li>
+<li><strong>饭点不固定：</strong>坐下前在「今天」页点「立即开启自律模式」，选「只锁我选的 App」，勾选短视频、直播和游戏，时长有 25、45、60、90、120 分钟或自定义。</li>
+<li><strong>防止一冲动就解开：</strong>把「等一会儿」调到 30 分钟以上（或者 1 小时、4 小时、8 小时、12 小时），等不到解开饭就已经吃完了。</li>
+</ul>
+
+<h2>安卓，家长当面给孩子设置</h2>
+<p>拿着孩子的手机或平板，在「自律时段」里把早中晚饭时间加上，视频、动画片和游戏不放进可用名单。开启严格模式 8 到 12 位解锁码（密码由家长自己保管）并打开防卸载。涟漪需要开启无障碍权限，部分国产手机还需要允许后台运行，避免系统把服务清掉。涟漪没有账号体系和远程管理，所有规则都在孩子设备上现场调整。</p>
+
+<h2>iPhone（v0.1.5）</h2>
+<p>涟漪 iPhone 版目前是 v0.1.5（iOS 16.0 及以上），可以按固定时段屏蔽选中的应用，支持防卸载、防改时间和解锁码。如果家里吃饭时间相对固定，可以直接设饭点时段。手动开启专注、每日时长上限、打开次数和 Chrome 域名拦截目前只在安卓版提供。</p>
+
+<h2>诚实说明局限</h2>
+<ul>
+<li><strong>无法做到绝对不可绕过：</strong>普通用户安装的拦截软件，遇到安卓安全模式、恢复出厂设置或电脑 USB 调试（ADB）仍然可能被移除或停用。涟漪的目标是挡住一时冲动的顺手操作。</li>
+<li><strong>没有远程管理：</strong>家长无法在自己手机上远程锁孩子设备，规则修改都需要拿到孩子设备操作。</li>
+<li><strong>只管安装本机，域名拦截限安卓 Chrome：</strong>管不了客厅电视或其他手机，网页域名拦截目前只覆盖安卓 Chrome，不含其他第三方浏览器。</li>
+<li><strong>仅官网与 GitHub 直装：</strong>暂未上架 Google Play 或 F-Droid，安卓版从官网或 GitHub Releases 下载 APK 安装。</li>
+</ul>
+
 <h2>链接</h2>
 <ul>
-<li><a href="https://ripplefocus.github.io/">涟漪官网</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk">安卓最新安装包</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest">GitHub 最新版本</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa">iPhone v0.1.5（.ipa）</a></li>
+<li><a href="https://ripplefocus.github.io/?ref=guides">涟漪官网</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk?ref=guides">安卓最新安装包（v0.1.44）</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest?ref=guides">GitHub 最新版本</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa?ref=guides">iPhone v0.1.5（.ipa）</a></li>
 <li><a href="../mealtime-phone/" lang="en">English</a></li>
 </ul>
 <p><a href="../">更多涟漪指南</a></p>
