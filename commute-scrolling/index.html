@@ -1,25 +1,149 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Scrolling on the commute: limiting short video apps on the train and the school bus</title>
-<meta name="description" content="The commute turns into an hour of short videos, and a child does the same on the school bus. How to limit those apps during travel times with Ripple, a free app blocker, while maps, tickets and chats keep working. Android v0.1.22 and iPhone v0.1.5.">
+<title>How to stop scrolling on your commute on Android (free app blocker, v0.1.44)</title>
+<meta name="description" content="Block short video apps, Reels, Shorts and games on the train, subway or school bus while maps, transit tickets, music and messages keep working. Free, ad-free, no account or subscription in Ripple Android v0.1.44, plus iPhone v0.1.5.">
 <link rel="canonical" href="https://ripple-focus-app.github.io/commute-scrolling/">
 <link rel="alternate" hreflang="zh-CN" href="https://ripple-focus-app.github.io/commute-scrolling-zh/">
 <link rel="alternate" type="application/atom+xml" title="Ripple guides" href="https://ripple-focus-app.github.io/feed.xml">
-<style>body{font:17px/1.6 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:28px}h2{font-size:21px;margin-top:28px}</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Scrolling on the commute: limiting short video apps on the train and the school bus", "description": "The commute turns into an hour of short videos, and a child does the same on the school bus. How to limit those apps during travel times with Ripple, a free app blocker, while maps, tickets and chats keep working. Android v0.1.22 and iPhone v0.1.5.", "inLanguage": "en", "url": "https://ripple-focus-app.github.io/commute-scrolling/", "mainEntityOfPage": "https://ripple-focus-app.github.io/commute-scrolling/", "author": {"@type": "Person", "name": "Ripple developer"}, "datePublished": "2026-11-22T00:56:40+08:00", "dateModified": "2026-11-22T00:56:40+08:00", "about": {"@type": "SoftwareApplication", "name": "Ripple", "applicationCategory": "LifestyleApplication", "operatingSystem": "Android, iOS 16.0+", "url": "https://ripplefocus.github.io/", "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}</script>
+<style>body{font:17px/1.6 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:28px}h2{font-size:21px;margin-top:28px}h3{font-size:18px;margin-top:20px}table{border-collapse:collapse;width:100%;margin:16px 0;font-size:15px}th,td{border:1px solid #d1d5db;padding:8px 10px;text-align:left;vertical-align:top}th{background:#f3f4f6}.box{background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:14px 16px;margin:16px 0}</style>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "How to stop scrolling on your commute on Android (free app blocker, v0.1.44)",
+      "description": "Block short video apps, Reels, Shorts and games on the train, subway or school bus while maps, transit tickets, music and messages keep working. Free, ad-free, no account or subscription in Ripple Android v0.1.44, plus iPhone v0.1.5.",
+      "inLanguage": "en",
+      "url": "https://ripple-focus-app.github.io/commute-scrolling/",
+      "mainEntityOfPage": "https://ripple-focus-app.github.io/commute-scrolling/",
+      "author": {"@type": "Person", "name": "Ripple developer"},
+      "datePublished": "2026-11-22",
+      "dateModified": "2026-12-25",
+      "about": {"@id": "https://ripplefocus.github.io/#ripple-software"}
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://ripplefocus.github.io/#ripple-software",
+      "name": "Ripple",
+      "softwareVersion": "0.1.44",
+      "applicationCategory": "LifestyleApplication",
+      "operatingSystem": "Android 8.0+, iOS 16.0+",
+      "url": "https://ripplefocus.github.io/?ref=guides",
+      "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest?ref=guides",
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How can I block short videos on my commute without blocking maps, transit tickets or music?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In Ripple Android v0.1.44 (Android 8.0+), set a commute schedule such as 8:00 to 9:00 and 18:00 to 19:00 on weekdays. During a schedule only apps on your allowed list open, so keep maps, transit or ticket apps, music, podcasts and chat apps on the list and leave short video apps and games off."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I block YouTube Shorts and Instagram Reels during my commute while keeping messages and normal videos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes on Android. Under in-app limits in Ripple Android v0.1.44, you can block Instagram Reels and YouTube Shorts feeds directly while keeping DMs and regular videos available. You can also block up to 100 website domains (including subdomains) in Android Chrome."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if I get bored on the train and try to turn the blocker off or reboot my phone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ripple Android v0.1.44 adds a wait delay from 15 minutes up to 12 hours (including 4, 8 and 12 hour options) before you can loosen a rule. For stronger friction, turn on strict mode with an 8 to 12 character unlock code (up to 3 unlocks per day, 72-hour reset if forgotten) and Anti-Uninstall on Android 11+. Today's per-app usage is preserved across process kills and phone restarts."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if my commute schedule changes on a holiday or shifted workday?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You can start a manual focus session from the Today page whenever your travel time changes, or use Special days in Ripple Android v0.1.44 to make a specific date follow another weekday's schedule."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Ripple work on iPhone for commute hours?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ripple for iPhone v0.1.5 (iOS 16.0+) supports scheduled blocking for whole apps, uninstall protection, clock-change protection and an unlock code. Daily time limits, open limits and in-app Reels or Shorts blocking are Android only."
+          }
+        }
+      ]
+    }
+  ]
+}</script>
 </head><body>
-<h1>The commute is where the scrolling starts</h1>
-<p>I am the developer of Ripple, a free app blocker, so keep that in mind. A lot of people tell me the worst part of their day is the train or bus ride. You open a video app at the first stop and look up at your own. For kids the school bus or the ride home works the same way, and by the time they get in the door the evening has already started with an hour of videos.</p>
-<h2>Your own phone (Android)</h2>
-<p>If the ride happens at the same time every day, a schedule is the simplest setup. For example 8:00 to 9:00 and 18:00 to 19:00 on weekdays. During a schedule only the apps on your allowed list open, so put maps, the ticket or transit app, music and your chat app on the list and leave the video apps off. If you would rather keep some videos, give the video app a daily time limit instead, say 30 minutes, and once it is used up it stays closed until tomorrow.</p>
-<p>On days with an odd timetable you can start a session by hand from the Today page. Loosening a rule takes a 15 minute wait by default, which is usually longer than the urge lasts. If you know you would wait it out, turn on strict mode and give the unlock code to someone else. Strict mode also turns on Anti-Uninstall (Android 11 or later).</p>
-<h2>A child's phone (Android)</h2>
-<p>Set the same kind of schedule for the trip to and from school, with the video apps and games off the list and calls, messages and maps on it. Keep the unlock code yourself. Changing the phone's clock does not end a schedule or reset a limit. Ripple has no remote control, so you set it up on the child's phone in person.</p>
-<h2>On iPhone</h2>
-<p>Ripple for iPhone is still v0.1.5 (iOS 16 or later). It blocks chosen apps during set hours, stops apps being deleted, protects against clock changes and uses an unlock code. Commute hours fit that well. It has no daily time limits or open limits, which are Android only for now.</p>
+<h1>How to stop scrolling on your commute on Android (free, v0.1.44)</h1>
+<p>I am the developer of <a href="https://ripplefocus.github.io/en/?ref=guides">Ripple</a>, a free, offline app blocker with no ads, no account and no subscription. Many people tell me the train or bus ride is where their day slips away. You open a short video feed at the first stop and look up at your own. The same thing happens to kids on the school bus or the ride home.</p>
+
+<div class="box">
+<strong>Short answer:</strong> On Android 8.0+, set weekday commute schedules in Ripple v0.1.44 with maps, transit tickets, music and chat apps on your allowed list, and leave short video apps and games off. If you keep YouTube or Instagram open, block Shorts and Reels feeds separately under in-app limits. Add a 15-minute to 12-hour wait delay or strict mode with an 8 to 12 character unlock code so a dull ride does not end with turning the block off.
+</div>
+
+<h2>Common commute workarounds and how Ripple Android v0.1.44 handles them</h2>
+<table>
+<thead><tr><th>What people try on the train or bus</th><th>How Ripple Android v0.1.44 responds</th></tr></thead>
+<tbody>
+<tr><td>Switching from a blocked video app to YouTube Shorts or Instagram Reels</td><td>In-app limits block YouTube Shorts and Instagram Reels feeds while keeping regular videos and messages usable.</td></tr>
+<tr><td>Opening mobile video sites in Android Chrome instead of the app</td><td>Blocked websites covers up to 100 domains in Android Chrome, including subdomains.</td></tr>
+<tr><td>Loosening a rule mid-ride out of boredom</td><td>Wait delay runs from 15 minutes up to 12 hours (including 4, 8 and 12 hour options). Strict mode uses an 8 to 12 character unlock code (up to 3 unlocks per day, 72-hour reset if forgotten).</td></tr>
+<tr><td>Force-stopping Ripple or restarting the phone to reset a daily limit</td><td>v0.1.44 keeps today's per-app usage across process kills and device restarts, so today's timer does not drop back to 0 minutes.</td></tr>
+<tr><td>Dragging a blocked app into split screen or a floating window</td><td>Ripple masks split-screen halves, floating windows, external displays and app overlays, pauses audio, and re-scans immediately when Accessibility reconnects.</td></tr>
+<tr><td>Opening Settings to uninstall Ripple or reset app permissions</td><td>System Settings is blocked by default during active protection (with temporary pass-through during permission setup). On Android 11+, Anti-Uninstall also blocks uninstall pages and the "Reset app preferences" confirmation dialog.</td></tr>
+<tr><td>Changing the phone clock to end a commute schedule early</td><td>Clock-change protection keeps schedules and daily limits intact when the system time is moved.</td></tr>
+</tbody>
+</table>
+
+<h2>Setup for your own phone (Android v0.1.44)</h2>
+<ol>
+<li><strong>Fixed commute hours:</strong> Add two weekday schedules, for example 08:00 to 09:00 and 18:00 to 19:00. Put maps, transit or QR ticket apps, music, podcasts, e-book readers and your messaging app on the allowed list. Leave short video apps and games off.</li>
+<li><strong>Optional small allowance:</strong> If you still want a brief video break, set a daily time limit such as 15 or 20 minutes on the video app instead of blocking it all day. Once used up, it stays closed until tomorrow even if you restart the phone.</li>
+<li><strong>Irregular days and holidays:</strong> Start a manual session from the Today page when you travel at an unusual hour, or set a Special day so a holiday or shifted workday follows another weekday's schedule.</li>
+<li><strong>Friction level:</strong> Keep the default 15-minute wait delay or raise it up to 12 hours (4, 8 and 12 hour presets are built in). If you know you will wait it out, enable strict mode with an 8 to 12 character unlock code kept by someone else, and turn on Anti-Uninstall on Android 11+.</li>
+</ol>
+
+<h2>Setup for a child's phone on the school bus (Android)</h2>
+<p>Set schedules around the morning trip to school and the afternoon ride home. Keep calls, messages and maps on the allowed list and leave video apps, games and Chrome video domains blocked. Turn on strict mode and Anti-Uninstall (Android 11+) and keep the unlock code yourself. Ripple works offline on the device and has no remote parent dashboard, so you set up and adjust rules on the child's phone in person.</p>
+
+<h2>On iPhone (v0.1.5)</h2>
+<p>Ripple for iPhone v0.1.5 (iOS 16.0+) blocks chosen whole apps during fixed schedules, prevents app deletion, protects against clock changes and uses an unlock code. Fixed commute hours work well with that setup. Daily time limits, open limits, Chrome domain blocking and in-app Reels or Shorts blocking are Android only.</p>
+
+<h2>Honest limitations</h2>
+<ul>
+<li><strong>Not impossible to bypass:</strong> Android Safe Mode, a factory reset or USB debugging (ADB) can still remove or disable any standard user-installed app blocker.</li>
+<li><strong>Direct download only:</strong> Ripple is not on Google Play or F-Droid. You install the Android APK directly from the official website or GitHub Releases.</li>
+<li><strong>Local and offline only:</strong> No cloud account, no cross-device sync, no remote parental control and no desktop app.</li>
+<li><strong>Vendor battery killers:</strong> Some Android brands stop background accessibility services unless you disable battery optimization and allow autostart. Follow the <a href="https://ripplefocus.github.io/en/keep-alive-guide/?ref=guides">keep-alive guide</a> for your phone brand.</li>
+</ul>
+
+<h2>FAQ</h2>
+<h3>How can I block short videos on my commute without blocking maps, transit tickets or music?</h3>
+<p>Set a weekday commute schedule in Ripple Android v0.1.44 and put maps, transit apps, music and chat apps on the allowed list. Only allowed apps open during the schedule.</p>
+
+<h3>Can I block YouTube Shorts and Instagram Reels during my commute while keeping messages and normal videos?</h3>
+<p>Yes on Android. Turn on YouTube Shorts and Instagram Reels under in-app limits in v0.1.44. Normal videos and DMs stay usable, and you can also block up to 100 domains in Android Chrome.</p>
+
+<h3>What if I get bored on the train and try to turn the blocker off or reboot my phone?</h3>
+<p>Use a wait delay from 15 minutes to 12 hours, or strict mode with an 8 to 12 character unlock code (up to 3 unlocks per day, 72-hour reset if forgotten) plus Anti-Uninstall on Android 11+. Restarting the phone or killing Ripple does not reset today's per-app usage.</p>
+
+<h3>What if my commute schedule changes on a holiday or shifted workday?</h3>
+<p>Start a manual session from the Today page on one-off days, or configure Special days so a specific date follows another weekday's schedule.</p>
+
+<h3>Does Ripple work on iPhone for commute hours?</h3>
+<p>Yes for fixed schedules on whole apps. iPhone v0.1.5 supports scheduled blocking, uninstall protection, clock-change protection and an unlock code, while daily limits and in-app Reels or Shorts blocking are Android only.</p>
+
 <h2>Links</h2>
 <ul>
-<li><a href="https://ripplefocus.github.io/en/">Ripple website</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk">Latest Android APK</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest">Latest release on GitHub</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa">iPhone v0.1.5 (.ipa)</a></li>
+<li><a href="https://ripplefocus.github.io/en/?ref=guides">Ripple website</a></li>
+<li><a href="https://ripplefocus.github.io/en/keep-alive-guide/?ref=guides">Android keep-alive guide</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk?ref=guides">Latest Android APK (v0.1.44)</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest?ref=guides">Latest release on GitHub</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa?ref=guides">iPhone v0.1.5 (.ipa)</a></li>
 <li><a href="../commute-scrolling-zh/" lang="zh-CN">中文版</a></li>
 </ul>
 <p><a href="../">More Ripple guides</a></p>
