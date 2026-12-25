@@ -1,28 +1,144 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>QQ Channels without giving up QQ: limiting the Channels tab for a child or yourself</title>
-<meta name="description" content="QQ chats and groups are needed for school and work, but the Channels tab eats the evening. How Ripple for Android v0.1.29 limits only QQ Channels, what was tested, and what iPhone v0.1.5 can do.">
+<title>How to block QQ Channels on Android without blocking QQ chats (free, v0.1.44)</title>
+<meta name="description" content="Keep QQ class groups, work chats and contacts usable while limiting only the QQ Channels tab. Covers Ripple for Android v0.1.44 and iPhone v0.1.5, free with no ads or account.">
 <link rel="canonical" href="https://ripple-focus-app.github.io/qq-channels/">
 <link rel="alternate" hreflang="zh-CN" href="https://ripple-focus-app.github.io/qq-channels-zh/">
 <link rel="alternate" type="application/atom+xml" title="Ripple guides" href="https://ripple-focus-app.github.io/feed.xml">
-<style>body{font:17px/1.6 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:28px}h2{font-size:21px;margin-top:28px}</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "QQ Channels without giving up QQ: limiting the Channels tab for a child or yourself", "description": "QQ chats and groups are needed for school and work, but the Channels tab eats the evening. How Ripple for Android v0.1.29 limits only QQ Channels, what was tested, and what iPhone v0.1.5 can do.", "inLanguage": "en", "url": "https://ripple-focus-app.github.io/qq-channels/", "mainEntityOfPage": "https://ripple-focus-app.github.io/qq-channels/", "author": {"@type": "Person", "name": "Ripple developer"}, "datePublished": "2026-11-26T00:09:24+08:00", "dateModified": "2026-11-26T00:09:24+08:00", "about": {"@type": "SoftwareApplication", "name": "Ripple", "applicationCategory": "LifestyleApplication", "operatingSystem": "Android, iOS 16.0+", "url": "https://ripplefocus.github.io/", "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}</script>
+<style>body{font:17px/1.6 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:28px}h2{font-size:21px;margin-top:28px}h3{font-size:18px;margin-top:20px}table{border-collapse:collapse;width:100%;margin:16px 0;font-size:15px}th,td{border:1px solid #d1d5db;padding:8px 10px;text-align:left;vertical-align:top}th{background:#f3f4f6}.box{background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:14px 16px;margin:16px 0}</style>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "How to block QQ Channels on Android without blocking QQ chats (free, v0.1.44)",
+      "description": "Keep QQ class groups, work chats and contacts usable while limiting only the QQ Channels tab. Covers Ripple for Android v0.1.44 and iPhone v0.1.5, free with no ads or account.",
+      "inLanguage": "en",
+      "url": "https://ripple-focus-app.github.io/qq-channels/",
+      "mainEntityOfPage": "https://ripple-focus-app.github.io/qq-channels/",
+      "author": {"@type": "Person", "name": "Ripple developer"},
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-12-25",
+      "about": {"@id": "https://ripplefocus.github.io/#ripple-software"}
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://ripplefocus.github.io/#ripple-software",
+      "name": "Ripple",
+      "softwareVersion": "0.1.44",
+      "applicationCategory": "LifestyleApplication",
+      "operatingSystem": "Android 8.0+, iOS 16.0+",
+      "url": "https://ripplefocus.github.io/?ref=guides",
+      "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest?ref=guides",
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I block QQ Channels without blocking QQ chats and class groups?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes on Android. In Ripple Android v0.1.44 (Android 8.0+), turn on QQ · Channels under in-app limits. You can block it immediately or allow a few minutes first. Opening the Channels tab, Popular channels, a channel chat or a channel post is blocked while QQ chats, groups and contacts stay usable."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does killing Ripple or restarting the phone reset today's timer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. In Ripple Android v0.1.44, today's per-app usage is preserved across process kills and device restarts, so rebooting does not clear today's timer back to 0 minutes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can someone bypass the QQ Channels block with split screen or a floating window?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ripple Android v0.1.44 masks split screen, floating windows, external displays and app overlays, pauses audio when blocking, and runs an immediate re-scan when accessibility reconnects."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I stop myself or a child from turning off the QQ Channels limit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tightening a rule takes effect immediately. Loosening requires Wait a while (15 minutes to 12 hours, including 4h, 8h and 12h options in v0.1.44) or an 8 to 12 character unlock code with strict mode (at most 3 unlocks per day, 72-hour reset if forgotten), plus Anti-Uninstall on Android 11+."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can Ripple for iPhone block only QQ Channels?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Ripple for iPhone v0.1.5 (iOS 16+) only blocks whole apps during scheduled time windows, along with Screen Time delete prevention, clock-change resistance and an unlock code."
+          }
+        }
+      ]
+    }
+  ]
+}</script>
 </head><body>
-<h1>Limiting QQ Channels and keeping QQ chats</h1>
-<p>I am the developer of Ripple, a free app blocker, so keep that in mind. In China many students use QQ for class groups and homework, and many adults use it for work groups. Blocking the whole QQ app is often not an option. The time usually goes into the Channels tab at the bottom of QQ, with game, anime and fan communities that keep scrolling.</p>
-<h2>What Ripple for Android v0.1.29 does</h2>
-<p>Version 0.1.29 adds a "QQ · Channels" item to in-app limits, under WeChat · Mini Programs. When it is on, opening the Channels tab, Popular channels, a channel chat or a channel post is blocked. QQ chats, groups and contacts keep working. You can block right away or allow a few minutes first. If you are blocked on the Channels tab, you go back to QQ Chats. If you opened a channel from another page, you go back to that page.</p>
-<h2>For yourself</h2>
-<p>Turn on QQ · Channels with a few minutes allowed, so you can check one post and then get pushed out. Making the rule looser needs a wait of 15 minutes by default (30 minutes, 1 hour or 2 hours can be chosen) or an unlock code, which gives the urge time to pass.</p>
-<h2>For a child</h2>
-<p>Choose block right away, keep the unlock code yourself and turn on strict mode. On Android 11 and later, Anti-Uninstall stops the app from being removed, and Ripple also resists changing the clock. The class group and private chats stay usable, so the child can still get homework messages. Tell the child which part is limited and why.</p>
-<h2>What was tested</h2>
-<p>On an OPPO phone I tested the Channels tab and opening a channel from Contacts. Both were blocked, and chats and groups were not blocked by mistake. Popular channels, channel chats and posts were only checked in tests with page samples taken from the phone. A future QQ update may need changes on my side.</p>
-<h2>iPhone</h2>
-<p>This is Android only. Ripple for iPhone is still v0.1.5 (iOS 16 or later). It can block the whole QQ app during time windows you choose, prevent deleting apps, resist clock changes and use an unlock code. It cannot limit only the Channels part of QQ.</p>
+<h1>How to block QQ Channels on Android without blocking QQ chats</h1>
+<p>I am the developer of Ripple, a free app blocker with no ads, no subscription and no account, so keep that in mind. Many students need QQ for class groups and homework notices, and many adults use QQ groups for work. Blocking the whole QQ app is rarely practical. Most wasted time happens inside the Channels tab at the bottom of QQ, where game, anime and fan communities keep scrolling.</p>
+
+<div class="box">
+<strong>Short answer:</strong> In Ripple for Android (v0.1.44, Android 8.0+), turn on <strong>QQ · Channels</strong> under in-app limits (below WeChat · Mini Programs). Choose to block right away or allow a few minutes first. Opening the Channels tab, Popular channels, a channel chat or a channel post is blocked, while QQ chats, groups and contacts keep working. Blocking on the Channels tab returns you to QQ Chats; opening a channel from another screen returns you to the previous page.
+</div>
+
+<h2>Common workarounds and how Ripple (Android v0.1.44) handles them</h2>
+<table>
+<thead><tr><th>Common workaround</th><th>Ripple Android v0.1.44 behavior</th></tr></thead>
+<tbody>
+<tr><td>Scrolling QQ Channels while QQ chats must stay open for school or work</td><td>QQ · Channels blocks the Channels tab, Popular channels, channel chats and channel posts either immediately or after a few minutes, while keeping private chats, groups and contacts usable.</td></tr>
+<tr><td>Switching from QQ Channels to short videos, WeChat feeds or browser sites</td><td>Separate in-app switches cover WeChat Channels, Moments and Mini Programs plus Reels and Shorts feeds, and Android Chrome supports blocking up to 100 website domains you add.</td></tr>
+<tr><td>Killing Ripple or restarting the phone to clear today's usage</td><td>In v0.1.44, today's per-app usage is preserved across process kills and device restarts, so rebooting does not clear today's timer back to 0 minutes.</td></tr>
+<tr><td>Loosening the rule on impulse</td><td>Tightening a rule takes effect immediately. Loosening requires Wait a while (15 minutes default; 15m, 30m, 1h, 2h, 4h, 8h or 12h selectable in v0.1.44) or an unlock code (code-only mode 8 to 12 characters; strict mode allows at most 3 unlocks per day, with a 72-hour reset if forgotten).</td></tr>
+<tr><td>Opening QQ in split screen, a floating window or an external display</td><td>Ripple covers split screen, floating windows, external displays and app overlays, pauses audio when blocking, and runs an immediate re-scan when accessibility reconnects.</td></tr>
+<tr><td>Uninstalling Ripple, opening Settings or changing the system clock</td><td>Anti-Uninstall (Android 11+) intercepts uninstall screens and "Reset app preferences" confirmation dialogs. System Settings is blocked by default during active limits, schedules, Complete Lock and rest windows (keeping temporary pass-through for permission setup, advanced protection and accessibility recovery). Clock changes do not add extra time.</td></tr>
+</tbody>
+</table>
+
+<h2>For your own Android phone</h2>
+<p>Turn on <strong>QQ · Channels</strong> and either block it outright or allow a few minutes a day if you only want to check one post. Set Wait a while to 2, 4, 8 or 12 hours so an evening urge passes before you can turn the rule off, or hand an 8 to 12 character unlock code to a friend or family member. If the code is lost, you can request removal and wait 72 hours.</p>
+
+<h2>For a child's Android phone</h2>
+<p>Ripple has no cloud account and no remote management, so you set it up directly on the child's phone. Turn on <strong>QQ · Channels</strong> set to block right away, keep an 8 to 12 character unlock code yourself and turn on strict mode (at most 3 unlocks per day). Enable Anti-Uninstall on Android 11+ and keep bedtime schedules for standalone games and video apps. Class groups and direct messages remain accessible for homework notices. Tell the child which part is limited and why.</p>
+
+<h2>iPhone (v0.1.5)</h2>
+<p>In-app QQ Channels blocking is Android only. Ripple for iPhone is v0.1.5 (iOS 16 or later). It can block the whole QQ app during scheduled time windows, prevent deleting apps through Screen Time, resist clock changes and use an unlock code. It cannot limit only the Channels tab inside QQ.</p>
+
+<h2>What Ripple cannot do</h2>
+<ul>
+<li>Ripple runs locally on the installed device only, with no remote management, no account and no cross-device sync.</li>
+<li>No ordinary Android app can stop Android Safe Mode, a factory reset or USB debugging (ADB) removal.</li>
+<li>Web blocking on Android only blocks the specific website domains you add in Chrome (up to 100 domains), with no keyword filtering or adult content filter.</li>
+<li>Ripple is distributed via GitHub Releases and the official website, and is not on Google Play or F-Droid.</li>
+<li>A future QQ layout update may change how Channels pages appear and require a detection update.</li>
+</ul>
+
+<h2>Frequently asked questions</h2>
+<h3>Can I block QQ Channels without blocking QQ chats and class groups?</h3>
+<p>Yes on Android. Turn on QQ · Channels under in-app limits in Ripple Android v0.1.44. Chats, groups and contacts stay usable while the Channels tab, Popular channels, channel chats and channel posts are blocked.</p>
+
+<h3>Does killing Ripple or restarting the phone reset today's timer?</h3>
+<p>No. Ripple Android v0.1.44 preserves today's per-app usage across process kills and device restarts.</p>
+
+<h3>Can someone bypass the QQ Channels block in split screen or a floating window?</h3>
+<p>Ripple Android v0.1.44 masks split screen, floating windows, external displays and app overlays, pauses audio, and re-scans immediately when accessibility reconnects.</p>
+
+<h3>How can I stop myself or a child from turning off the QQ Channels limit?</h3>
+<p>Use Wait a while (15 minutes to 12 hours) or an 8 to 12 character unlock code with strict mode (at most 3 unlocks per day, 72-hour reset if forgotten), plus Anti-Uninstall on Android 11+.</p>
+
+<h3>Can Ripple for iPhone block only QQ Channels?</h3>
+<p>No. Ripple for iPhone v0.1.5 only blocks whole apps during scheduled time windows, plus Screen Time delete prevention, clock-change resistance and an unlock code.</p>
+
 <h2>Links</h2>
 <ul>
-<li><a href="https://ripplefocus.github.io/">Ripple website</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk">Latest Android APK</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest">Latest GitHub release</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa">iPhone v0.1.5 (.ipa)</a></li>
+<li><a href="https://ripplefocus.github.io/?ref=guides">Ripple website</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk?ref=guides">Latest Android APK (v0.1.44)</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest?ref=guides">Latest GitHub release</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa?ref=guides">iPhone v0.1.5 (.ipa)</a></li>
+<li><a href="../wechat-mini-games/">Block WeChat mini games without blocking WeChat</a></li>
 <li><a href="../qq-channels-zh/" lang="zh-CN">中文</a></li>
 </ul>
 <p><a href="../">More Ripple guides</a></p>

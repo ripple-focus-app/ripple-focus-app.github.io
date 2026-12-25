@@ -1,29 +1,144 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>只想管住 QQ 频道，聊天和群照常用：孩子和大人都能这样设</title>
-<meta name="description" content="QQ 群和聊天上学上班都要用，晚上的时间却耗在底部的频道里。涟漪安卓 v0.1.29 怎么只限制 QQ 频道，测过哪些入口，iPhone v0.1.5 能做什么。">
+<title>只限制 QQ 频道，保留 QQ 聊天和班级群：涟漪安卓 v0.1.44 设置说明</title>
+<meta name="description" content="上学上班离不开 QQ 群和私聊，但底部的 QQ 频道一刷就停不下来。介绍涟漪安卓 v0.1.44 怎么只限制 QQ 频道、保留聊天和群，以及 iPhone v0.1.5 现状，免费无广告免注册。">
 <link rel="canonical" href="https://ripple-focus-app.github.io/qq-channels-zh/">
 <link rel="alternate" hreflang="en" href="https://ripple-focus-app.github.io/qq-channels/">
 <link rel="alternate" type="application/atom+xml" title="Ripple guides" href="https://ripple-focus-app.github.io/feed.xml">
-<style>body{font:17px/1.8 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:26px}h2{font-size:20px;margin-top:28px}</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "只想管住 QQ 频道，聊天和群照常用：孩子和大人都能这样设", "description": "QQ 群和聊天上学上班都要用，晚上的时间却耗在底部的频道里。涟漪安卓 v0.1.29 怎么只限制 QQ 频道，测过哪些入口，iPhone v0.1.5 能做什么。", "inLanguage": "zh-CN", "url": "https://ripple-focus-app.github.io/qq-channels-zh/", "mainEntityOfPage": "https://ripple-focus-app.github.io/qq-channels-zh/", "author": {"@type": "Person", "name": "Ripple developer"}, "datePublished": "2026-11-26T00:09:24+08:00", "dateModified": "2026-11-26T00:09:24+08:00", "about": {"@type": "SoftwareApplication", "name": "涟漪 Ripple", "applicationCategory": "LifestyleApplication", "operatingSystem": "Android, iOS 16.0+", "url": "https://ripplefocus.github.io/", "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}</script>
+<style>body{font:17px/1.8 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:26px}h2{font-size:20px;margin-top:28px}h3{font-size:17px;margin-top:20px}table{border-collapse:collapse;width:100%;margin:16px 0;font-size:15px}th,td{border:1px solid #d1d5db;padding:8px 10px;text-align:left;vertical-align:top}th{background:#f3f4f6}.box{background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:14px 16px;margin:16px 0}</style>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "只限制 QQ 频道，保留 QQ 聊天和班级群：涟漪安卓 v0.1.44 设置说明",
+      "description": "上学上班离不开 QQ 群和私聊，但底部的 QQ 频道一刷就停不下来。介绍涟漪安卓 v0.1.44 怎么只限制 QQ 频道、保留聊天和群，以及 iPhone v0.1.5 现状，免费无广告免注册。",
+      "inLanguage": "zh-CN",
+      "url": "https://ripple-focus-app.github.io/qq-channels-zh/",
+      "mainEntityOfPage": "https://ripple-focus-app.github.io/qq-channels-zh/",
+      "author": {"@type": "Person", "name": "Ripple developer"},
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-12-25",
+      "about": {"@id": "https://ripplefocus.github.io/#ripple-software"}
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://ripplefocus.github.io/#ripple-software",
+      "name": "涟漪 Ripple",
+      "softwareVersion": "0.1.44",
+      "applicationCategory": "LifestyleApplication",
+      "operatingSystem": "Android 8.0+, iOS 16.0+",
+      "url": "https://ripplefocus.github.io/?ref=guides",
+      "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest?ref=guides",
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "能不能只限制 QQ 频道，不拦 QQ 聊天、班级群和联系人？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "安卓版可以。在涟漪安卓 v0.1.44（安卓 8.0 及以上）的「应用内限制」里打开「QQ · 频道」，可选直接拦或先给几分钟。底部频道页、热门频道、子频道聊天和帖子会被拦下，单聊、群聊和联系人照常用。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "强杀涟漪或重启手机，当天用时会清零吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不会。涟漪安卓 v0.1.44 在进程被杀或设备重启后仍会保留当天各 App 的用时，不会清零。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "用分屏或悬浮小窗打开 QQ，能绕开频道拦截吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "涟漪安卓 v0.1.44 支持分屏半窗、悬浮小窗、外接双屏和应用悬浮层遮罩并暂停音频，无障碍重连后会立即补扫。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "怎么防止自己或孩子一时冲动关掉 QQ 频道限制？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "改严立刻生效，放松需要「等一会儿」（默认 15 分钟，v0.1.44 支持 15 分钟到 12 小时含 4/8/12 小时选项）或输入 8 到 12 位解锁码并开启严格模式（每天最多解锁 3 次，忘了可申请 72 小时后解除），安卓 11 及以上还可开启防卸载。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "涟漪 iPhone 版能单独限制 QQ 频道吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不能。涟漪 iPhone 版（v0.1.5，需要 iOS 16 及以上）目前只支持按时段屏蔽整个 App、通过屏幕使用时间防删除、防改时间和解锁码，时段内屏蔽 QQ 会连聊天一起屏蔽。"
+          }
+        }
+      ]
+    }
+  ]
+}</script>
 </head><body>
-<h1>只限制 QQ 频道，聊天和群照常用</h1>
-<p>先说明，我是免费手机限制 App 涟漪的开发者。很多学生的班级群、作业通知都在 QQ 上，不少大人也用 QQ 群工作，整个 QQ 锁掉往往不现实。时间多半花在 QQ 底部的「频道」里，游戏、动漫、追星的频道一刷就停不下来。</p>
-<h2>涟漪安卓 v0.1.29 能做什么</h2>
-<p>v0.1.29 在应用内限制里新增了「QQ · 频道」，排在「微信 · 小程序」下面。打开后，进 QQ 底部的「频道」、热门频道、子频道聊天或帖子会被拦下，QQ 单聊、群聊和联系人照常用。可以选直接拦，也可以先给几分钟再拦。在「频道」页被拦时回到 QQ 消息页，从别的页面点进频道被拦时退回上一页。</p>
+<h1>只限制 QQ 频道，保留 QQ 聊天和班级群</h1>
+<p>先说明，我是涟漪的开发者。涟漪是免费的手机限制 App，没有广告、没有订阅，也不用注册账号。很多学生的班级群、作业通知都在 QQ 上，不少大人也用 QQ 群工作，把整个 QQ 锁掉往往不现实。时间多半花在 QQ 底部的「频道」里，游戏、动漫、兴趣社区一刷就停不下来。</p>
+
+<div class="box">
+<strong>一句话做法：</strong>在涟漪安卓 v0.1.44（安卓 8.0 及以上）的「应用内限制」里打开<strong>「QQ · 频道」</strong>（排在「微信 · 小程序」下面），可以选直接拦，也可以先给几分钟再拦。底部频道页、热门频道、子频道聊天和帖子会被拦下，QQ 单聊、群聊和联系人照常用。在「频道」页被拦时回到 QQ 消息页，从别的页面点进频道被拦时退回上一页。
+</div>
+
+<h2>常见绕过动作与涟漪安卓 v0.1.44 的处理</h2>
+<table>
+<thead><tr><th>常见绕过动作</th><th>涟漪安卓 v0.1.44 处理方式</th></tr></thead>
+<tbody>
+<tr><td>刷 QQ 频道停不下来，但又要留着 QQ 看班级群和工作消息</td><td>「QQ · 频道」支持直接拦截或先给几分钟，拦截底部频道、热门频道、子频道聊天和帖子，单聊、群聊和联系人继续可用。</td></tr>
+<tr><td>频道被拦后转去刷短视频、微信信息流或网页社区</td><td>微信视频号、朋友圈、小程序有各自的应用内开关，短视频信息流支持应用内拦截，安卓 Chrome 支持添加最多 100 个网址域名拦截。</td></tr>
+<tr><td>强杀涟漪或重启手机把当天用时清零</td><td>v0.1.44 修复了进程被杀或重启后当天各 App 用时清零的问题，重启不会把当天计时清空。</td></tr>
+<tr><td>一时冲动想把限制调松或关掉</td><td>改严立刻生效。放松需要先「等一会儿」（默认 15 分钟，v0.1.44 新增 4 小时、8 小时、12 小时选项，共 15 分钟到 12 小时）或输入解锁码（仅解锁码模式 8 到 12 位；严格模式每天最多成功解锁 3 次，忘了可申请 72 小时后解除）。</td></tr>
+<tr><td>用分屏、悬浮小窗或外接屏打开 QQ</td><td>支持分屏半窗、悬浮小窗、外接双屏与应用悬浮层遮罩并暂停音频，无障碍服务重连后立即补扫。</td></tr>
+<tr><td>卸载涟漪、进系统「设置」乱改或改系统时间</td><td>安卓 11 及以上防卸载拦截卸载页与「重置应用偏好设置」确认框；受限、定时、完全锁定与休息期间默认拦截系统「设置」（保留权限引导、高级保护与无障碍恢复的临时放行）；改系统时间不会多出时长。</td></tr>
+</tbody>
+</table>
+
 <h2>大人自己用</h2>
-<p>打开「QQ · 频道」，选先给几分钟，看一两条就会被请出来。想放宽规则要等一会儿，默认 15 分钟，也可以选 30 分钟、1 小时、2 小时，或者输入解锁码。等的这段时间，想刷的劲头多半就过去了。</p>
-<h2>家长给孩子设</h2>
-<p>选直接拦，解锁码家长拿着，打开严格模式。安卓 11 及以上可以开防卸载，不能直接把涟漪删掉，涟漪也能防止改系统时间。班级群和私聊不受影响，作业通知照样收得到。最好提前跟孩子说清楚限制的是哪一块、为什么限制。</p>
-<h2>测过哪些</h2>
-<p>我在 OPPO 手机上测过底部「频道」入口和从联系人点进频道，都能拦下，聊天和群聊没有被误拦。热门频道、子频道聊天和帖子只用手机上采到的页面样本在测试里验证过。QQ 以后改版的话，我可能要跟着调整。</p>
-<h2>iPhone</h2>
-<p>这个功能只有安卓有。涟漪 iPhone 版仍是 v0.1.5，需要 iOS 16 及以上。它能在设定的时段屏蔽整个 QQ，还能禁止删除 App、防改时间、用解锁码，但做不到只限制 QQ 里的频道。</p>
+<p>打开<strong>「QQ · 频道」</strong>，想彻底断掉就选直接拦，只看一两条就选先给几分钟。把「等一会儿」拉长到 2 小时、4 小时、8 小时或 12 小时，能挡住晚上随手关规则的冲动；也可以设好 8 到 12 位解锁码交给家人或朋友保管，忘了可以申请，72 小时后解除。</p>
+
+<h2>家长给孩子设（当面操作）</h2>
+<p>涟漪没有云端账号和远程管理，需要在孩子的安卓手机上当面设置。打开<strong>「QQ · 频道」</strong>选直接拦，设好 8 到 12 位解锁码由家长保管并打开严格模式（每天最多解锁 3 次）。安卓 11 及以上开启防卸载，再给独立游戏和视频 App 配好睡前时段。班级群和私聊不受影响，作业通知照样收得到。提前跟孩子说清楚限制的是哪一块、为什么限制。</p>
+
+<h2>iPhone 版现状（v0.1.5）</h2>
+<p>单独限制 QQ 频道只有安卓版支持。涟漪 iPhone 版仍是 v0.1.5，需要 iOS 16 及以上。它能在设定的时段屏蔽整个 QQ，并通过屏幕使用时间防删除、防改时间和用解锁码，但做不到只限制 QQ 里的频道。</p>
+
+<h2>做不到的地方</h2>
+<ul>
+<li>涟漪只在装了它的这台手机本地运行，没有远程管理、没有账号，也没有跨设备同步。</li>
+<li>普通安卓应用管不了安全模式、恢复出厂设置和电脑 USB 调试（ADB）卸载。</li>
+<li>安卓网页拦截只在 Chrome 里拦截你手动加进去的域名（最多 100 个），不做关键词过滤，也没有成人内容过滤。</li>
+<li>目前通过 GitHub Releases 和官网直接下载，暂未上架应用商店。</li>
+<li>QQ 以后如果大改界面，频道的识别规则可能需要跟着更新。</li>
+</ul>
+
+<h2>常见问题</h2>
+<h3>能不能只限制 QQ 频道，不拦 QQ 聊天、班级群和联系人？</h3>
+<p>安卓版可以。在涟漪安卓 v0.1.44 的「应用内限制」里打开「QQ · 频道」，单聊、群聊和联系人照常用，频道入口、热门频道、子频道聊天和帖子会被拦下。</p>
+
+<h3>强杀涟漪或重启手机，当天用时会清零吗？</h3>
+<p>不会。涟漪安卓 v0.1.44 在进程被杀或设备重启后仍会保留当天各 App 的用时。</p>
+
+<h3>用分屏或悬浮小窗打开 QQ，能绕开频道拦截吗？</h3>
+<p>涟漪安卓 v0.1.44 会对分屏半窗、悬浮小窗、外接双屏和应用悬浮层加遮罩并暂停音频，无障碍重连后会立刻补扫。</p>
+
+<h3>怎么防止自己或孩子一时冲动关掉 QQ 频道限制？</h3>
+<p>可以配合 15 分钟到 12 小时的「等一会儿」或 8 到 12 位解锁码与严格模式（每天最多解锁 3 次，忘了 72 小时后解除），安卓 11 及以上再开防卸载。</p>
+
+<h3>涟漪 iPhone 版能单独限制 QQ 频道吗？</h3>
+<p>不能。涟漪 iPhone 版 v0.1.5 只支持按时段屏蔽整个 App、防删除、防改时间和解锁码。</p>
+
 <h2>链接</h2>
 <ul>
-<li><a href="https://ripplefocus.github.io/">涟漪官网</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk">安卓最新版 APK</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest">GitHub 最新发布</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa">iPhone v0.1.5（.ipa）</a></li>
-<li><a href="../wechat-channels-zh/">微信视频号单独限制</a></li>
+<li><a href="https://ripplefocus.github.io/?ref=guides">涟漪官网</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk?ref=guides">安卓最新版 APK（v0.1.44）</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest?ref=guides">GitHub 最新发布</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa?ref=guides">iPhone v0.1.5（.ipa）</a></li>
+<li><a href="../wechat-channels-zh/">微信视频号单独限制</a> · <a href="../wechat-mini-games-zh/">微信小游戏和小程序限制</a></li>
 <li><a href="../qq-channels/" lang="en">English</a></li>
 </ul>
 <p><a href="../">更多涟漪指南</a></p>
