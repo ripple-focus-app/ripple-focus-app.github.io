@@ -1,36 +1,138 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>One more episode of a short drama: limiting short drama apps on Android and iPhone (for yourself and for a child who watches them in bed)</title>
-<meta name="description" content="Short drama episodes last one or two minutes and the next one starts by itself, so an evening can go by fast. How to give short drama apps a daily time, an open count limit and a bedtime cutoff with Ripple on Android, a setup for a child who watches them in bed, and what Ripple for iPhone v0.1.5 can do.">
+<title>How to limit short drama apps on Android (free, v0.1.44)</title>
+<meta name="description" content="Set a daily time limit, open count cap and bedtime cutoff for short drama apps on Android with Ripple v0.1.44 (and iPhone v0.1.5). Covers WeChat mini programs, Chrome domains, restart-safe usage and strict mode, free with no ads or account.">
 <link rel="canonical" href="https://ripple-focus-app.github.io/short-drama-apps/">
 <link rel="alternate" hreflang="zh-CN" href="https://ripple-focus-app.github.io/short-drama-apps-zh/">
 <link rel="alternate" type="application/atom+xml" title="Ripple guides" href="https://ripple-focus-app.github.io/feed.xml">
-<style>body{font:17px/1.6 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:28px}h2{font-size:21px;margin-top:28px}</style></head><body>
-<h1>One more episode of a short drama</h1>
-<p>I make Ripple, a free app blocker for Android and iPhone with no ads and no account, so keep that in mind. Short drama apps cut a story into episodes of a minute or two, end each one on a cliffhanger and start the next one automatically. Each episode feels too short to count, which is why a hundred of them can fill a whole evening.</p>
-<h2>Check how much it really is</h2>
-<p>Open the usage page and look at the last 7 days for the short drama apps: minutes per day and how many times they were opened. A long daily total points to a daily time. Many short visits during the day point to an open count limit.</p>
-<h2>On Android (v0.1.31)</h2>
+<style>body{font:17px/1.6 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:28px}h2{font-size:21px;margin-top:28px}h3{font-size:18px;margin-top:20px}table{border-collapse:collapse;width:100%;margin:16px 0;font-size:15px}th,td{border:1px solid #d1d5db;padding:8px 10px;text-align:left;vertical-align:top}th{background:#f3f4f6}.box{background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:14px 16px;margin:16px 0}</style>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "How to limit short drama apps on Android (free, v0.1.44)",
+      "description": "Set a daily time limit, open count cap and bedtime cutoff for short drama apps on Android with Ripple v0.1.44 (and iPhone v0.1.5). Covers WeChat mini programs, Chrome domains, restart-safe usage and strict mode, free with no ads or account.",
+      "inLanguage": "en",
+      "url": "https://ripple-focus-app.github.io/short-drama-apps/",
+      "mainEntityOfPage": "https://ripple-focus-app.github.io/short-drama-apps/",
+      "author": {"@type": "Person", "name": "Ripple developer"},
+      "datePublished": "2026-11-28",
+      "dateModified": "2026-12-26",
+      "about": {"@id": "https://ripplefocus.github.io/#ripple-software"}
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://ripplefocus.github.io/#ripple-software",
+      "name": "Ripple",
+      "softwareVersion": "0.1.44",
+      "applicationCategory": "LifestyleApplication",
+      "operatingSystem": "Android 8.0+, iOS 16.0+",
+      "url": "https://ripplefocus.github.io/?ref=guides",
+      "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest?ref=guides",
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How can I stop binge-watching short drama apps late at night on Android for free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In Ripple for Android v0.1.44 (Android 8.0+), put your short drama apps into a shared daily time limit (optionally different by weekday), cap daily opens, and add a night schedule such as 23:00 to 07:00. Enable Strict Mode with an 8 to 12 character unlock code and uninstall protection on Android 11+."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can Ripple limit short dramas inside WeChat mini programs or mobile browsers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes on Android v0.1.44. Ripple can limit WeChat mini programs, Channels and Moments separately while normal WeChat chats keep working. For browser viewing, Ripple supports blocking up to 100 manually added website domains in Android Chrome."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does force-stopping Ripple or restarting the phone reset my daily short drama limit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. In Android v0.1.44, daily usage totals are preserved across background kills and device restarts, and changing the system clock back does not restore blocked time."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can Ripple block in-app episode purchases or memberships in short drama apps?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Ripple only blocks or limits app access and supported domains. To prevent accidental or child spending, disable payments or require password confirmation inside the app store and phone payment settings."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What can Ripple for iPhone v0.1.5 do for short drama apps?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ripple for iPhone v0.1.5 (iOS 16+) supports blocking selected apps during time windows, uninstall protection via Screen Time, clock-change resistance and an unlock code. It does not yet include daily time limits, open count limits, in-app section controls or domain blocking."
+          }
+        }
+      ]
+    }
+  ]
+}</script></head><body>
+<h1>How to limit short drama apps on Android (free, v0.1.44)</h1>
+<p>Disclosure: I am the developer of <a href="https://ripplefocus.github.io/?ref=guides">Ripple</a>, a free app blocker for Android (v0.1.44, Android 8.0+) and iPhone (v0.1.5, iOS 16.0+) with no ads, no account and offline local rules.</p>
+
+<div class="box">
+<strong>Short answer:</strong> Short drama episodes last one or two minutes and auto-play the next cliffhanger, so willpower alone rarely stops a binge. On Android v0.1.44, combine a shared daily time limit across all short drama and video apps, a daily open count cap, a bedtime block window, and Strict Mode (8 to 12 character unlock code, up to 3 successful unlocks per day with 72-hour reset) plus uninstall protection on Android 11+.
+</div>
+
+<h2>Why short drama apps eat whole evenings</h2>
+<p>Each episode feels too brief to count, and auto-play removes the pause between episodes. Open Ripple's usage view and check the past 7 days for your short drama apps: total minutes per day and how many times you opened them. High daily minutes call for a shared daily time budget; frequent short visits throughout the day call for a daily open count limit and a brief pause before opening.</p>
+
+<h2>Common workarounds and how Ripple for Android v0.1.44 handles them</h2>
+<table>
+<thead><tr><th>Habit or workaround</th><th>How Ripple Android v0.1.44 handles it</th></tr></thead>
+<tbody>
+<tr><td>Switching from one short drama app to another</td><td>Put several short drama and video apps under one shared daily time pool; weekday and special-day budgets can differ (for example, more on Friday night than Tuesday).</td></tr>
+<tr><td>Watching short dramas inside WeChat mini programs, Reels or Shorts</td><td>Limit WeChat mini programs, WeChat Channels, Moments, QQ Channels, and Instagram Reels / YouTube Shorts feeds separately while keeping normal chats usable.</td></tr>
+<tr><td>Opening short drama websites in Android Chrome</td><td>Add up to 100 website domains manually to Chrome domain blocking.</td></tr>
+<tr><td>Loosening a rule on impulse late at night</td><td>Use Wait-a-While delays from 15 minutes up to 12 hours (including 4, 8 and 12 hour options), or turn on Strict Mode where only an 8 to 12 character unlock code works (at most 3 successful unlocks per day, with a 72-hour reset).</td></tr>
+<tr><td>Killing the app in recents, restarting the phone, or rolling back the clock</td><td>v0.1.44 keeps today's recorded usage after process kills or reboots, re-scans when Accessibility reconnects, and resists system clock changes.</td></tr>
+<tr><td>Using split-screen, floating windows or external displays</td><td>Ripple covers split-screen, freeform/mini windows and external displays with a blocking overlay and pauses audio playback.</td></tr>
+<tr><td>Opening Settings to disable permissions or uninstall Ripple</td><td>Blocks system Settings by default; on Android 11+, uninstall protection intercepts uninstall screens and the "Reset app preferences" confirmation dialog.</td></tr>
+</tbody>
+</table>
+
+<h2>Practical setup for adults</h2>
+<ol>
+<li>Group all installed short drama apps (plus any backup video apps) into one shared daily time limit, such as 30 minutes on workdays and 60 minutes on weekends.</li>
+<li>Add a daily open count cap (for example, 3 opens per day) so you watch in one planned block instead of checking between tasks.</li>
+<li>Set a night schedule from your target bedtime to morning, such as 23:00 to 07:00, and optionally use Ripple's built-in local sleep sounds and slow breathing guide when putting the phone down.</li>
+<li>Set a longer Wait-a-While delay (such as 4 or 8 hours) or enable Strict Mode with an unlock code stored away from your bed.</li>
+<li>On Chinese OEM phones (Xiaomi, OPPO, vivo, Honor, Samsung), follow the <a href="https://ripplefocus.github.io/keep-alive-guide/?ref=guides">keep-alive setup guide</a> so the system does not stop the Accessibility service overnight.</li>
+</ol>
+
+<h2>For a child who watches short dramas in bed</h2>
+<p>On the child's Android phone, agree face-to-face on a daily time limit for short drama apps and set a night schedule starting at bedtime. Keep the 8 to 12 character unlock code yourself, turn on Strict Mode, and enable uninstall protection on Android 11+. Many short drama apps sell episodes or memberships; Ripple cannot block in-app purchases or payments, so turn off payments or require authentication in the phone's payment settings. Ripple has no account and no remote management, so any rule change is done directly on the child's phone.</p>
+
+<h2>iPhone status (v0.1.5)</h2>
+<p>Ripple for iPhone is v0.1.5 and requires iOS 16 or later. It supports blocking chosen apps during time windows, preventing app deletion through Screen Time, clock-change resistance and an unlock code. It does not have daily time limits, open count limits, in-app mini program controls or website blocking, so on iPhone the bedtime schedule does the main work.</p>
+
+<h2>Honest limitations</h2>
 <ul>
-<li>A daily time for each short drama app, which can differ by weekday, so a Friday night can get more than a Tuesday.</li>
-<li>A limit on how many times an app opens per day.</li>
-<li>One daily total for several apps, so switching to another short drama app or a video app keeps counting.</li>
-<li>A night schedule, for example 23:00 to 07:00, when the apps do not open at all.</li>
-<li>Loosening a rule means waiting 15 minutes by default, or 30 minutes, 1 hour or 2 hours, or entering the unlock code. In strict mode only the unlock code works, at most 3 successful unlocks a day.</li>
-<li>Setting the phone clock back does not give the time back. Uninstall protection is available on Android 11 and later.</li>
-<li>Some short dramas run inside WeChat mini programs. Ripple on Android can limit WeChat mini programs separately while WeChat chat keeps working.</li>
+<li>No remote parental control, cloud sync, account system or desktop client.</li>
+<li>Cannot block in-app purchases, episode unlocks or subscriptions.</li>
+<li>Website blocking on Android applies to manually added domains in Chrome (up to 100 domains), not other browsers.</li>
+<li>Like any regular Android app, Ripple is hard to bypass on impulse, though Safe Mode, factory reset, ADB/USB debugging, or switching to another device without Ripple can still bypass it.</li>
+<li>Not yet listed on Google Play or F-Droid; distributed via the official website and GitHub Releases.</li>
 </ul>
-<h2>For a child who watches in bed</h2>
-<p>On the child&#39;s Android phone, agree on a daily time for the short drama apps and add a night window that starts at bedtime, then keep the unlock code yourself. Many short drama apps sell episodes or memberships. Ripple does not handle payments, so turn off payments in the app or in the phone&#39;s payment settings. There is no remote control, so changes are made on the child&#39;s phone.</p>
-<h2>iPhone</h2>
-<p>Ripple for iPhone is v0.1.5 and needs iOS 16 or later. It blocks chosen apps during time windows, prevents deleting apps through Screen Time, resists clock changes and has an unlock code. It has no daily times and no open count limits, so on iPhone the night window does the work.</p>
-<h2>What it cannot do</h2>
-<p>Ripple only covers the phone it is installed on and covers browsers only for website domains you add on Android, so add short drama sites you watch in a browser. A tablet without Ripple is not covered. It is not in app stores yet and is installed from the website.</p>
+
 <h2>Links</h2>
 <ul>
-<li><a href="https://ripplefocus.github.io/">Ripple website</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk">Latest Android APK</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest">Latest GitHub release</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa">iPhone v0.1.5 (.ipa)</a></li>
-<li><a href="../short-drama-apps-zh/" lang="zh-CN">中文</a></li>
+<li><a href="https://ripplefocus.github.io/?ref=guides">Ripple official website</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk?ref=guides">Latest Android APK (v0.1.44)</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest?ref=guides">GitHub Releases</a></li>
+<li><a href="https://ripplefocus.github.io/keep-alive-guide/?ref=guides">Android keep-alive guide</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa?ref=guides">iPhone v0.1.5 (.ipa)</a></li>
+<li><a href="../short-drama-apps-zh/" lang="zh-CN">中文版</a></li>
 </ul>
 <p><a href="../">More Ripple guides</a></p>
 </body></html>

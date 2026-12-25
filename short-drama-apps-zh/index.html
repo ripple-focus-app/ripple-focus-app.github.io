@@ -1,36 +1,138 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>短剧一集接一集停不下来：安卓和 iPhone 怎么限制短剧 App（自己用和孩子躲被窝看）</title>
-<meta name="description" content="短剧一集一两分钟，看完自动播下一集，一个晚上很快就没了。这篇讲怎么用涟漪安卓版给短剧 App 设每天时长、打开次数和睡前截止时间，孩子躲被窝看短剧怎么设，以及 iPhone 版 v0.1.5 能做什么。">
+<title>短剧一集接一集停不下来：安卓怎么限制短剧 App（免费，v0.1.44）</title>
+<meta name="description" content="短剧一集一两分钟且自动连播，很容易熬夜刷完一个晚上。本文介绍如何用涟漪安卓版 v0.1.44（及 iPhone v0.1.5）给短剧 App、微信小程序和 Chrome 网址设共用每日时长、打开次数、睡前时段与严格模式，免费无广告免注册。">
 <link rel="canonical" href="https://ripple-focus-app.github.io/short-drama-apps-zh/">
 <link rel="alternate" hreflang="en" href="https://ripple-focus-app.github.io/short-drama-apps/">
 <link rel="alternate" type="application/atom+xml" title="Ripple guides" href="https://ripple-focus-app.github.io/feed.xml">
-<style>body{font:17px/1.8 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:26px}h2{font-size:20px;margin-top:28px}</style></head><body>
-<h1>短剧一集接一集停不下来</h1>
-<p>先说明，我是涟漪的开发者，涟漪是免费的安卓和 iPhone 手机限制 App，没有广告，不用注册。短剧一集只有一两分钟，每集结尾卡在关键地方，下一集自动开始。每一集都短得不像在花时间，一百集看下来一个晚上就过去了。</p>
-<h2>先看看到底看了多少</h2>
-<p>打开用量页，看最近 7 天短剧 App 每天用了多少分钟、打开了几次。每天总时间长，就设每日时长；白天零零碎碎点开很多次，就限制打开次数。</p>
-<h2>安卓版怎么设（v0.1.31）</h2>
+<style>body{font:17px/1.8 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:26px}h2{font-size:20px;margin-top:28px}h3{font-size:17px;margin-top:20px}table{border-collapse:collapse;width:100%;margin:16px 0;font-size:15px}th,td{border:1px solid #d1d5db;padding:8px 10px;text-align:left;vertical-align:top}th{background:#f3f4f6}.box{background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:14px 16px;margin:16px 0}</style>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "短剧一集接一集停不下来：安卓怎么限制短剧 App（免费，v0.1.44）",
+      "description": "短剧一集一两分钟且自动连播，很容易熬夜刷完一个晚上。本文介绍如何用涟漪安卓版 v0.1.44（及 iPhone v0.1.5）给短剧 App、微信小程序和 Chrome 网址设共用每日时长、打开次数、睡前时段与严格模式，免费无广告免注册。",
+      "inLanguage": "zh-CN",
+      "url": "https://ripple-focus-app.github.io/short-drama-apps-zh/",
+      "mainEntityOfPage": "https://ripple-focus-app.github.io/short-drama-apps-zh/",
+      "author": {"@type": "Person", "name": "涟漪开发者"},
+      "datePublished": "2026-11-28",
+      "dateModified": "2026-12-26",
+      "about": {"@id": "https://ripplefocus.github.io/#ripple-software"}
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://ripplefocus.github.io/#ripple-software",
+      "name": "涟漪（Ripple）",
+      "softwareVersion": "0.1.44",
+      "applicationCategory": "LifestyleApplication",
+      "operatingSystem": "Android 8.0+, iOS 16.0+",
+      "url": "https://ripplefocus.github.io/?ref=guides",
+      "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest?ref=guides",
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CNY"}
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "安卓手机怎么防止晚上刷短剧停不下来？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "在涟漪安卓版 v0.1.44（Android 8.0+）里，可以把几个短剧和视频 App 放进同一个每日总时长（支持按星期或特殊日子分设），加上每日打开次数上限和夜间屏蔽时段（例如 23:00 到 07:00），再开启严格模式（8 到 12 位解锁码）和安卓 11+ 防卸载。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "在微信小程序或浏览器里看短剧也能拦吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "涟漪安卓版 v0.1.44 支持单独限制微信小程序、微信视频号、朋友圈、QQ 频道以及 Reels/Shorts 信息流，同时保留正常微信和 QQ 聊天；在安卓 Chrome 浏览器里，可以手动添加最多 100 个网站域名进行拦截。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "划掉后台或重启手机后，当天看短剧的时长会清零吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不会。安卓 v0.1.44 在进程被杀或手机重启后仍保留当天已用时长，无障碍重连后会补扫，把系统时间往回调也不会恢复时长。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "涟漪能禁止短剧 App 里的按集扣费或开会员吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不能。涟漪只负责限制打开 App 和支持的网站域名，管不了支付。需要防止自己冲动消费或孩子误充值，要在手机支付设置和应用商店里关闭免密支付或设支付密码。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "涟漪 iPhone 版 v0.1.5 限制短剧 App 能做到什么程度？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone 版 v0.1.5（需 iOS 16+）支持按时段屏蔽选中的 App、通过屏幕使用时间防卸载、防改时间和解锁码；暂不支持每日时长、打开次数、小程序单独限制和网址拦截，主要靠夜间时段控制。"
+          }
+        }
+      ]
+    }
+  ]
+}</script></head><body>
+<h1>短剧一集接一集停不下来：安卓怎么限制短剧 App（免费，v0.1.44）</h1>
+<p>先说明，我是<a href="https://ripplefocus.github.io/?ref=guides">涟漪（Ripple）</a>的开发者。涟漪是免费的安卓（v0.1.44，需 Android 8.0+）和 iPhone（v0.1.5，需 iOS 16.0+）手机限制工具，无广告，免注册，规则保存在本地离线运行。</p>
+
+<div class="box">
+<strong>一句话做法：</strong>短剧一集一两分钟、结尾卡在悬念处并自动播下一集，光靠自觉很难停手。在涟漪安卓版 v0.1.44 里，给所有短剧和视频 App 设一个共用每日总时长，加上每日打开次数上限和睡前屏蔽时段，再开启严格模式（8 到 12 位解锁码，每日最多成功解锁 3 次，72 小时重置）与安卓 11+ 防卸载。
+</div>
+
+<h2>先看最近 7 天到底看了多少</h2>
+<p>打开涟漪的用量页，看最近 7 天短剧 App 每天花了多少分钟、点开了多少次。单日总时长偏高，重点设共用每日时长；白天零碎点开很多次，重点限制每天打开次数并加打开前等待。</p>
+
+<h2>常见刷剧绕过动作与涟漪安卓 v0.1.44 处理方式</h2>
+<table>
+<thead><tr><th>常见情况或绕过动作</th><th>涟漪安卓 v0.1.44 的处理</th></tr></thead>
+<tbody>
+<tr><td>看完一个短剧 App，换另一个短剧或视频 App 继续看</td><td>多个 App 共用一个每日总时长，支持按星期和特殊日子分设（例如周五晚多一点、工作日少一点）。</td></tr>
+<tr><td>在微信小程序、视频号或短视频信息流里追短剧</td><td>可单独限制微信小程序、微信视频号、朋友圈、QQ 频道以及 Reels/Shorts 信息流，正常聊天不受影响。</td></tr>
+<tr><td>改用手机浏览器搜短剧网站看</td><td>支持在安卓 Chrome 里手动添加最多 100 个网站域名进行拦截。</td></tr>
+<tr><td>晚上上头时想临时放宽规则</td><td>「等一会儿」支持 15 分钟到 12 小时（含 4、8、12 小时档位）；开启严格模式后只能用 8 到 12 位解锁码，每天最多成功解锁 3 次，72 小时重置。</td></tr>
+<tr><td>清理后台、重启手机或把系统时间往回调</td><td>v0.1.44 在进程被杀或重启后当天用时不清零，无障碍重连自动补扫，支持防改时间。</td></tr>
+<tr><td>切分屏、小窗或外接显示器继续看</td><td>分屏、小窗和外接屏均会弹出悬浮层遮罩，并自动暂停媒体音频。</td></tr>
+<tr><td>进系统「设置」关权限、卸载涟漪或重置应用偏好</td><td>默认拦截系统「设置」；安卓 11+ 防卸载可拦截卸载页和「重置应用偏好设置」确认框。</td></tr>
+</tbody>
+</table>
+
+<h2>成年人自律怎么设</h2>
+<ol>
+<li>把手机里所有短剧 App 和常用视频 App 放进同一个每日总时长（比如工作日 30 分钟、周末 60 分钟）。</li>
+<li>加上每日打开次数上限（例如每天 3 次），避免白天工作间隙零碎点开。</li>
+<li>设一条睡前到早上的固定时段（例如 23:00 到 07:00）；睡前放下手机后，也可以用涟漪内置的本地助眠音和慢呼吸引导过渡。</li>
+<li>把「等一会儿」拉长到 4 小时或 8 小时，或者开严格模式，把解锁码写在卧室外面。</li>
+<li>小米、OPPO、vivo、荣耀、三星等机型请对照<a href="https://ripplefocus.github.io/keep-alive-guide/?ref=guides">安卓保活设置指南</a>做好后台锁定，减少夜间无障碍被系统杀掉。</li>
+</ol>
+
+<h2>家长给孩子设：防躲被窝熬夜看短剧</h2>
+<p>在孩子自己的安卓手机上，当面商量好短剧 App 每天的总时长，再加上从睡觉时间开始的夜间屏蔽时段。8 到 12 位解锁码由家长自己保管，打开严格模式和安卓 11+ 防卸载。很多短剧 App 会诱导按集充值或开通会员，涟漪管不了付费，需要在应用商店和手机支付设置里关闭免密支付。涟漪没有账号也没有远程管理，后续调整规则需要当面在孩子手机上改。</p>
+
+<h2>iPhone 版现状（v0.1.5）</h2>
+<p>涟漪 iPhone 版目前是 v0.1.5，需要 iOS 16 及以上。它支持按时段屏蔽选中的 App、通过屏幕使用时间防卸载、防改时间和解锁码。暂不支持每日时长、打开次数、微信小程序单独限制和网址拦截，因此在 iPhone 上主要靠夜间时段控制。</p>
+
+<h2>诚实说明：涟漪做不到的地方</h2>
 <ul>
-<li>给每个短剧 App 设每天的时长，可以按星期分开设，周五晚上多一点，周二少一点。</li>
-<li>限制每个 App 每天能打开几次。</li>
-<li>几个 App 共用一个每日总时长，换到别的短剧或视频 App 照样算时间。</li>
-<li>加一个夜里的时段，比如 23:00 到第二天 07:00，这段时间打不开。</li>
-<li>放松规则默认要等 15 分钟，也可以选 30 分钟、1 小时、2 小时，或者输解锁码。严格模式下只能用解锁码，每天最多成功解锁 3 次。</li>
-<li>把手机时间往回调，时长也不会回来。安卓 11 及以上可以打开防卸载。</li>
-<li>有些短剧是在微信小程序里看的。涟漪安卓版可以单独限制微信小程序，微信聊天照常能用。</li>
+<li>没有远程家长管理、云端同步、账号系统和桌面端。</li>
+<li>不能拦截 App 内充值、单集付费或会员扣款。</li>
+<li>网址拦截目前仅支持安卓 Chrome 里手动添加的域名（最多 100 个），不含其他浏览器。</li>
+<li>和所有普通安卓 App 一样，涟漪能做到很难一时冲动绕过，但安全模式、恢复出厂设置、ADB 调试或换用未安装涟漪的平板等情况仍可绕过。</li>
+<li>暂未上架 Google Play 或 F-Droid，通过官网和 GitHub Releases 下载安装。</li>
 </ul>
-<h2>孩子躲被窝看短剧</h2>
-<p>在孩子自己的安卓手机上，和孩子商量好短剧 App 每天看多久，再加一个从睡觉时间开始的夜间时段，解锁码家长留着。很多短剧 App 按集收费或卖会员，涟漪管不了付款，要在 App 里或手机支付设置里把付款关掉。涟漪没有远程管理，改规则要在孩子手机上改。</p>
-<h2>iPhone</h2>
-<p>涟漪 iPhone 版是 v0.1.5，需要 iOS 16 及以上，能按时段屏蔽选中的 App，通过屏幕使用时间禁止删除 App，防改时间，用解锁码。没有每日时长和打开次数限制，所以在 iPhone 上靠夜里的时段。</p>
-<h2>做不到的</h2>
-<p>涟漪只管装了它的这台手机，在浏览器里看短剧，安卓版要把那个网站加进「限制网址」才管得到，iPhone 版没有这个功能，没装涟漪的平板也管不到。它还没有上架应用商店，要从官网下载安装。</p>
-<h2>链接</h2>
+
+<h2>相关链接</h2>
 <ul>
-<li><a href="https://ripplefocus.github.io/">涟漪官网</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk">安卓最新版 APK</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest">GitHub 最新发布</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa">iPhone v0.1.5（.ipa）</a></li>
-<li><a href="../short-drama-apps/" lang="en">English</a></li>
+<li><a href="https://ripplefocus.github.io/?ref=guides">涟漪官网</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk?ref=guides">安卓最新版 APK（v0.1.44）</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest?ref=guides">GitHub Releases</a></li>
+<li><a href="https://ripplefocus.github.io/keep-alive-guide/?ref=guides">安卓保活指南</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa?ref=guides">iPhone v0.1.5（.ipa）</a></li>
+<li><a href="../short-drama-apps/" lang="en">English version</a></li>
 </ul>
 <p><a href="../">更多涟漪指南</a></p>
 </body></html>
