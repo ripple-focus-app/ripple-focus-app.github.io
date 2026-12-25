@@ -1,25 +1,143 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>只关微信视频号和朋友圈，聊天和支付照常用：大人和孩子的安卓设置（附 iPhone 能做什么）</title>
-<meta name="description" content="微信不能卸载，可视频号一刷就停不下来。这篇讲安卓上怎么只拦视频号、朋友圈，微信聊天、红包和扫码支付照常用，成年人和家长分开说，也说清楚 iPhone 版做不到哪些。">
+<title>只关微信视频号和朋友圈，聊天和支付照常用：大人和孩子的安卓设置（v0.1.44）</title>
+<meta name="description" content="微信不能卸载，可视频号和朋友圈一刷就停不下来。这篇讲涟漪安卓 v0.1.44 怎么只拦微信视频号和朋友圈，保留聊天、语音、红包和扫码支付，大人自律和家长当面设置分开说，并写清 iPhone v0.1.5 的能力边界。">
 <link rel="canonical" href="https://ripple-focus-app.github.io/wechat-channels-zh/">
-<style>body{font:17px/1.7 system-ui,"PingFang SC","Microsoft YaHei",sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:28px}h2{font-size:21px;margin-top:28px}</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "只关微信视频号和朋友圈，聊天和支付照常用：大人和孩子的安卓设置（附 iPhone 能做什么）", "description": "微信不能卸载，可视频号一刷就停不下来。这篇讲安卓上怎么只拦视频号、朋友圈，微信聊天、红包和扫码支付照常用，成年人和家长分开说，也说清楚 iPhone 版做不到哪些。", "inLanguage": "zh-CN", "url": "https://ripple-focus-app.github.io/wechat-channels-zh/", "mainEntityOfPage": "https://ripple-focus-app.github.io/wechat-channels-zh/", "author": {"@type": "Person", "name": "Ripple developer"}, "datePublished": "2026-11-21T07:02:54+08:00", "dateModified": "2026-11-21T07:02:54+08:00", "about": {"@type": "SoftwareApplication", "name": "涟漪 Ripple", "applicationCategory": "LifestyleApplication", "operatingSystem": "Android, iOS 16.0+", "url": "https://ripplefocus.github.io/", "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}</script>
+<link rel="alternate" type="application/atom+xml" title="Ripple guides" href="https://ripple-focus-app.github.io/feed.xml">
+<style>body{font:17px/1.8 system-ui,"PingFang SC","Microsoft YaHei",sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:26px}h2{font-size:20px;margin-top:28px}h3{font-size:17px;margin-top:20px}table{border-collapse:collapse;width:100%;margin:16px 0;font-size:15px}th,td{border:1px solid #d1d5db;padding:8px 10px;text-align:left;vertical-align:top}th{background:#f3f4f6}.box{background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:14px 16px;margin:16px 0}</style>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "只关微信视频号和朋友圈，聊天和支付照常用：大人和孩子的安卓设置（v0.1.44）",
+      "description": "微信不能卸载，可视频号和朋友圈一刷就停不下来。这篇讲涟漪安卓 v0.1.44 怎么只拦微信视频号和朋友圈，保留聊天、语音、红包和扫码支付，大人自律和家长当面设置分开说，并写清 iPhone v0.1.5 的能力边界。",
+      "inLanguage": "zh-CN",
+      "url": "https://ripple-focus-app.github.io/wechat-channels-zh/",
+      "mainEntityOfPage": "https://ripple-focus-app.github.io/wechat-channels-zh/",
+      "author": {
+        "@type": "Person",
+        "name": "Ripple developer"
+      },
+      "datePublished": "2026-11-21T07:02:54+08:00",
+      "dateModified": "2026-12-25T08:15:00+08:00",
+      "about": {
+        "@id": "https://ripplefocus.github.io/#ripple-software"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://ripplefocus.github.io/#ripple-software",
+      "name": "涟漪 Ripple",
+      "softwareVersion": "0.1.44",
+      "applicationCategory": "LifestyleApplication",
+      "operatingSystem": "Android 8.0+, iOS 16.0+",
+      "url": "https://ripplefocus.github.io/?ref=guides",
+      "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest?ref=guides",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "安卓上怎么只拦微信视频号和朋友圈，不影响微信聊天和支付？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "在涟漪安卓 v0.1.44 中分别打开微信视频号和朋友圈的页面拦截开关即可。微信本身不会被屏蔽，日常聊天、语音视频通话、收发红包、扫码付款和小程序照常使用。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "从公众号文章或聊天里点进视频号也能拦住吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "涟漪会结合系统使用记录识别从公众号文章里点开的视频号页面并退回，退出可能会慢一两秒。嵌在公众号文章正文里直接播放的视频目前拦不到。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "想临时把视频号放开怎么办，会不会随手一关就失效？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "规则改严立刻生效，改松必须经过「等一会儿」（默认 15 分钟，v0.1.44 可选 15/30 分钟和 1/2/4/8/12 小时）或输入解锁码（仅解锁码模式 8 到 12 位；严格模式每天最多用 3 次，忘记可申请 72 小时后重置）。安卓 11 及以上开启防卸载还会拦截卸载页、「重置应用偏好设置」确认框和系统「设置」。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "iPhone 上也能只关微信视频号吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不能。涟漪 iPhone 版目前是 v0.1.5（需 iOS 16 及以上），只能按时段屏蔽整个 App，加上防删除、防改时间和解锁码，不支持只拦微信内部的视频号或朋友圈。"
+          }
+        }
+      ]
+    }
+  ]
+}</script>
 </head><body>
-<h1>只关微信视频号和朋友圈，聊天照常用</h1>
-<p>我是涟漪（Ripple）的开发者，涟漪是一个免费的手机自律和限制 App。微信没法卸载，工作群、家人和付款都在里面。麻烦的是视频号，本来回条消息，顺手点进去就是一个小时。家里老人和孩子也一样，孩子要用微信和老师、同学联系，可一进视频号就出不来。系统自带的应用限额只能管整个微信，时间一到聊天也用不了。</p>
-<h2>成年人：给自己只关视频号</h2>
-<p>涟漪安卓版现在是 v0.1.21，需要安卓 8.0 及以上。在「每日时长」页顶部有「微信 · 视频号」和「微信 · 朋友圈」两个开关。打开以后，一点进视频号或朋友圈，涟漪会自动按返回退出来，聊天、红包、扫码支付和小程序都不受影响。也可以设成「先给几分钟」，用完弹出「时间到了」页面。</p>
-<p>想关掉开关时要等 15 分钟，或者输入解锁码。晚上想刷的那股劲，很多时候等上 15 分钟就过去了。觉得自己还是会去等，可以把解锁码交给家人或朋友保管。</p>
-<p>v0.1.21 修了从公众号文章里点开视频号拦不住的问题，改成同时看系统的使用记录，退出会慢一两秒。这个修复目前只在模拟器上测过，还没在真机上用真实微信测。文章里直接播放的视频暂时拦不到。</p>
-<h2>家长：孩子手机上只留聊天</h2>
-<p>在孩子的手机上打开同样的开关，解锁码你自己留着。打开严格模式以后，放松规则只能输解锁码，每天最多成功用 3 次，同时会打开防卸载，需要安卓 11 及以上。涟漪按开机以后的时间计时，改手机日期没用。解锁码忘了可以申请，72 小时后解除。涟漪没有远程管理，规则要在孩子手机上直接设。</p>
-<p>抖音、快手这类 App 可以另外设每天的时长，实在不想让孩子玩的游戏可以设 0 分钟。</p>
-<h2>iPhone 能做什么</h2>
-<p>涟漪 iPhone 版是 v0.1.5（iOS 16 及以上），没法只关视频号。它能按时段屏蔽整个 App，防删除、防改时间，也有解锁码。比如晚上 21:30 到早上 7:00 把短视频 App 整个挡住。微信这种要一直用的 App，在 iPhone 上就不太适合按时段挡。</p>
-<p>另外照实说：部分手机打开受限页面时可能会短暂露一下再退出；涟漪没有上架应用商店，要从官网下载安装。</p>
+<h1>只关微信视频号和朋友圈，聊天和支付照常用（安卓 v0.1.44）</h1>
+
+<div class="box">
+<strong>一句话回答：</strong>在涟漪安卓 v0.1.44（安卓 8.0 及以上，免费、无广告、无账号、离线运行）里打开微信视频号和朋友圈的单独拦截开关，点进去就会自动退回。微信聊天、语音、红包、扫码支付照常使用。iPhone 版（v0.1.5）目前不支持只拦 App 内单个页面，只能按时段屏蔽整个 App。
+</div>
+
+<p>很多人卸载了抖音、快手，结果每天晚上还是在微信视频号里刷掉一两个小时。微信又不能卸，工作群、家校通知、收付款全在里面。遇到这种情况，把微信整个锁住行不通，只拦里面的视频号和朋友圈才用得下去。</p>
+
+<h2>常见绕过动作与涟漪安卓 v0.1.44 的处理</h2>
+<table>
+<thead><tr><th>常见动作或绕过方式</th><th>涟漪安卓 v0.1.44 的处理</th></tr></thead>
+<tbody>
+<tr><td>从「发现」页点进视频号或朋友圈</td><td>单独打开视频号、朋友圈拦截开关，进入受限页面后自动退回，不影响聊天、转账、扫码支付和工作群消息。</td></tr>
+<tr><td>从公众号文章里点开视频号</td><td>结合系统使用记录识别并退回，退出可能会慢一两秒。嵌在文章正文里直接播放的视频暂时拦不到。</td></tr>
+<tr><td>忍不住想随手把拦截开关关掉</td><td>规则改严立刻生效，改松必须走「等一会儿」（默认 15 分钟，v0.1.44 可选 15/30 分钟和 1/2/4/8/12 小时）或输解锁码（仅解锁码模式 8 到 12 位；严格模式每天最多成功解锁 3 次，忘记可申请 72 小时重置）。</td></tr>
+<tr><td>强杀涟漪或重启手机，想清空当天用时</td><td>v0.1.44 修复了进程被杀或重启后当天各 App 用时清零显示 0 分钟的问题；无障碍服务重连后会立即补扫。</td></tr>
+<tr><td>分屏半窗、悬浮小窗、外接屏里偷偷刷</td><td>支持对分屏半窗、悬浮小窗、外接双屏和应用悬浮层加遮罩并暂停音频。</td></tr>
+<tr><td>想直接卸载涟漪或重置应用权限</td><td>安卓 11 及以上开启防卸载可拦截卸载页和「重置应用偏好设置」确认框，并默认拦截系统「设置」（仅保留权限引导、高级保护和无障碍恢复的临时放行）。</td></tr>
+<tr><td>手动改手机日期和时间跳过时段限制</td><td>支持防改时间，往前或往回调系统时钟无法跳过已设定的时段或时长规则。</td></tr>
+<tr><td>刷完视频号转去刷其他短视频或网页</td><td>同一套规则里可以顺带拦 Instagram Reels 与 YouTube Shorts 信息流，给抖音、快手、B站、小红书设每日时长、多应用共用总时长或 0 分钟彻底屏蔽，并可在安卓 Chrome 中手动拦最多 100 个域名。</td></tr>
+</tbody>
+</table>
+
+<h2>安卓：成年人自己用（v0.1.44）</h2>
+<p>如果你白天必须用微信联系工作，只想戒掉无意识点进视频号和朋友圈的习惯，建议这样配：</p>
 <ul>
-<li><a href="https://ripplefocus.github.io/block-short-videos/">官网：管住短视频、不耽误回消息的完整说明</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk">安卓最新版安装包</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest">GitHub 最新版本</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa">iPhone v0.1.5（.ipa）</a></li>
+<li><strong>只开页内拦截：</strong>在涟漪里单独开启微信视频号、朋友圈拦截，不把微信本身加入屏蔽名单。</li>
+<li><strong>把「等一会儿」时间拉长：</strong>平时可以选 15 分钟或 30 分钟；如果晚上总是撑过了 15 分钟继续刷，v0.1.44 可以把等待时长设成 1 小时、2 小时、4 小时、8 小时或 12 小时，睡前基本就不会再等下去。</li>
+<li><strong>叠加作息和限额：</strong>如果还会转头去刷其他短视频 App，可以加上夜间睡觉时段、打开次数限制、打开前等待 5 到 30 秒，或者给多个娱乐 App 设一个每日共用总时长，配合按星期限额与「特殊日子」假期安排；也可以先看本地 7 天和 30 天用量及近 7 天限额建议再定数字。</li>
+<li><strong>开启防卸载和后台保活：</strong>安卓 11 及以上打开防卸载，并按手机品牌做好电池无限制与后台锁卡，减少系统清理后无障碍服务掉线。</li>
+</ul>
+
+<h2>安卓：家长给孩子手机只留聊天</h2>
+<p>如果孩子需要用微信收班级通知或联系家长，但总在视频号里一刷半天，可以在孩子手机上当面设置：</p>
+<ul>
+<li>在孩子手机上打开视频号和朋友圈拦截，同时对不想让孩子玩的游戏或短视频 App 设每日时长（或 0 分钟屏蔽）。</li>
+<li>开启仅解锁码模式（8 到 12 位）或严格模式（每天最多解锁 3 次，同时配合安卓 11+ 防卸载和防改时间），解锁码由家长自己保管。</li>
+<li>如果忘记解锁码，可以在应用内申请 72 小时后自动解除。</li>
+<li>需要说明：涟漪没有账号、云同步和家长远程管理，所有规则都要在孩子手机上当面设好。</li>
+</ul>
+
+<h2>iPhone v0.1.5 能做什么、做不到什么</h2>
+<p>涟漪 iPhone 版目前是 v0.1.5（需要 iOS 16.0 及以上），做不到只关微信里的视频号或朋友圈。iPhone 版提供的功能是按时段屏蔽整个 App、防删除、防改时间和解锁码。比如可以在晚上 21:30 到早上 7:00 屏蔽独立的短视频或游戏 App；微信这种需要随时回消息的软件，在 iPhone 上就不太适合整晚屏蔽。</p>
+
+<h2>已知限制，提前说清</h2>
+<ul>
+<li>部分安卓机型打开视频号时可能会短暂露一下画面再退回。</li>
+<li>嵌在公众号文章正文里直接播放的视频暂时拦不到。</li>
+<li>任何用户级应用都拦不住安全模式、恢复出厂设置和连接电脑的 USB 调试（adb），防卸载旨在拦住一时冲动，无法做到绝对不可绕过。</li>
+<li>涟漪目前未上架 Google Play、国内应用商店或 App Store，安卓从官网或 GitHub Releases 下载 APK 安装，iPhone 提供 .ipa 安装包。</li>
+<li>没有远程家长控制、没有网页关键词或成人内容过滤，也没有云同步和桌面端。</li>
+</ul>
+
+<h2>下载与相关说明</h2>
+<ul>
+<li><a href="https://ripplefocus.github.io/block-short-videos/?ref=guides">官网：管住短视频、不耽误回消息的完整说明</a></li>
+<li><a href="https://ripplefocus.github.io/keep-alive-guide/?ref=guides">官网：各品牌安卓手机防杀后台保活指南</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk?ref=guides">下载涟漪安卓 v0.1.44（APK）</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest?ref=guides">GitHub Releases 最新版</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa?ref=guides">下载涟漪 iPhone v0.1.5（.ipa）</a></li>
 </ul>
 <p><a href="../">更多涟漪使用指南</a></p>
 </body></html>
