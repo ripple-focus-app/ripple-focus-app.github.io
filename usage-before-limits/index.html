@@ -1,6 +1,6 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Check a week of Android app usage before setting per-weekday limits (adults and kids, plus iPhone)</title>
-<meta name="description" content="Limits picked from a guess are easy to abandon. Ripple for Android (v0.1.43) shows 7-day and 30-day per-app usage, suggests limits from local 7-day data, and sets separate daily limits for each day of the week with Settings and uninstall protection. Includes iPhone v0.1.5 notes and honest limits.">
+<meta name="description" content="Limits picked from a guess are easy to abandon. Ripple for Android (v0.1.44) shows 7-day and 30-day per-app usage, suggests limits from local 7-day data, and sets separate daily limits for each day of the week with Settings and uninstall protection. Includes iPhone v0.1.5 notes and honest limits.">
 <link rel="canonical" href="https://ripple-focus-app.github.io/usage-before-limits/">
 <link rel="alternate" hreflang="zh-CN" href="https://ripple-focus-app.github.io/usage-before-limits-zh/">
 <link rel="alternate" type="application/atom+xml" title="Ripple guides" href="https://ripple-focus-app.github.io/feed.xml">
@@ -11,20 +11,20 @@
     {
       "@type": "Article",
       "headline": "Check a week of Android app usage before setting per-weekday limits (adults and kids, plus iPhone)",
-      "description": "Limits picked from a guess are easy to abandon. Ripple for Android (v0.1.43) shows 7-day and 30-day per-app usage, suggests limits from local 7-day data, and sets separate daily limits for each day of the week with Settings and uninstall protection. Includes iPhone v0.1.5 notes and honest limits.",
+      "description": "Limits picked from a guess are easy to abandon. Ripple for Android (v0.1.44) shows 7-day and 30-day per-app usage, suggests limits from local 7-day data, and sets separate daily limits for each day of the week with Settings and uninstall protection. Includes iPhone v0.1.5 notes and honest limits.",
       "inLanguage": "en",
       "url": "https://ripple-focus-app.github.io/usage-before-limits/",
       "mainEntityOfPage": "https://ripple-focus-app.github.io/usage-before-limits/",
       "author": {"@type": "Person", "name": "Ripple developer"},
       "datePublished": "2026-11-26T18:30:00+08:00",
-      "dateModified": "2026-12-24T18:15:00+08:00",
+      "dateModified": "2026-12-27T02:15:00+08:00",
       "about": {"@id": "https://ripplefocus.github.io/#ripple-software"}
     },
     {
       "@type": "SoftwareApplication",
       "@id": "https://ripplefocus.github.io/#ripple-software",
       "name": "Ripple",
-      "softwareVersion": "0.1.43",
+      "softwareVersion": "0.1.44",
       "applicationCategory": "LifestyleApplication",
       "operatingSystem": "Android 8.0+, iOS 16.0+",
       "url": "https://ripplefocus.github.io/?ref=guides",
@@ -47,7 +47,7 @@
           "name": "Can Ripple set different Android app limits for weekdays and weekends?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. In Ripple for Android (v0.1.43), each app has a per-weekday limit setting from Monday to Sunday. Any day can have its own minutes, be unlimited, or be set to 0 minutes to block the app all day, with quick toggles for Monday to Friday or Saturday and Sunday."
+            "text": "Yes. In Ripple for Android (v0.1.44), each app has a per-weekday limit setting from Monday to Sunday. Any day can have its own minutes, be unlimited, or be set to 0 minutes to block the app all day, with quick toggles for Monday to Friday or Saturday and Sunday."
           }
         },
         {
@@ -55,7 +55,7 @@
           "name": "What stops me from raising the limit or turning Ripple off on impulse?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tightening a rule saves immediately, while loosening any single day waits 15 minutes to 2 hours or requires an unlock code (8 to 12 digits in unlock-code-only mode). Strict Mode caps unlocks to 3 per day with a 72-hour reset. During active limits, schedules, complete lock, or breaks, Ripple blocks system Settings by default, masks split-screen, floating windows, external displays, and app overlays while pausing audio, blocks uninstall and Reset app preferences dialogs on Android 11+, and resists clock changes."
+            "text": "Tightening a rule saves immediately, while loosening any single day waits 15 minutes to 12 hours (15m, 30m, 1h, 2h, 4h, 8h, or 12h) or requires an unlock code (8 to 12 digits in unlock-code-only mode). Strict Mode caps unlocks to 3 per day with a 72-hour reset. During active limits, schedules, complete lock, or breaks, Ripple blocks system Settings by default, masks split-screen, floating windows, external displays, and app overlays while pausing audio, blocks uninstall and Reset app preferences dialogs on Android 11+, and resists clock changes."
           }
         },
         {
@@ -82,31 +82,32 @@
 <h1>Check a week of app usage first, then set per-weekday limits on Android</h1>
 <p>Disclosure: I am the developer of Ripple, a free app blocker with no ads and no account. Keep that in mind while reading.</p>
 <div class="box">
-<strong>Short answer:</strong> Most app limits fail because the number is guessed. In Ripple for Android (v0.1.43), open an app's limit page to see its local 7-day and 30-day daily usage and suggested limit, then set separate minutes for Monday through Sunday (or a shared daily total across multiple apps). Tightening saves at once; loosening waits 15 minutes to 2 hours or requires an unlock code, while system Settings, multi-window workarounds, clock changes, and uninstall dialogs are guarded. On iPhone (v0.1.5), check Apple Screen Time for usage and use Ripple for scheduled blocks.
+<strong>Short answer:</strong> Most app limits fail because the number is guessed. In Ripple for Android (v0.1.44), open an app's limit page to see its local 7-day and 30-day daily usage and suggested limit, then set separate minutes for Monday through Sunday (or a shared daily total across multiple apps). Tightening saves at once; loosening waits 15 minutes to 12 hours or requires an unlock code. Today's per-app usage stays saved across process kills and phone restarts, while system Settings, multi-window workarounds, clock changes, and uninstall dialogs are guarded. On iPhone (v0.1.5), check Apple Screen Time for usage and use Ripple for scheduled blocks.
 </div>
 
 <h2>Why guessed limits fail (for adults and parents)</h2>
 <p>Thirty minutes of short videos a day sounds sensible on Sunday night. If your real average is three hours, hitting the wall on Tuesday afternoon usually ends with turning the blocker off. Parents run into the same problem when one flat daily cap ignores the difference between a school night and a Saturday afternoon.</p>
 
-<h2>Built-in Android Digital Wellbeing vs Ripple for Android (v0.1.43)</h2>
+<h2>Built-in Android Digital Wellbeing vs Ripple for Android (v0.1.44)</h2>
 <table>
-<thead><tr><th>Need</th><th>Android Digital Wellbeing</th><th>Ripple for Android (v0.1.43)</th></tr></thead>
+<thead><tr><th>Need</th><th>Android Digital Wellbeing</th><th>Ripple for Android (v0.1.44)</th></tr></thead>
 <tbody>
 <tr><td>See per-app history</td><td>Shows daily and weekly usage in system settings</td><td>Shows 7-day and 30-day per-app daily usage (average, busiest day, total; today and no-record days excluded from averages) plus local 7-day limit suggestions</td></tr>
 <tr><td>Different limit per weekday</td><td>One flat daily timer per app</td><td>Separate limit for each day Mon to Sun (minutes, unlimited, or 0 min all-day block), with Mon-Fri and Sat-Sun quick settings</td></tr>
 <tr><td>Shared cap across apps</td><td>App timers are separate per app</td><td>Optional shared daily total across multiple restricted apps (resets at 00:00), plus open-count limits, wait-before-opening, and per-app allowed hours</td></tr>
-<tr><td>Friction when loosening</td><td>Timer can be raised or deleted immediately in Settings</td><td>Tightening applies immediately; loosening any day waits 15 min to 2 hours or requires an unlock code (Strict Mode allows at most 3 unlocks/day with a 72-hour reset)</td></tr>
+<tr><td>Friction when loosening</td><td>Timer can be raised or deleted immediately in Settings</td><td>Tightening applies immediately; loosening any day waits 15 min to 12 hours (15m/30m/1h/2h/4h/8h/12h) or requires an unlock code (Strict Mode allows at most 3 unlocks/day with a 72-hour reset)</td></tr>
 <tr><td>Settings &amp; multi-window guards</td><td>System Settings remains open</td><td>Blocks system Settings by default during active limits, schedules, complete lock, and breaks (keeping temporary access for permission setup, advanced protection, and Accessibility recovery); masks split-screen, floating windows, external displays, and app overlays while pausing audio; rescans immediately when Accessibility reconnects</td></tr>
+<tr><td>Process kill or phone restart</td><td>System usage stats persist, though timers are easy to raise</td><td>Today's recorded per-app usage stays preserved if the app process is killed or the phone restarts, so limits do not reset to zero mid-day</td></tr>
 <tr><td>Uninstall &amp; clock protection</td><td>None for self-use (remote setup requires Family Link)</td><td>Anti-Uninstall on Android 11+ blocks uninstall and "Reset app preferences" confirmation dialogs; resists clock tampering; works locally with no account</td></tr>
 </tbody>
 </table>
 
 <h2>Step 1: Check how long the app was actually used</h2>
-<p>In Ripple for Android (v0.1.43), open the limit page of one app and tap its daily usage row, or open Usage Stats, pick a day, view by app, and tap the app. You get a 7-day and 30-day chart with daily average, busiest day, and total. Today is excluded from the average and busiest day because the day is still running. Days without recorded data appear striped and do not drag the average down. Ripple also offers local limit suggestions based on the past 7 days. All usage records stay on the phone.</p>
+<p>In Ripple for Android (v0.1.44), open the limit page of one app and tap its daily usage row, or open Usage Stats, pick a day, view by app, and tap the app. You get a 7-day and 30-day chart with daily average, busiest day, and total. Today is excluded from the average and busiest day because the day is still running. Days without recorded data appear striped and do not drag the average down. Ripple also offers local limit suggestions based on the past 7 days. Today's recorded usage for each app is preserved even if the app process is killed or the phone restarts, and all usage records stay on the phone.</p>
 
 <h2>Step 2: Set a separate limit for each day of the week</h2>
 <p>On the app's limit page, turn on per-weekday limits to give Monday through Sunday their own time. Any day can be set to a specific number of minutes, left unlimited, or set to 0 minutes so the app stays closed all day. Quick settings let you update Monday to Friday together or Saturday and Sunday together. You can also combine daily limits with per-app allowed time windows, open-count caps, wait-before-opening delays, in-app Reels and Shorts feed blocking, or Chrome domain blocking (up to 100 domains).</p>
-<p>Saving a stricter rule takes effect immediately. If an edit loosens even one day, the whole change waits (15 minutes by default, or 30 minutes, 1 hour, or 2 hours) unless you enter the unlock code.</p>
+<p>Saving a stricter rule takes effect immediately. If an edit loosens even one day, the whole change waits (15 minutes by default, or 30 minutes, 1, 2, 4, 8, or 12 hours) unless you enter the unlock code.</p>
 
 <h2>Using this on your own phone</h2>
 <p>Start by setting each weekday slightly below your real 7-day average, then step it down after one or two weeks. If you bounce between several social or video apps, enable the shared daily total so finishing one app does not just push you into another. While a limit or schedule is active, Ripple blocks system Settings by default, covers split-screen half windows, floating small windows, external displays, and restricted app overlays while pausing audio, and rescans right away if Accessibility reconnects.</p>
@@ -127,7 +128,7 @@
 <h2>Links</h2>
 <ul>
 <li><a href="https://ripplefocus.github.io/?ref=guides">Ripple website</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk?ref=guides">Latest Android APK (v0.1.43)</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest?ref=guides">Latest GitHub release</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk?ref=guides">Latest Android APK (v0.1.44)</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest?ref=guides">Latest GitHub release</a></li>
 <li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa?ref=guides">iPhone v0.1.5 (.ipa)</a></li>
 <li><a href="../usage-before-limits-zh/" lang="zh-CN">中文</a></li>
 </ul>
