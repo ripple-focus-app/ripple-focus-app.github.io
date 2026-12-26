@@ -1,30 +1,136 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Shift work and phone limits: night shifts, rotating rosters and a child home alone in the evening (Android and iPhone)</title>
-<meta name="description" content="Most phone limit advice assumes a nine to five day. If you work nights or a rotating roster, a fixed bedtime block does not fit. How to set Android limits by weekday and by time window around shifts, what to do for a child who is home alone while you work, and what Ripple for iPhone v0.1.5 can and cannot do.">
+<title>How to block apps on Android for night shifts and rotating schedules (free, v0.1.44)</title>
+<meta name="description" content="Fixed bedtime app blockers break down on night shifts and rotating rosters. Set Android time windows, per-weekday and special-day limits, restart-safe timers and strict mode with Ripple v0.1.44 (and iPhone v0.1.5), free with no ads or account.">
 <link rel="canonical" href="https://ripple-focus-app.github.io/shift-work-phone/">
 <link rel="alternate" hreflang="zh-CN" href="https://ripple-focus-app.github.io/shift-work-phone-zh/">
 <link rel="alternate" type="application/atom+xml" title="Ripple guides" href="https://ripple-focus-app.github.io/feed.xml">
-<style>body{font:17px/1.6 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:28px}h2{font-size:21px;margin-top:28px}</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Shift work and phone limits: night shifts, rotating rosters and a child home alone in the evening (Android and", "description": "Most phone limit advice assumes a nine to five day. If you work nights or a rotating roster, a fixed bedtime block does not fit. How to set Android limits by weekday and by time window around shifts, what to do for a child who is home alone while you work, and what Ripple for iPhone v0.1.5 can and cannot do.", "inLanguage": "en", "url": "https://ripple-focus-app.github.io/shift-work-phone/", "mainEntityOfPage": "https://ripple-focus-app.github.io/shift-work-phone/", "author": {"@type": "Person", "name": "Ripple developer"}, "datePublished": "2026-11-27T00:30:00+08:00", "dateModified": "2026-11-27T00:30:00+08:00", "about": {"@type": "SoftwareApplication", "name": "Ripple", "applicationCategory": "LifestyleApplication", "operatingSystem": "Android, iOS 16.0+", "url": "https://ripplefocus.github.io/", "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}</script>
+<style>body{font:17px/1.6 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:28px}h2{font-size:21px;margin-top:28px}h3{font-size:18px;margin-top:20px}table{border-collapse:collapse;width:100%;margin:16px 0;font-size:15px}th,td{border:1px solid #d1d5db;padding:8px 10px;text-align:left;vertical-align:top}th{background:#f3f4f6}.box{background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:14px 16px;margin:16px 0}</style>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "How to block apps on Android for night shifts and rotating schedules (free, v0.1.44)",
+      "description": "Fixed bedtime app blockers break down on night shifts and rotating rosters. Set Android time windows, per-weekday and special-day limits, restart-safe timers and strict mode with Ripple v0.1.44 (and iPhone v0.1.5), free with no ads or account.",
+      "inLanguage": "en",
+      "url": "https://ripple-focus-app.github.io/shift-work-phone/",
+      "mainEntityOfPage": "https://ripple-focus-app.github.io/shift-work-phone/",
+      "author": {"@type": "Person", "name": "Ripple developer"},
+      "datePublished": "2026-11-27",
+      "dateModified": "2026-12-26",
+      "about": {"@id": "https://ripplefocus.github.io/#ripple-software"}
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://ripplefocus.github.io/#ripple-software",
+      "name": "Ripple",
+      "softwareVersion": "0.1.44",
+      "applicationCategory": "LifestyleApplication",
+      "operatingSystem": "Android 8.0+, iOS 16.0+",
+      "url": "https://ripplefocus.github.io/?ref=guides",
+      "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest?ref=guides",
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How can I block distracting apps during daytime sleep after a night shift on Android?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In Ripple for Android v0.1.44 (Android 8.0+), create a time window for your post-shift sleep hours such as 08:30 to 15:30 and assign it only to the weekdays you work nights. Windows can also cross midnight when needed, and manual Focus Mode covers unscheduled recovery naps."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if my shift roster changes every week?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use per-weekday daily time limits and special-day budgets in Ripple v0.1.44. Each limited app or shared app group can have a different minute budget per day of the week (including 0 minutes or no limit). Tightening a rule takes effect immediately, while loosening requires your chosen wait delay (15 minutes up to 12 hours) or the Strict Mode unlock code."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When does the daily usage counter reset if I work past midnight?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The daily counter resets at 00:00 on the phone clock. Usage after midnight counts toward the new date, and in v0.1.44 daily totals stay intact even if the app process is killed or the phone restarts."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a parent who works evening shifts limit a child's Android phone while away?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, by setting the rules directly on the child's phone before leaving. Create a weekday evening window (for example 20:30 to 07:00), keep calls, texts, alarms and normal chat open while blocking short-video feeds, turn on Strict Mode with an 8 to 12 character unlock code you keep, and enable Android 11+ uninstall protection. Ripple has no remote control dashboard."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does Ripple for iPhone v0.1.5 support for shift workers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ripple for iPhone v0.1.5 (iOS 16+) supports scheduled time windows, uninstall protection through Screen Time, clock-change resistance and an unlock code. It does not yet include daily or per-weekday limits, so scheduled post-shift sleep windows are the main control on iPhone."
+          }
+        }
+      ]
+    }
+  ]
+}</script>
 </head><body>
-<h1>Phone limits when your days are not nine to five</h1>
-<p>I am the developer of Ripple, a free app blocker for Android and iPhone with no ads and no account, so keep that in mind. Most advice about phone limits says to block apps from 23:00 to 7:00. That does not help a nurse who sleeps from 9:00 to 16:00 after a night shift, or a factory worker whose roster changes every week. It also misses the parent who is at work in the evening while a child is home with the phone.</p>
-<h2>Your own phone after a night shift</h2>
-<p>The hard hour is usually right after the shift. You are tired, you lie down, and you open short videos for "five minutes". On Android, Ripple can block chosen apps during a time window, and a window can cross midnight, for example 21:30 to 7:00. You can also pick which weekdays a window applies to. If your night shifts fall on fixed weekdays, make one window for the sleep after those shifts, such as 8:30 to 15:30 on Tuesday and Wednesday.</p>
-<p>If the roster moves every week, a daily limit tends to work better than a window. Since v0.1.25 each limited app can have a different daily limit for each day of the week, and a day can be set to no limit or to 0 minutes. When the roster comes out, open the app's limit page and adjust the coming week in a minute or two. Making a limit tighter takes effect right away. Loosening any day has to wait first, 15 minutes by default, with 30 minutes, 1 hour or 2 hours as other choices, unless you enter the unlock code.</p>
-<p>One honest note: the new day starts at 0:00 on the phone's clock, not when you wake up. If you work through the night, usage after midnight counts toward the next date. The weekday page and the switch to the new day's limit at 0:00 have passed unit tests but have not been checked on a real phone yet, so it is worth opening the limit page once the next morning to see that day's number.</p>
-<h2>A child home alone while you work</h2>
-<p>Ripple has no remote control and no parent app, so you set the rules on the child's phone before you leave. A window on school nights, such as 20:30 to 7:00 Monday to Thursday, covers the evenings you are not there. Calls, texts and alarms are not blocked, and on WeChat you can limit Channels and mini programs while chats keep working, so the child can still reach you.</p>
-<p>Keep the unlock code yourself. With "unlock code only" turned on (the code must be 8 to 12 digits), waiting cannot loosen the rules, and there are at most 3 successful unlocks a day. On Android 11 and later, turn on uninstall protection. Changing the phone's date or time does not add time.</p>
-<h2>iPhone</h2>
-<p>Ripple for iPhone is v0.1.5 and needs iOS 16 or later. It can block apps during time windows you choose, stop deleting apps through Screen Time, resist clock changes and use an unlock code. It has no daily limits and no per weekday limits. With a rotating roster, the system Screen Time app limits are the place for daily totals, and Ripple windows can cover the sleep after a shift.</p>
-<h2>What it cannot do</h2>
-<p>Ripple only works on the phone it is installed on. On Android it blocks only the website domains you add, with no keyword filter. Rules and usage records stay on the phone.</p>
+<h1>How to block apps on Android for night shifts and rotating schedules (free, v0.1.44)</h1>
+<p>Disclosure: I develop <a href="https://ripplefocus.github.io/?ref=guides">Ripple</a>, a free app blocker for Android and iPhone with no ads, no subscription and no account required. Most phone limit advice assumes a nine to five schedule with a fixed 23:00 to 07:00 bedtime lock. That breaks down if you are a nurse sleeping from 09:00 to 16:00 after a night shift, a factory or hospital worker on a rotating roster, or a parent working evenings while a child is home with a phone.</p>
+
+<div class="box">
+<strong>Short answer:</strong> On Android 8.0+, install Ripple v0.1.44 and combine weekday-specific sleep windows (for example 08:30 to 15:30 on night-shift mornings, or overnight windows crossing midnight), per-weekday and special-day daily time limits for rotating rosters, and manual Focus Mode for unscheduled recovery naps. Add a long wait delay (up to 12 hours) or Strict Mode with Android 11+ uninstall protection so tired impulse taps cannot turn the rules off.
+</div>
+
+<h2>Shift-work problems and how Ripple v0.1.44 handles them</h2>
+<table>
+<thead><tr><th>Common shift-work failure point</th><th>How Ripple for Android v0.1.44 handles it</th></tr></thead>
+<tbody>
+<tr><td>Scrolling for an hour right after getting home from a night shift</td><td>Daytime sleep windows (such as 08:30 to 15:30) assigned only to specific weekdays, plus windows that cross midnight and manual Focus Mode when a shift runs late. The block screen also offers local sleep sounds and slow breathing guidance.</td></tr>
+<tr><td>A roster that changes every week or swaps off-days</td><td>Per-weekday daily limits (Monday through Sunday, each set to minutes, 0 minutes or no limit), special-day budgets, shared time pools across distracting apps, and daily open count caps. Tightening takes effect immediately.</td></tr>
+<tr><td>Turning rules off when exhausted after a 12-hour shift</td><td>"Wait a moment" delay from 15 minutes up to 12 hours (including 4, 8 and 12 hour options), or Strict Mode requiring an 8 to 12 character unlock code (at most 3 unlocks per day, with a 72-hour reset).</td></tr>
+<tr><td>Switching to short-video feeds or mobile browser sites during quiet hours</td><td>Limit Reels, Shorts, WeChat Channels, Moments, mini programs and QQ Channels separately while keeping calls, texts, alarms and normal chats working. Block up to 100 manually added website domains in Android Chrome.</td></tr>
+<tr><td>Killing the blocker, rebooting or opening split screen to bypass a lock</td><td>In v0.1.44, daily usage totals persist across background kills and reboots, accessibility reconnect triggers a rescan, and overlay blocking covers split screen, floating windows and external displays while pausing audio.</td></tr>
+<tr><td>Opening Settings to disable permissions, uninstall Ripple or roll back the clock</td><td>Blocks Android System Settings by default during active rules, adds Android 11+ uninstall protection (covering the uninstall screen and "Reset app preferences" dialog), and resists system clock changes.</td></tr>
+</tbody>
+</table>
+
+<h2>Step-by-step setup for your own phone (night shifts and rotating rosters)</h2>
+<ol>
+<li>Check the 7-day local usage view first so you see which apps eat into post-shift sleep or slow break hours.</li>
+<li>If your night shifts fall on fixed weekdays, create a daytime sleep window (for example 08:30 to 15:30 on Tuesday and Wednesday) and attach your video, social and gaming apps to it.</li>
+<li>If your roster rotates every week, set per-weekday daily limits and special-day budgets when the new schedule posts. Tightening a day takes effect right away, while loosening waits for your configured delay or unlock code.</li>
+<li>Use manual Focus Mode when you get home early or late and need an immediate distraction-free sleep block without editing your standing schedule.</li>
+<li>Pick a 4, 8 or 12 hour wait delay or Strict Mode, turn on Android 11+ uninstall protection, and follow the <a href="https://ripplefocus.github.io/keep-alive-guide/?ref=guides">Android keep-alive guide</a> so vendor battery savers do not stop Ripple while you sleep.</li>
+</ol>
+<p>One practical note on midnight: the daily counter resets at 00:00 on the phone clock, rather than when you wake up. If you work overnight, usage after 00:00 counts toward the new calendar date, so plan your weekday budgets with that midnight split in mind.</p>
+
+<h2>For parents working evening or night shifts while a child is home</h2>
+<p>Ripple runs locally with no remote control and no parent companion app, so set the rules directly on the child's Android phone before leaving for work. Create an evening and bedtime window (for example 20:30 to 07:00 on school nights) and a shared daily cap for games and video apps. Calls, texts, alarms and normal chats stay open while WeChat Channels, mini programs, Reels and Shorts can be blocked separately, so your child can still reach you in an emergency. Keep the 8 to 12 character Strict Mode unlock code yourself and turn on Android 11+ uninstall protection.</p>
+
+<h2>iPhone status (v0.1.5)</h2>
+<p>Ripple for iPhone is v0.1.5 and requires iOS 16 or later. It supports blocking chosen apps during scheduled time windows, uninstall protection through Screen Time, clock-change resistance and an unlock code. It does not yet support daily limits, per-weekday budgets, mini-program blocking or website domain blocking, so on iPhone scheduled post-shift sleep windows are the main control.</p>
+
+<h2>Honest limitations: what Ripple cannot do</h2>
+<ul>
+<li>No remote parental control, no cloud sync, no account system and no desktop version.</li>
+<li>Cannot block in-app purchases or subscriptions. Manage payment locks inside your app store and phone payment settings.</li>
+<li>Website domain blocking currently works only for manually added domains (up to 100) in Android Chrome, with no keyword filter or adult content filter, and does not cover other browsers.</li>
+<li>Ripple makes rules hard to bypass on impulse, while Safe Mode, factory reset, ADB debugging or switching to another device without Ripple can still bypass any regular Android app.</li>
+<li>Not yet listed on Google Play or F-Droid; download directly from the official website or GitHub Releases.</li>
+</ul>
+
 <h2>Links</h2>
 <ul>
-<li><a href="https://ripplefocus.github.io/">Ripple website</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk">Latest Android APK</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest">Latest GitHub release</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa">iPhone v0.1.5 (.ipa)</a></li>
-<li><a href="../shift-work-phone-zh/" lang="zh-CN">中文</a></li>
+<li><a href="https://ripplefocus.github.io/?ref=guides">Ripple official website</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk?ref=guides">Android APK (v0.1.44)</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest?ref=guides">GitHub Releases</a></li>
+<li><a href="https://ripplefocus.github.io/keep-alive-guide/?ref=guides">Android keep-alive guide</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa?ref=guides">iPhone v0.1.5 (.ipa)</a></li>
+<li><a href="../shift-work-phone-zh/" lang="zh-CN">中文版本</a></li>
 </ul>
 <p><a href="../">More Ripple guides</a></p>
 </body></html>
