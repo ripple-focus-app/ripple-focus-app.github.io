@@ -1,6 +1,6 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>华为、荣耀手机限制 App 时间总被自己延长怎么办（EMUI / HarmonyOS 4 / MagicOS）</title>
-<meta name="description" content="华为、荣耀手机自带健康使用手机的限额知道密码就能秒延长。对比健康使用手机、Google Family Link 与涟漪安卓 v0.1.43：改严立刻生效、放宽等待或解锁码、拦截系统设置与悬浮小窗、应用启动管理设置，以及纯血鸿蒙装不了 APK 和 iPhone 现状。">
+<meta name="description" content="华为、荣耀手机自带健康使用手机的限额知道密码就能秒延长。对比健康使用手机、Google Family Link 与涟漪安卓 v0.1.44：改严立刻生效、放宽等待或解锁码、拦截系统设置与悬浮小窗、应用启动管理设置，以及纯血鸿蒙装不了 APK 和 iPhone 现状。">
 <link rel="canonical" href="https://ripple-focus-app.github.io/honor-huawei-app-limits-zh/">
 <link rel="alternate" hreflang="en" href="https://ripple-focus-app.github.io/honor-huawei-app-limits/">
 <link rel="alternate" type="application/atom+xml" title="Ripple guides" href="https://ripple-focus-app.github.io/feed.xml">
@@ -11,27 +11,27 @@
     {
       "@type": "Article",
       "headline": "华为、荣耀手机限制 App 时间总被自己延长怎么办（EMUI / HarmonyOS 4 / MagicOS）",
-      "description": "华为、荣耀手机自带健康使用手机的限额知道密码就能秒延长。对比健康使用手机、Google Family Link 与涟漪安卓 v0.1.43：改严立刻生效、放宽等待或解锁码、拦截系统设置与悬浮小窗、应用启动管理设置，以及纯血鸿蒙装不了 APK 和 iPhone 现状。",
+      "description": "华为、荣耀手机自带健康使用手机的限额知道密码就能秒延长。对比健康使用手机、Google Family Link 与涟漪安卓 v0.1.44：改严立刻生效、放宽等待或解锁码、拦截系统设置与悬浮小窗、应用启动管理设置，以及纯血鸿蒙装不了 APK 和 iPhone 现状。",
       "inLanguage": "zh-CN",
       "url": "https://ripple-focus-app.github.io/honor-huawei-app-limits-zh/",
       "mainEntityOfPage": "https://ripple-focus-app.github.io/honor-huawei-app-limits-zh/",
       "author": {"@type": "Person", "name": "Ripple developer"},
       "datePublished": "2026-11-25T15:06:15+08:00",
-      "dateModified": "2026-12-23T22:20:00+08:00",
+      "dateModified": "2026-12-27T20:15:00+08:00",
       "about": {
         "@type": "SoftwareApplication",
         "name": "涟漪 Ripple",
-        "softwareVersion": "0.1.43",
+        "softwareVersion": "0.1.44",
         "applicationCategory": "LifestyleApplication",
         "operatingSystem": "Android 8.0+, iOS 16.0+",
         "url": "https://ripplefocus.github.io/?ref=guides",
-        "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/tag/v0.1.43?ref=guides",
+        "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/tag/v0.1.44?ref=guides",
         "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
       }
     },
     {
       "@type": "FAQPage",
-      "mainEntity": [
+      "mainEntity": [{"@type":"Question","name":"华为、荣耀手机清理后台或重启，涟漪的每日限额会清零吗？","acceptedAnswer":{"@type":"Answer","text":"从 v0.1.44 起不会。手机管家清理后台把涟漪杀掉，或者手机重启后，各 App 当天已用时长会保留，每日限额接着之前的用时算。无障碍服务被关掉期间拦截仍会暂停，所以应用启动管理里要把涟漪设为手动管理，并允许自启动、关联启动和后台活动。"}},
         {
           "@type": "Question",
           "name": "纯血鸿蒙（HarmonyOS NEXT / HarmonyOS 5）能装涟漪吗？",
@@ -53,7 +53,7 @@
           "name": "涟漪在华为、荣耀上能防进系统设置和开悬浮小窗绕过吗？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "可以。安卓 v0.1.43 在受限、定时、完全锁定和休息期间默认拦截系统设置，同时为涟漪权限引导、高级保护和无障碍恢复保留临时放行；分屏半窗、悬浮小窗、外接双屏和受限应用自带悬浮层都会覆盖遮罩并暂停音频。"
+            "text": "可以。安卓 v0.1.44 在受限、定时、完全锁定和休息期间默认拦截系统设置，同时为涟漪权限引导、高级保护和无障碍恢复保留临时放行；分屏半窗、悬浮小窗、外接双屏和受限应用自带悬浮层都会覆盖遮罩并暂停音频。"
           }
         },
         {
@@ -73,7 +73,7 @@
 <p>我是<a href="https://ripplefocus.github.io/?ref=guides">涟漪（Ripple）</a>的开发者，涟漪是一款免费的限制 App 工具，下面的内容请带着这一点来看。这一页写给用华为或荣耀手机（EMUI、HarmonyOS 4 及更早、MagicOS）、想少刷手机的成年人，也写给当面帮孩子设置手机的家长。</p>
 
 <div class="box">
-<strong>简短回答：</strong>华为和荣耀自带的「健康使用手机」靠密码控制，成年人自己知道密码就能几秒钟延长时长。涟漪安卓 v0.1.43（免费、无广告、不用注册账号）让收紧规则立刻生效，放宽规则要先等 15 分钟到 2 小时或输入解锁码，锁定期间默认拦截系统设置并遮罩分屏和悬浮小窗，同时带防卸载和防改时间。支持 MagicOS、EMUI 和 HarmonyOS 4 及更早版本，纯血鸿蒙（HarmonyOS NEXT / 5）装不了 APK。
+<strong>简短回答：</strong>华为和荣耀自带的「健康使用手机」靠密码控制，成年人自己知道密码就能几秒钟延长时长。涟漪安卓 v0.1.44（免费、无广告、不用注册账号）让收紧规则立刻生效，放宽规则要先等 15 分钟到 12 小时或输入解锁码，锁定期间默认拦截系统设置并遮罩分屏和悬浮小窗，同时带防卸载和防改时间。支持 MagicOS、EMUI 和 HarmonyOS 4 及更早版本，纯血鸿蒙（HarmonyOS NEXT / 5）装不了 APK。
 </div>
 
 <h2>先看手机是什么系统</h2>
@@ -85,14 +85,14 @@
 <tbody>
 <tr><td><strong>健康使用手机（系统自带）</strong></td><td>仅密码验证，自己知道密码时几秒就能延长或删掉</td><td>对成年人自己不拦系统设置，也不防小窗绕过</td><td>只需要轻度提醒时够用，冲动时容易直接关掉</td></tr>
 <tr><td><strong>Google Family Link</strong></td><td>家长在另一台设备远程管</td><td>通过受监管儿童 Google 账号管理</td><td>适合需要远程家长管控且自带 Google 服务的海外版荣耀机型；无 GMS 的华为机用不了，也不适合成年人管自己</td></tr>
-<tr><td><strong>涟漪（安卓 v0.1.43）</strong></td><td>收紧立刻生效；放宽需等待 15 分钟至 2 小时或输入解锁码（严格模式只认解锁码，每日最多 3 次，72 小时重置）</td><td>受限、定时、完全锁定和休息期间默认拦截系统设置（保留权限引导、高级保护和无障碍恢复临时放行）；分屏半窗、悬浮小窗、外接双屏和应用自带悬浮层均覆盖遮罩并暂停音频；带防卸载与防改时间</td><td>免费、无广告、无需账号、纯本地运行；需官网或 GitHub 下载 APK（未上架应用市场）；无远程家长管理；不支持纯血鸿蒙</td></tr>
+<tr><td><strong>涟漪（安卓 v0.1.44）</strong></td><td>收紧立刻生效；放宽需等待 15 分钟至 12 小时或输入解锁码（严格模式只认解锁码，每日最多 3 次，72 小时重置）</td><td>受限、定时、完全锁定和休息期间默认拦截系统设置（保留权限引导、高级保护和无障碍恢复临时放行）；分屏半窗、悬浮小窗、外接双屏和应用自带悬浮层均覆盖遮罩并暂停音频；带防卸载与防改时间</td><td>免费、无广告、无需账号、纯本地运行；需官网或 GitHub 下载 APK（未上架应用市场）；无远程家长管理；不支持纯血鸿蒙</td></tr>
 </tbody>
 </table>
 
-<h2>涟漪安卓 v0.1.43 能做什么</h2>
+<h2>涟漪安卓 v0.1.44 能做什么</h2>
 <ul>
 <li><strong>多种限制与本地建议：</strong>可给单个 App 设每天 1 分钟到 12 小时时长、让多个受限 App 共用一份每天总时长、设成 0 分钟全天禁用、限制每天打开次数、按时段屏蔽或开启一键完全锁定；根据近 7 天本地用量给出限额与时段建议。</li>
-<li><strong>减少冲动放宽：</strong>改严规则马上生效，放宽规则要先等 15 分钟到 2 小时，或者输入解锁码。打开严格模式后只有解锁码能放宽（每日最多 3 次，72 小时重置）。</li>
+<li><strong>减少冲动放宽：</strong>改严规则马上生效，放宽规则要先等 15 分钟到 12 小时，或者输入解锁码。打开严格模式后只有解锁码能放宽（每日最多 3 次，72 小时重置）。</li>
 <li><strong>确实要用时可定时暂停：</strong>支持 10 分钟到 3 小时定时暂停，启动前有等待时长，每天累计上限 3 小时，可选解锁码跳过等待或仅解锁码可暂停；完全锁定期间不能暂停，重启手机会自动结束暂停，暂停期间防卸载和防改时间保持开启。</li>
 <li><strong>系统设置、多窗口与防卸载保护：</strong>受限、定时、完全锁定或整机休息期间默认拦截系统设置，同时为涟漪权限引导、高级保护和无障碍恢复留出临时放行通道。分屏半窗、悬浮小窗、外接双屏和受限应用自带悬浮层会被遮罩并暂停音频。无障碍服务重连后会立刻补扫当前窗口；防卸载同时拦截「重置应用偏好设置」确认框，也防把系统时间往回调。</li>
 <li><strong>短视频信息流与域名拦截：</strong>支持单独拦截微信视频号和朋友圈、QQ 频道、Instagram Reels、YouTube Shorts，以及 Chrome 里的指定域名，不必把整个 App 封死。</li>
@@ -129,14 +129,16 @@
 <h3>为什么华为、荣耀自带的健康使用手机容易被自己关掉？</h3>
 <p>系统自带功能靠密码验证，自己设的密码自己知道，到点输入密码就能立刻延长，没有强制等待门槛。</p>
 <h3>涟漪在华为、荣耀上能防进系统设置和悬浮小窗绕过吗？</h3>
-<p>可以。安卓 v0.1.43 在受限、定时、完全锁定和休息期间默认拦截系统设置（保留权限引导、高级保护与无障碍恢复临时放行），对分屏半窗、悬浮小窗、外接双屏和应用自带悬浮层也会覆盖遮罩并暂停音频。</p>
+<p>可以。安卓 v0.1.44 在受限、定时、完全锁定和休息期间默认拦截系统设置（保留权限引导、高级保护与无障碍恢复临时放行），对分屏半窗、悬浮小窗、外接双屏和应用自带悬浮层也会覆盖遮罩并暂停音频。</p>
+<h3>华为、荣耀手机清理后台或重启，涟漪的每日限额会清零吗？</h3>
+<p>从 v0.1.44 起不会。手机管家清理后台把涟漪杀掉，或者手机重启后，各 App 当天已用时长会保留，每日限额接着之前的用时算。无障碍服务被关掉期间拦截仍会暂停，所以应用启动管理里要把涟漪设为手动管理，并允许自启动、关联启动和后台活动。</p>
 <h3>涟漪收费吗？</h3>
 <p>免费，无广告，不用注册账号。直接从官网或 GitHub Releases 下载安卓 APK 即可。</p>
 
 <h2>获取涟漪</h2>
 <ul>
 <li><a href="https://ripplefocus.github.io/huawei-honor/?ref=guides">涟漪官网华为荣耀页面</a> · <a href="https://ripplefocus.github.io/faq/?ref=guides">完整常见问题</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk?ref=guides">安卓最新版 APK</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/tag/v0.1.43?ref=guides">v0.1.43 更新说明</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk?ref=guides">安卓最新版 APK</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/tag/v0.1.44?ref=guides">v0.1.44 更新说明</a></li>
 <li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa?ref=guides">iPhone v0.1.5（.ipa）</a></li>
 <li><a href="../honor-huawei-app-limits/" lang="en">English version</a> · <a href="../">更多涟漪指南</a></li>
 </ul>
