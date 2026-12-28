@@ -1,6 +1,6 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Huawei and Honor app limits keep getting extended: stricter Android limits (EMUI / HarmonyOS 4 / MagicOS)</title>
-<meta name="description" content="Built-in Digital Balance limits on Huawei and Honor phones (EMUI, HarmonyOS 4 and earlier, MagicOS) are easy to extend when you know the password. Compare Digital Balance, Google Family Link, and Ripple for Android (v0.1.44) with waiting periods, unlock codes, Settings and floating-window blocking, and App launch settings.">
+<meta name="description" content="Built-in Digital Balance limits on Huawei and Honor phones (EMUI, HarmonyOS 4 and earlier, MagicOS) are easy to extend when you know the password. Compare Digital Balance, Google Family Link, and Ripple for Android (v0.1.45) with waiting periods, unlock codes, Settings and floating-window blocking, and App launch settings.">
 <link rel="canonical" href="https://ripple-focus-app.github.io/honor-huawei-app-limits/">
 <link rel="alternate" hreflang="zh-CN" href="https://ripple-focus-app.github.io/honor-huawei-app-limits-zh/">
 <link rel="alternate" type="application/atom+xml" title="Ripple guides" href="https://ripple-focus-app.github.io/feed.xml">
@@ -11,27 +11,42 @@
     {
       "@type": "Article",
       "headline": "Huawei and Honor app limits keep getting extended: stricter Android limits (EMUI / HarmonyOS 4 / MagicOS)",
-      "description": "Built-in Digital Balance limits on Huawei and Honor phones (EMUI, HarmonyOS 4 and earlier, MagicOS) are easy to extend when you know the password. Compare Digital Balance, Google Family Link, and Ripple for Android (v0.1.44) with waiting periods, unlock codes, Settings and floating-window blocking, and App launch settings.",
+      "description": "Built-in Digital Balance limits on Huawei and Honor phones (EMUI, HarmonyOS 4 and earlier, MagicOS) are easy to extend when you know the password. Compare Digital Balance, Google Family Link, and Ripple for Android (v0.1.45) with waiting periods, unlock codes, Settings and floating-window blocking, and App launch settings.",
       "inLanguage": "en",
       "url": "https://ripple-focus-app.github.io/honor-huawei-app-limits/",
       "mainEntityOfPage": "https://ripple-focus-app.github.io/honor-huawei-app-limits/",
-      "author": {"@type": "Person", "name": "Ripple developer"},
+      "author": {
+        "@type": "Person",
+        "name": "Ripple developer"
+      },
       "datePublished": "2026-11-25T15:06:15+08:00",
-      "dateModified": "2026-12-27T20:15:00+08:00",
+      "dateModified": "2026-12-29T04:13+08:00",
       "about": {
         "@type": "SoftwareApplication",
         "name": "Ripple",
-        "softwareVersion": "0.1.44",
+        "softwareVersion": "0.1.45",
         "applicationCategory": "LifestyleApplication",
         "operatingSystem": "Android 8.0+, iOS 16.0+",
         "url": "https://ripplefocus.github.io/en/?ref=guides",
-        "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/tag/v0.1.44?ref=guides",
-        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+        "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/tag/v0.1.45?ref=guides",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
       }
     },
     {
       "@type": "FAQPage",
-      "mainEntity": [{"@type":"Question","name":"Does an EMUI, Magic OS or HarmonyOS cleanup or a restart reset Ripple's daily limits?","acceptedAnswer":{"@type":"Answer","text":"No, since v0.1.44. If the phone manager kills Ripple during a cleanup, or the phone restarts, today's usage for each app is kept, so daily limits keep counting from where they were. Blocking still pauses while the Accessibility Service is off, so keep Ripple set to manage manually in App launch with auto-launch, secondary launch and run in background allowed."}},
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does an EMUI, Magic OS or HarmonyOS cleanup or a restart reset Ripple's daily limits?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, since v0.1.44. If the phone manager kills Ripple during a cleanup, or the phone restarts, today's usage for each app is kept, so daily limits keep counting from where they were. Blocking still pauses while the Accessibility Service is off, so keep Ripple set to manage manually in App launch with auto-launch, secondary launch and run in background allowed."
+          }
+        },
         {
           "@type": "Question",
           "name": "Does Ripple work on HarmonyOS NEXT (HarmonyOS 5)?",
@@ -50,10 +65,18 @@
         },
         {
           "@type": "Question",
+          "name": "Does Anti-Uninstall turn on by itself in Ripple?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "From Android v0.1.45, Anti-Uninstall turns on after Device Admin is activated. Once it is on, it can only be turned off after the wait or with the unlock code, which helps keep a limit in place. Anti-Uninstall needs Android 11 or later."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "Does Ripple block system Settings and floating windows on Huawei and Honor phones?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. In Android v0.1.44, system Settings is blocked by default during active limits, schedules, Complete Lock, and rest breaks while keeping temporary access for Ripple permission setup, Advanced Protection, and Accessibility recovery. Blocked apps opened in split-screen half-windows, floating small windows, external dual screens, or their own overlays are covered and their audio is paused."
+            "text": "Yes. In Android v0.1.45, system Settings is blocked by default during active limits, schedules, Complete Lock, and rest breaks while keeping temporary access for Ripple permission setup, Advanced Protection, and Accessibility recovery. Blocked apps opened in split-screen half-windows, floating small windows, external dual screens, or their own overlays are covered and their audio is paused."
           }
         },
         {
@@ -62,6 +85,14 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Open Settings > Apps > App launch, find Ripple, turn off Manage automatically, and enable Auto-launch, Secondary launch, and Run in background. Lock Ripple in Recents by pulling its card down until the padlock icon appears. If the Accessibility toggle is greyed out, open App info for Ripple and choose Allow restricted settings from the top-right menu."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Ripple free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. It is free, has no ads, and needs no account. Download the Android APK from the website or GitHub Releases."
           }
         }
       ]
@@ -73,7 +104,7 @@
 <p>I am the developer of <a href="https://ripplefocus.github.io/en/?ref=guides">Ripple</a>, a free app blocker, so keep that in mind. This guide is for people on Huawei or Honor phones (EMUI, HarmonyOS 4 and earlier, MagicOS) who want app limits they cannot cancel on impulse, and for parents setting up one of these phones for a child in person.</p>
 
 <div class="box">
-<strong>Short answer:</strong> Huawei and Honor Digital Balance lets you set app timers with a PIN, which is easy to extend when you know the PIN yourself. Ripple for Android (v0.1.44, free, no ads, no account) makes tightening take effect at once while loosening requires a 15-minute to 2-hour wait or an unlock code, blocks system Settings and floating windows during locks, and adds uninstall protection. It works on MagicOS, EMUI, and HarmonyOS 4 and earlier, and does not install on HarmonyOS NEXT (HarmonyOS 5).
+<strong>Short answer:</strong> Huawei and Honor Digital Balance lets you set app timers with a PIN, which is easy to extend when you know the PIN yourself. Ripple for Android (v0.1.45, free, no ads, no account) makes tightening take effect at once while loosening requires a wait of 15 minutes to 12 hours (4, 8 and 12 hours from Android v0.1.44) or an unlock code, blocks system Settings and floating windows during locks, and adds uninstall protection. It works on MagicOS, EMUI, and HarmonyOS 4 and earlier, and does not install on HarmonyOS NEXT (HarmonyOS 5).
 </div>
 
 <h2>Check which system the phone runs</h2>
@@ -85,11 +116,11 @@
 <tbody>
 <tr><td><strong>Digital Balance (built-in)</strong></td><td>PIN only; an adult owner who knows the PIN can extend time right away</td><td>Does not block Settings or floating-window workarounds for an adult owner</td><td>Enough if a gentle reminder works for you; weak against impulse overrides</td></tr>
 <tr><td><strong>Google Family Link</strong></td><td>Parent manages limits from a separate device</td><td>Managed through a supervised child Google account</td><td>Works on Honor global ROMs with Google services when remote parent control is needed; unavailable on Huawei phones without GMS and unsuitable for adult self-control</td></tr>
-<tr><td><strong>Ripple (Android v0.1.44)</strong></td><td>Tightening is immediate; loosening requires a 15-minute to 2-hour wait or an unlock code (Strict Mode allows unlock code only, up to 3 uses per day with a 72-hour reset)</td><td>Blocks system Settings by default during locks (with temporary access for permission setup, Advanced Protection, and Accessibility recovery); covers split-screen, floating small windows, external dual screens, and app overlays with audio paused; uninstall and time-change protection</td><td>Free, no ads, no account, local only; installed via APK (not on Google Play, AppGallery, or Honor App Market); no remote parent management; HarmonyOS NEXT unsupported</td></tr>
+<tr><td><strong>Ripple (Android v0.1.45)</strong></td><td>Tightening is immediate; loosening requires a wait of 15 minutes to 12 hours (4, 8 and 12 hours from Android v0.1.44) or an unlock code (Strict Mode allows unlock code only, up to 3 uses per day with a 72-hour reset)</td><td>Blocks system Settings by default during locks (with temporary access for permission setup, Advanced Protection, and Accessibility recovery); covers split-screen, floating small windows, external dual screens, and app overlays with audio paused; uninstall and time-change protection</td><td>Free, no ads, no account, local only; installed via APK (not on Google Play, AppGallery, or Honor App Market); no remote parent management; HarmonyOS NEXT unsupported</td></tr>
 </tbody>
 </table>
 
-<h2>What Ripple v0.1.44 does on Android</h2>
+<h2>What Ripple v0.1.45 does on Android</h2>
 <ul>
 <li><strong>Flexible limits and local suggestions:</strong> Set per-app daily limits from 1 minute to 12 hours, a shared daily total across multiple apps, a 0-minute full-day block, daily open-count caps, scheduled blocks, or one-tap Complete Lock. Local 7-day usage data suggests practical limits and schedules on the device.</li>
 <li><strong>Harder to loosen on impulse:</strong> Making a rule stricter applies right away. Loosening a rule takes a wait (15 minutes to 12 hours) or an unlock code. In Strict Mode, only the unlock code can loosen rules (up to 3 times a day, with a 72-hour reset).</li>
@@ -124,21 +155,25 @@
 <p>Ripple for iPhone (v0.1.5, iOS 16.0+) supports scheduled app blocking, uninstall prevention, time-change protection, and an unlock code. It does not have daily time limits, shared totals, 0-minute blocks, open-count caps, or Strict Mode.</p>
 
 <h2>Frequently asked questions</h2>
-<h3>Does Ripple work on HarmonyOS NEXT (HarmonyOS 5)?</h3>
-<p>No. Ripple is an Android APK. It runs on Honor MagicOS and Huawei EMUI or HarmonyOS 4 and earlier, and cannot install on HarmonyOS NEXT (HarmonyOS 5).</p>
-<h3>Why are built-in Digital Balance limits on Huawei and Honor easy to bypass?</h3>
-<p>Digital Balance uses a PIN. When you set it up for yourself, you know the PIN and can extend or remove the timer right away with no waiting period.</p>
-<h3>Does Ripple block system Settings and floating windows on Huawei and Honor phones?</h3>
-<p>Yes. Android v0.1.44 blocks system Settings by default during active limits, schedules, Complete Lock, and rest breaks (keeping temporary access for permission setup, Advanced Protection, and Accessibility recovery), and covers split-screen, floating small windows, external dual screens, and app overlays while pausing audio.</p>
 <h3>Does an EMUI, Magic OS or HarmonyOS cleanup or a restart reset Ripple's daily limits?</h3>
 <p>No, since v0.1.44. If the phone manager kills Ripple during a cleanup, or the phone restarts, today's usage for each app is kept, so daily limits keep counting from where they were. Blocking still pauses while the Accessibility Service is off, so keep Ripple set to manage manually in App launch with auto-launch, secondary launch and run in background allowed.</p>
+<h3>Does Ripple work on HarmonyOS NEXT (HarmonyOS 5)?</h3>
+<p>No. Ripple is an Android APK. It runs on Honor phones with MagicOS and Huawei phones with EMUI or HarmonyOS 4 and earlier. Huawei phones running HarmonyOS NEXT (HarmonyOS 5) cannot install Android APKs.</p>
+<h3>Why are built-in Digital Balance limits on Huawei and Honor easy to bypass?</h3>
+<p>Digital Balance relies on a PIN you set yourself. If you are limiting your own phone, you know the PIN and can extend or remove the limit in seconds without any mandatory waiting period.</p>
+<h3>Does Anti-Uninstall turn on by itself in Ripple?</h3>
+<p>From Android v0.1.45, Anti-Uninstall turns on after Device Admin is activated. Once it is on, it can only be turned off after the wait or with the unlock code, which helps keep a limit in place. Anti-Uninstall needs Android 11 or later.</p>
+<h3>Does Ripple block system Settings and floating windows on Huawei and Honor phones?</h3>
+<p>Yes. In Android v0.1.45, system Settings is blocked by default during active limits, schedules, Complete Lock, and rest breaks while keeping temporary access for Ripple permission setup, Advanced Protection, and Accessibility recovery. Blocked apps opened in split-screen half-windows, floating small windows, external dual screens, or their own overlays are covered and their audio is paused.</p>
+<h3>Which Huawei or Honor background settings keep Ripple running?</h3>
+<p>Open Settings &gt; Apps &gt; App launch, find Ripple, turn off Manage automatically, and enable Auto-launch, Secondary launch, and Run in background. Lock Ripple in Recents by pulling its card down until the padlock icon appears. If the Accessibility toggle is greyed out, open App info for Ripple and choose Allow restricted settings from the top-right menu.</p>
 <h3>Is Ripple free?</h3>
 <p>Yes. It is free, has no ads, and needs no account. Download the Android APK from the website or GitHub Releases.</p>
 
 <h2>Get Ripple</h2>
 <ul>
 <li><a href="https://ripplefocus.github.io/en/?ref=guides">Ripple website</a> · <a href="https://ripplefocus.github.io/en/faq/?ref=guides">Full FAQ</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk?ref=guides">Latest Android APK</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/tag/v0.1.44?ref=guides">v0.1.44 release notes</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk?ref=guides">Latest Android APK</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/tag/v0.1.45?ref=guides">v0.1.45 release notes</a></li>
 <li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa?ref=guides">iPhone v0.1.5 (.ipa)</a></li>
 <li><a href="../honor-huawei-app-limits-zh/" lang="zh-CN">中文版</a> · <a href="../">More Ripple guides</a></li>
 </ul>
