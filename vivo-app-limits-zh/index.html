@@ -1,6 +1,6 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>vivo 和 iQOO 应用限时总被自己关掉：更难随手解除的安卓方案（OriginOS / Funtouch OS）</title>
-<meta name="description" content="vivo 与 iQOO 手机自带应用限时几秒就能在设置里延长或取消。对比系统自带限时、Google Family Link 与涟漪安卓 v0.1.44 的防绕过能力、OriginOS 后台保活设置和诚实局限。">
+<meta name="description" content="vivo 与 iQOO 手机自带应用限时几秒就能在设置里延长或取消。对比系统自带限时、Google Family Link 与涟漪安卓 v0.1.45 的防绕过能力、OriginOS 后台保活设置和诚实局限。">
 <link rel="canonical" href="https://ripple-focus-app.github.io/vivo-app-limits-zh/">
 <link rel="alternate" hreflang="en" href="https://ripple-focus-app.github.io/vivo-app-limits/">
 <link rel="alternate" type="application/atom+xml" title="Ripple guides" href="https://ripple-focus-app.github.io/feed.xml">
@@ -11,27 +11,42 @@
     {
       "@type": "Article",
       "headline": "vivo 和 iQOO 应用限时总被自己关掉：更难随手解除的安卓方案（OriginOS / Funtouch OS）",
-      "description": "vivo 与 iQOO 手机自带应用限时几秒就能在设置里延长或取消。对比系统自带限时、Google Family Link 与涟漪安卓 v0.1.44 的防绕过能力、OriginOS 后台保活设置和诚实局限。",
+      "description": "vivo 与 iQOO 手机自带应用限时几秒就能在设置里延长或取消。对比系统自带限时、Google Family Link 与涟漪安卓 v0.1.45 的防绕过能力、OriginOS 后台保活设置和诚实局限。",
       "inLanguage": "zh-CN",
       "url": "https://ripple-focus-app.github.io/vivo-app-limits-zh/",
       "mainEntityOfPage": "https://ripple-focus-app.github.io/vivo-app-limits-zh/",
-      "author": {"@type": "Person", "name": "Ripple developer"},
+      "author": {
+        "@type": "Person",
+        "name": "Ripple developer"
+      },
       "datePublished": "2026-11-22T03:50:29+08:00",
-      "dateModified": "2026-12-28T06:20:00+08:00",
+      "dateModified": "2026-12-29T02:20+08:00",
       "about": {
         "@type": "SoftwareApplication",
         "name": "涟漪 (Ripple)",
-        "softwareVersion": "0.1.44",
+        "softwareVersion": "0.1.45",
         "applicationCategory": "LifestyleApplication",
         "operatingSystem": "Android 8.0+, iOS 16.0+",
         "url": "https://ripplefocus.github.io/?ref=guides",
-        "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/tag/v0.1.44?ref=guides",
-        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CNY"}
+        "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/tag/v0.1.45?ref=guides",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "CNY"
+        }
       }
     },
     {
       "@type": "FAQPage",
-      "mainEntity": [{"@type": "Question", "name": "vivo 手机一键清理或重启后，涟漪的每日限额会清零吗？", "acceptedAnswer": {"@type": "Answer", "text": "从安卓 v0.1.44 起不会。OriginOS 或 Funtouch OS 在后台杀掉涟漪、一键清理或手机重启后，当天已用的时间照样计入，限额不会重新变满。无障碍被关掉期间拦截会暂停，重新打开后恢复，所以要允许涟漪后台运行。"}},
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "vivo 手机一键清理或重启后，涟漪的每日限额会清零吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "从安卓 v0.1.44 起不会。OriginOS 或 Funtouch OS 在后台杀掉涟漪、一键清理或手机重启后，当天已用的时间照样计入，限额不会重新变满。无障碍被关掉期间拦截会暂停，重新打开后恢复，所以要允许涟漪后台运行。"
+          }
+        },
         {
           "@type": "Question",
           "name": "为什么 vivo 和 iQOO 自带的应用限时一关就没了？",
@@ -45,7 +60,15 @@
           "name": "涟漪在 vivo 手机上会拦截系统设置吗？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "会的。安卓 v0.1.44 在受限、定时、完全锁定和休息期间默认拦截系统设置，同时保留涟漪权限引导、高级保护和无障碍恢复时的临时放行，也可以在应用选择列表里手动放行设置或单独设限额。"
+            "text": "会的。安卓 v0.1.45 在受限、定时、完全锁定和休息期间默认拦截系统设置，同时保留涟漪权限引导、高级保护和无障碍恢复时的临时放行，也可以在应用选择列表里手动放行设置或单独设限额。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "激活设备管理器后，防卸载会自动打开吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "安卓 v0.1.45 起，激活设备管理器成功后会打开「防止一时冲动卸载」。打开后只有等完或用解锁码才能关掉，这样设好的限额更不容易被一时冲动卸载掉。防卸载需要安卓 11 及以上。"
           }
         },
         {
@@ -53,7 +76,7 @@
           "name": "OriginOS 和 Funtouch OS 的悬浮小窗、分屏能拦住吗？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "可以。安卓 v0.1.44 会对分屏半窗、悬浮小窗、外接双屏和受限应用自带悬浮层加遮罩并暂停音频，无障碍服务重连后也会立刻补扫窗口。"
+            "text": "可以。安卓 v0.1.45 会对分屏半窗、悬浮小窗、外接双屏和受限应用自带悬浮层加遮罩并暂停音频，无障碍服务重连后也会立刻补扫窗口。"
           }
         },
         {
@@ -62,6 +85,14 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "在应用设置里允许涟漪自启动、允许后台高耗电（电池不限制），在最近任务页把涟漪加锁，并保持无障碍权限开启。系统升级后建议再检查一次。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "涟漪收费吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "免费，无广告，不需要注册账号。可以从官网或 GitHub Releases 下载安卓安装包。"
           }
         }
       ]
@@ -73,7 +104,7 @@
 <p>我是免费自律应用<a href="https://ripplefocus.github.io/?ref=guides">涟漪（Ripple）</a>的开发者，阅读时请留意这一背景。这篇内容面向使用 vivo 或 iQOO（OriginOS / Funtouch OS）想管住自己刷手机的成年人，也面向需要给孩子当面设规则的家长。</p>
 
 <div class="box">
-<strong>简短回答：</strong>vivo 系统自带的应用限时对手机持有人没有强制等待期，也没有独立解锁码，到点后进设置几秒就能关掉。如果你需要更难一时冲动解除的限制，涟漪安卓版（v0.1.44，免费、无广告、免注册）改严立刻生效，放宽需要等待 15 分钟到 2 小时或输入解锁码，锁定期间默认拦截系统设置和悬浮小窗，并提供防卸载保护。
+<strong>简短回答：</strong>vivo 系统自带的应用限时对手机持有人没有强制等待期，也没有独立解锁码，到点后进设置几秒就能关掉。如果你需要更难一时冲动解除的限制，涟漪安卓版（v0.1.45，免费、无广告、免注册）改严立刻生效，放宽需要等待 15 分钟到 12 小时（安卓 v0.1.44 起最长 12 小时）或输入解锁码，锁定期间默认拦截系统设置和悬浮小窗，并提供防卸载保护。
 </div>
 
 <h2>vivo 和 iQOO 上常见方案对比</h2>
@@ -82,11 +113,11 @@
 <tbody>
 <tr><td><strong>系统自带屏幕使用时间 / 应用限时</strong></td><td>成年人自己使用时无门槛，进设置即可延长或删除</td><td>不拦系统设置，也不拦小窗绕过</td><td>适合只需要轻提醒的人，防不住一时冲动手动关掉</td></tr>
 <tr><td><strong>Google Family Link</strong></td><td>由家长在另一台设备上管理</td><td>依赖受监管的儿童 Google 账号</td><td>适合海外版机型且需要家长远程管理的情况；需要 Google 账号，不适合成年人自律</td></tr>
-<tr><td><strong>涟漪安卓版（v0.1.44）</strong></td><td>等待 15 分钟至 12 小时、解锁码，或严格模式（仅解锁码，每日最多 3 次，忘码 72 小时重置）</td><td>锁定期间默认拦截系统设置；分屏半窗、悬浮小窗、外接双屏与应用自带悬浮层加遮罩并暂停音频</td><td>免费、无广告、纯本地运行。需从官网或 GitHub 下载安装包（未上架 vivo 应用商店或 Google Play），无远程家长管理</td></tr>
+<tr><td><strong>涟漪安卓版（v0.1.45）</strong></td><td>等待 15 分钟至 12 小时、解锁码，或严格模式（仅解锁码，每日最多 3 次，忘码 72 小时重置）</td><td>锁定期间默认拦截系统设置；分屏半窗、悬浮小窗、外接双屏与应用自带悬浮层加遮罩并暂停音频</td><td>免费、无广告、纯本地运行。需从官网或 GitHub 下载安装包（未上架 vivo 应用商店或 Google Play），无远程家长管理</td></tr>
 </tbody>
 </table>
 
-<h2>涟漪安卓 v0.1.44 的核心功能</h2>
+<h2>涟漪安卓 v0.1.45 的核心功能</h2>
 <ul>
 <li><strong>近 7 天本地用量与建议：</strong>「自律 APP」页可根据近 7 天使用习惯自动推荐每日限额与自律时段，在本机直接计算，不上传，且只收紧不放松现有规则。</li>
 <li><strong>多种限制方式：</strong>支持单应用每日时长（含 0 分钟全天禁开）、共用每日总时长、每日打开次数上限、按时段锁定、定时暂停和一键完全锁定。</li>
@@ -120,21 +151,25 @@
 <p>涟漪 iPhone 版是 v0.1.5（iOS 16 及以上），支持按时段屏蔽选中的应用、防止删除应用、防改时间，用解锁码解除。没有每日时长、0 分钟、严格模式和打开次数上限。每日时长可以用苹果自带的屏幕使用时间，密码自己保管。</p>
 
 <h2>常见问题</h2>
-<h3>为什么 vivo 和 iQOO 自带的应用限时一关就没了？</h3>
-<p>OriginOS 和 Funtouch OS 自带限时对成年人没有等待期，也没有独立的解锁码，时间到了进设置延长或删掉只需要几秒。</p>
-<h3>涟漪在 vivo 手机上会拦系统设置吗？</h3>
-<p>会的。v0.1.44 在受限、定时、完全锁定和休息期间默认拦截系统设置，同时保留涟漪权限引导、高级保护和无障碍恢复时的临时放行，也可以在应用列表里手动调整设置权限。</p>
-<h3>OriginOS 的悬浮小窗和分屏能拦住吗？</h3>
-<p>可以。v0.1.44 会对分屏半窗、悬浮小窗、外接双屏和受限应用自带悬浮层加遮罩并暂停音频。</p>
 <h3>vivo 手机一键清理或重启后，涟漪的每日限额会清零吗？</h3>
 <p>从安卓 v0.1.44 起不会。OriginOS 或 Funtouch OS 在后台杀掉涟漪、一键清理或手机重启后，当天已用的时间照样计入，限额不会重新变满。无障碍被关掉期间拦截会暂停，重新打开后恢复，所以要允许涟漪后台运行。</p>
+<h3>为什么 vivo 和 iQOO 自带的应用限时一关就没了？</h3>
+<p>OriginOS、Funtouch OS 自带的应用限时对成年人没有等待期，也没有独立的解锁码。时间到了之后，打开系统设置延长或取消限时只需要几秒。</p>
+<h3>涟漪在 vivo 手机上会拦截系统设置吗？</h3>
+<p>会的。安卓 v0.1.45 在受限、定时、完全锁定和休息期间默认拦截系统设置，同时保留涟漪权限引导、高级保护和无障碍恢复时的临时放行，也可以在应用选择列表里手动放行设置或单独设限额。</p>
+<h3>激活设备管理器后，防卸载会自动打开吗？</h3>
+<p>安卓 v0.1.45 起，激活设备管理器成功后会打开「防止一时冲动卸载」。打开后只有等完或用解锁码才能关掉，这样设好的限额更不容易被一时冲动卸载掉。防卸载需要安卓 11 及以上。</p>
+<h3>OriginOS 和 Funtouch OS 的悬浮小窗、分屏能拦住吗？</h3>
+<p>可以。安卓 v0.1.45 会对分屏半窗、悬浮小窗、外接双屏和受限应用自带悬浮层加遮罩并暂停音频，无障碍服务重连后也会立刻补扫窗口。</p>
+<h3>vivo 手机上要开哪些后台设置才能避免涟漪被清理？</h3>
+<p>在应用设置里允许涟漪自启动、允许后台高耗电（电池不限制），在最近任务页把涟漪加锁，并保持无障碍权限开启。系统升级后建议再检查一次。</p>
 <h3>涟漪收费吗？</h3>
 <p>免费，无广告，不需要注册账号。可以从官网或 GitHub Releases 下载安卓安装包。</p>
 
 <h2>获取涟漪</h2>
 <ul>
 <li><a href="https://ripplefocus.github.io/?ref=guides">涟漪官网</a> · <a href="https://ripplefocus.github.io/faq/?ref=guides">完整常见问题</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk?ref=guides">安卓最新安装包</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/tag/v0.1.44?ref=guides">v0.1.44 更新说明</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk?ref=guides">安卓最新安装包</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/tag/v0.1.45?ref=guides">v0.1.45 更新说明</a></li>
 <li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa?ref=guides">iPhone v0.1.5（.ipa）</a></li>
 <li><a href="../vivo-app-limits/" lang="en">English</a> · <a href="../">更多涟漪指南</a></li>
 </ul>

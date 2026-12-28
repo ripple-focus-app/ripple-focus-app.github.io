@@ -1,6 +1,6 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Xiaomi, Redmi and POCO app limits keep getting lifted: stricter Android limits (HyperOS / MIUI)</title>
-<meta name="description" content="Screen time limits on Xiaomi, Redmi and POCO phones (HyperOS and MIUI) can be removed by the phone owner in seconds. Compare Xiaomi Screen Time, Google Family Link, and Ripple for Android (v0.1.44) for limits that require a wait or unlock code, plus Xiaomi Autostart and battery settings.">
+<meta name="description" content="Screen time limits on Xiaomi, Redmi and POCO phones (HyperOS and MIUI) can be removed by the phone owner in seconds. Compare Xiaomi Screen Time, Google Family Link, and Ripple for Android (v0.1.45) for limits that require a wait or unlock code, plus Xiaomi Autostart and battery settings.">
 <link rel="canonical" href="https://ripple-focus-app.github.io/xiaomi-app-limits/">
 <link rel="alternate" hreflang="zh-CN" href="https://ripple-focus-app.github.io/xiaomi-app-limits-zh/">
 <link rel="alternate" type="application/atom+xml" title="Ripple guides" href="https://ripple-focus-app.github.io/feed.xml">
@@ -11,27 +11,42 @@
     {
       "@type": "Article",
       "headline": "Xiaomi, Redmi and POCO app limits keep getting lifted: stricter Android limits (HyperOS / MIUI)",
-      "description": "Screen time limits on Xiaomi, Redmi and POCO phones (HyperOS and MIUI) can be removed by the phone owner in seconds. Compare Xiaomi Screen Time, Google Family Link, and Ripple for Android (v0.1.44) for limits that require a wait or unlock code, plus Xiaomi Autostart and battery settings.",
+      "description": "Screen time limits on Xiaomi, Redmi and POCO phones (HyperOS and MIUI) can be removed by the phone owner in seconds. Compare Xiaomi Screen Time, Google Family Link, and Ripple for Android (v0.1.45) for limits that require a wait or unlock code, plus Xiaomi Autostart and battery settings.",
       "inLanguage": "en",
       "url": "https://ripple-focus-app.github.io/xiaomi-app-limits/",
       "mainEntityOfPage": "https://ripple-focus-app.github.io/xiaomi-app-limits/",
-      "author": {"@type": "Person", "name": "Ripple developer"},
+      "author": {
+        "@type": "Person",
+        "name": "Ripple developer"
+      },
       "datePublished": "2026-11-22T01:50:44+08:00",
-      "dateModified": "2026-12-28T04:20:00+08:00",
+      "dateModified": "2026-12-29T02:20+08:00",
       "about": {
         "@type": "SoftwareApplication",
         "name": "Ripple",
-        "softwareVersion": "0.1.44",
+        "softwareVersion": "0.1.45",
         "applicationCategory": "LifestyleApplication",
         "operatingSystem": "Android 8.0+, iOS 16.0+",
         "url": "https://ripplefocus.github.io/en/?ref=guides",
-        "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/tag/v0.1.44?ref=guides",
-        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+        "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/tag/v0.1.45?ref=guides",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
       }
     },
     {
       "@type": "FAQPage",
-      "mainEntity": [{"@type": "Question", "name": "Does a HyperOS cleanup or a restart reset Ripple's daily limits on Xiaomi?", "acceptedAnswer": {"@type": "Answer", "text": "No, as of Android v0.1.44. Time already used today stays counted after HyperOS or MIUI kills Ripple in the background, after a one tap cleanup, or after a restart, so the daily limit does not refill. If Accessibility is turned off, blocking pauses until it is turned back on, so keep Autostart on and battery saver set to No restrictions."}},
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does a HyperOS cleanup or a restart reset Ripple's daily limits on Xiaomi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, as of Android v0.1.44. Time already used today stays counted after HyperOS or MIUI kills Ripple in the background, after a one tap cleanup, or after a restart, so the daily limit does not refill. If Accessibility is turned off, blocking pauses until it is turned back on, so keep Autostart on and battery saver set to No restrictions."
+          }
+        },
         {
           "@type": "Question",
           "name": "Why are built-in app limits on Xiaomi, Redmi and POCO phones so easy to bypass?",
@@ -46,6 +61,14 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Allow Autostart, set Battery saver to No restrictions, lock the app in Recents so memory cleanup does not close it, and keep its Accessibility Service enabled. Ripple also links to a step-by-step keep-alive guide."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Anti-Uninstall turn on by itself in Ripple?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "From Android v0.1.45, Anti-Uninstall turns on after Device Admin is activated. Once it is on, it can only be turned off after the wait or with the unlock code, which helps keep a limit in place. Anti-Uninstall needs Android 11 or later."
           }
         },
         {
@@ -71,6 +94,14 @@
             "@type": "Answer",
             "text": "Ripple is free, has no ads, and requires no account. It is not on Google Play, F-Droid, or Xiaomi GetApps because of Accessibility Service and Device Administrator requirements. You install the APK from the website or GitHub Releases."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Ripple free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Ripple is free, shows no ads, and requires no account. Download the Android APK from the website or GitHub Releases."
+          }
         }
       ]
     }
@@ -81,12 +112,12 @@
 <p>I am the developer of Ripple, a free app blocker, so keep that in mind. This page is for people using a Xiaomi, Redmi or POCO phone on HyperOS or MIUI. Some want to limit their own screen time. Others are parents setting up a Xiaomi phone for a child.</p>
 
 <div class="box">
-<strong>Short answer:</strong> Built-in Screen Time / Digital Wellbeing on Xiaomi lets the phone owner remove a timer in seconds. If you want limits that require a 15 minute to 12 hour wait or an unlock code to loosen, Ripple for Android (v0.1.44, free, no ads, no account) adds Strict Mode, Anti-Uninstall, Settings blocking, and floating window/split-screen coverage. Because HyperOS and MIUI aggressively stop background apps, you still need to enable Autostart, set Battery saver to No restrictions, and lock Ripple in Recents.
+<strong>Short answer:</strong> Built-in Screen Time / Digital Wellbeing on Xiaomi lets the phone owner remove a timer in seconds. If you want limits that require a 15 minute to 12 hour wait or an unlock code to loosen, Ripple for Android (v0.1.45, free, no ads, no account) adds Strict Mode, Anti-Uninstall, Settings blocking, and floating window/split-screen coverage. Because HyperOS and MIUI aggressively stop background apps, you still need to enable Autostart, set Battery saver to No restrictions, and lock Ripple in Recents.
 </div>
 
 <h2>Quick comparison on Xiaomi, Redmi and POCO</h2>
 <table>
-<thead><tr><th>Feature</th><th>Xiaomi Screen Time / Digital Wellbeing</th><th>Google Family Link (global ROM)</th><th>Ripple for Android (v0.1.44)</th></tr></thead>
+<thead><tr><th>Feature</th><th>Xiaomi Screen Time / Digital Wellbeing</th><th>Google Family Link (global ROM)</th><th>Ripple for Android (v0.1.45)</th></tr></thead>
 <tbody>
 <tr><td>Price and account</td><td>Built-in, free</td><td>Free, Google accounts required</td><td>Free, no ads, no account, offline</td></tr>
 <tr><td>Loosening a limit</td><td>Instant in Settings</td><td>Parent approves from their phone</td><td>15 to 120 min wait (30 min default for short video) or unlock code; Strict Mode requires code only</td></tr>
@@ -102,7 +133,7 @@
 <p>For an adult managing their own phone, or a child without Family Link, the common failure point is how fast you can lift a limit. When time runs out, you can open Settings and delete the timer in a few seconds.</p>
 
 <h2>If the phone is yours</h2>
-<p>Ripple for Android (v0.1.44, Android 8.0 or later) lets you set daily time limits, scheduled blocks, daily open counts, use-then-rest cycles, or a one-tap Complete Lock (with optional sleep sounds). On the Limits tab, Ripple can also suggest daily limits and focus schedules from your past 7 days of usage. That calculation stays local on your phone and never loosens existing rules.</p>
+<p>Ripple for Android (v0.1.45, Android 8.0 or later) lets you set daily time limits, scheduled blocks, daily open counts, use-then-rest cycles, or a one-tap Complete Lock (with optional sleep sounds). On the Limits tab, Ripple can also suggest daily limits and focus schedules from your past 7 days of usage. That calculation stays local on your phone and never loosens existing rules.</p>
 <p>Making a rule stricter applies right away. Loosening any rule takes a wait (15 minutes by default, 30 minutes for short-video apps, adjustable up to 12 hours) or an unlock code. If you know you will wait out the timer, give the unlock code to someone you trust and turn on Strict Mode so only the code works. Setting a daily limit of 0 minutes keeps an app closed all day. You can also block specific domains in Chrome.</p>
 
 <h2>If the phone is your child's</h2>
@@ -132,23 +163,27 @@
 <p>Ripple for iPhone is v0.1.5 (iOS 16.0 or later). It blocks chosen apps during set hours, prevents app deletion, protects against clock changes, and uses an unlock code. It does not have daily time limits, 0-minute limits, Strict Mode, or open count limits yet. Apple's Screen Time with a passcode held by someone else covers daily limits on iOS.</p>
 
 <h2>FAQ</h2>
-<h3>Why are built-in app limits on Xiaomi, Redmi and POCO phones so easy to bypass?</h3>
-<p>Xiaomi Screen Time and Google Digital Wellbeing have no waiting period or separate lock for an adult using their own phone. Once time runs out, you can open Settings and delete the timer in seconds.</p>
-<h3>Which HyperOS or MIUI settings keep an app blocker running on Xiaomi?</h3>
-<p>Enable Autostart, set Battery saver to No restrictions, lock Ripple in Recents, and keep Accessibility enabled. Without those, HyperOS battery management may stop the blocker in the background.</p>
-<h3>Does Ripple block Settings, floating windows and split-screen on Xiaomi?</h3>
-<p>Yes. From v0.1.43, Ripple blocks system Settings by default during active limits, schedules, Complete Lock, and rest breaks (with temporary access for Ripple's own permission setup and recovery), and covers restricted apps in floating windows and split-screen halves while pausing audio.</p>
-<h3>Can Ripple be uninstalled or bypassed on a Xiaomi phone?</h3>
-<p>Strict Mode and Anti-Uninstall (Android 11+) use Device Administrator and block Reset app preferences dialogs, making impulse bypass much harder. Android Safe Mode, factory reset, and ADB uninstall over USB remain OS-level ways around any non-root blocker.</p>
 <h3>Does a HyperOS cleanup or a restart reset Ripple's daily limits on Xiaomi?</h3>
 <p>No, as of Android v0.1.44. Time already used today stays counted after HyperOS or MIUI kills Ripple in the background, after a one tap cleanup, or after a restart, so the daily limit does not refill. If Accessibility is turned off, blocking pauses until it is turned back on, so keep Autostart on and battery saver set to No restrictions.</p>
+<h3>Why are built-in app limits on Xiaomi, Redmi and POCO phones so easy to bypass?</h3>
+<p>Xiaomi Screen Time and Google Digital Wellbeing have no mandatory waiting period or separate unlock code for an adult using their own phone. Once time runs out, you can open Settings and raise or remove the timer in seconds.</p>
+<h3>Which HyperOS or MIUI settings keep an app blocker running on Xiaomi?</h3>
+<p>Allow Autostart, set Battery saver to No restrictions, lock the app in Recents so memory cleanup does not close it, and keep its Accessibility Service enabled. Ripple also links to a step-by-step keep-alive guide.</p>
+<h3>Does Anti-Uninstall turn on by itself in Ripple?</h3>
+<p>From Android v0.1.45, Anti-Uninstall turns on after Device Admin is activated. Once it is on, it can only be turned off after the wait or with the unlock code, which helps keep a limit in place. Anti-Uninstall needs Android 11 or later.</p>
+<h3>Does Ripple block Settings, floating windows and split-screen on Xiaomi?</h3>
+<p>Yes. From Android v0.1.43, Ripple blocks system Settings by default during active limits, schedules, Complete Lock, and rest breaks while keeping temporary access for Ripple permission setup, Advanced Protection, and Accessibility recovery. It also covers restricted apps in floating windows and split-screen halves and pauses their audio.</p>
+<h3>Can Ripple be uninstalled or bypassed on a Xiaomi phone?</h3>
+<p>With Strict Mode and Anti-Uninstall enabled on Android 11+, Ripple uses Device Administrator and blocks the Reset app preferences confirmation dialog, making impulse bypass much harder. Android Safe Mode, factory reset, and ADB uninstall over USB can still remove any non-root blocker.</p>
+<h3>Is Ripple free and available on Google Play or Xiaomi GetApps?</h3>
+<p>Ripple is free, has no ads, and requires no account. It is not on Google Play, F-Droid, or Xiaomi GetApps because of Accessibility Service and Device Administrator requirements. You install the APK from the website or GitHub Releases.</p>
 <h3>Is Ripple free?</h3>
 <p>Yes. Ripple is free, shows no ads, and requires no account. Download the Android APK from the website or GitHub Releases.</p>
 
 <h2>Get Ripple</h2>
 <ul>
 <li><a href="https://ripplefocus.github.io/en/?ref=guides">Ripple website (English)</a> · <a href="https://ripplefocus.github.io/en/keep-alive-guide/?ref=guides">Keep-alive guide</a> · <a href="https://ripplefocus.github.io/en/faq/?ref=guides">Full FAQ</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk?ref=guides">Latest Android APK</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/tag/v0.1.44?ref=guides">v0.1.44 release notes</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk?ref=guides">Latest Android APK</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/tag/v0.1.45?ref=guides">v0.1.45 release notes</a></li>
 <li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa?ref=guides">iPhone v0.1.5 (.ipa)</a></li>
 <li><a href="../xiaomi-app-limits-zh/" lang="zh-CN">中文版</a> · <a href="../">More Ripple guides</a></li>
 </ul>

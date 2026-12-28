@@ -1,6 +1,6 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>小米、红米、POCO 手机应用限时总被自己解除：澎湃 OS / MIUI 怎么设不容易放松的限制</title>
-<meta name="description" content="小米、红米、POCO 手机（澎湃 OS 和 MIUI）自带的屏幕时间限制几秒就能删掉。对比小米自带屏幕时间、Google Family Link 与涟漪安卓版（v0.1.44），说明放松要等待或解锁码的限制、防小窗分屏、小米自启动与省电设置，以及 iPhone v0.1.5 现状。">
+<meta name="description" content="小米、红米、POCO 手机（澎湃 OS 和 MIUI）自带的屏幕时间限制几秒就能删掉。对比小米自带屏幕时间、Google Family Link 与涟漪安卓版（v0.1.45），说明放松要等待或解锁码的限制、防小窗分屏、小米自启动与省电设置，以及 iPhone v0.1.5 现状。">
 <link rel="canonical" href="https://ripple-focus-app.github.io/xiaomi-app-limits-zh/">
 <link rel="alternate" hreflang="en" href="https://ripple-focus-app.github.io/xiaomi-app-limits/">
 <link rel="alternate" type="application/atom+xml" title="Ripple guides" href="https://ripple-focus-app.github.io/feed.xml">
@@ -11,27 +11,42 @@
     {
       "@type": "Article",
       "headline": "小米、红米、POCO 手机应用限时总被自己解除：澎湃 OS / MIUI 怎么设不容易放松的限制",
-      "description": "小米、红米、POCO 手机（澎湃 OS 和 MIUI）自带的屏幕时间限制几秒就能删掉。对比小米自带屏幕时间、Google Family Link 与涟漪安卓版（v0.1.44），说明放松要等待或解锁码的限制、防小窗分屏、小米自启动与省电设置，以及 iPhone v0.1.5 现状。",
+      "description": "小米、红米、POCO 手机（澎湃 OS 和 MIUI）自带的屏幕时间限制几秒就能删掉。对比小米自带屏幕时间、Google Family Link 与涟漪安卓版（v0.1.45），说明放松要等待或解锁码的限制、防小窗分屏、小米自启动与省电设置，以及 iPhone v0.1.5 现状。",
       "inLanguage": "zh-CN",
       "url": "https://ripple-focus-app.github.io/xiaomi-app-limits-zh/",
       "mainEntityOfPage": "https://ripple-focus-app.github.io/xiaomi-app-limits-zh/",
-      "author": {"@type": "Person", "name": "Ripple developer"},
+      "author": {
+        "@type": "Person",
+        "name": "Ripple developer"
+      },
       "datePublished": "2026-11-22T01:50:44+08:00",
-      "dateModified": "2026-12-28T04:20:00+08:00",
+      "dateModified": "2026-12-29T02:20+08:00",
       "about": {
         "@type": "SoftwareApplication",
         "name": "涟漪 Ripple",
-        "softwareVersion": "0.1.44",
+        "softwareVersion": "0.1.45",
         "applicationCategory": "LifestyleApplication",
         "operatingSystem": "Android 8.0+, iOS 16.0+",
         "url": "https://ripplefocus.github.io/?ref=guides",
-        "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/tag/v0.1.44?ref=guides",
-        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+        "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/tag/v0.1.45?ref=guides",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
       }
     },
     {
       "@type": "FAQPage",
-      "mainEntity": [{"@type": "Question", "name": "小米手机一键清理或重启后，涟漪的每日限额会清零吗？", "acceptedAnswer": {"@type": "Answer", "text": "从安卓 v0.1.44 起不会。澎湃 OS 或 MIUI 在后台杀掉涟漪、一键清理或手机重启后，当天已用的时间照样计入，限额不会重新变满。无障碍被关掉期间拦截会暂停，重新打开后恢复，所以要保持自启动开启、省电策略设为无限制。"}},
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "小米手机一键清理或重启后，涟漪的每日限额会清零吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "从安卓 v0.1.44 起不会。澎湃 OS 或 MIUI 在后台杀掉涟漪、一键清理或手机重启后，当天已用的时间照样计入，限额不会重新变满。无障碍被关掉期间拦截会暂停，重新打开后恢复，所以要保持自启动开启、省电策略设为无限制。"
+          }
+        },
         {
           "@type": "Question",
           "name": "小米自带的应用限时为什么总管不住？",
@@ -46,6 +61,14 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "给涟漪开启自启动，省电策略改成无限制，在最近任务列表里给涟漪卡片加锁，并保持无障碍权限开启。从 v0.1.43 起，无障碍重连后会立刻补扫当前窗口。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "激活设备管理器后，防卸载会自动打开吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "安卓 v0.1.45 起，激活设备管理器成功后会打开「防止一时冲动卸载」。打开后只有等完或用解锁码才能关掉，这样设好的限额更不容易被一时冲动卸载掉。防卸载需要安卓 11 及以上。"
           }
         },
         {
@@ -71,6 +94,14 @@
             "@type": "Answer",
             "text": "涟漪免费、无广告、不用注册账号。因为需要无障碍和设备管理器权限，目前未上架小米应用商店、Google Play 或 F-Droid，需从官网或 GitHub Releases 下载 APK 安装。"
           }
+        },
+        {
+          "@type": "Question",
+          "name": "涟漪收费吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "免费，无广告，不需要注册账号，直接从官网或 GitHub Releases 下载安装即可。"
+          }
         }
       ]
     }
@@ -81,12 +112,12 @@
 <p>先说明身份：我是免费应用拦截软件涟漪（Ripple）的开发者。这篇写给用小米、红米或 POCO 手机（澎湃 OS 或 MIUI）的人，一部分是大人想管住自己，另一部分是家长把小米手机交给孩子用。</p>
 
 <div class="box">
-<strong>先说结论：</strong>小米自带的屏幕时间管理对拿着手机的人没有等待期，几秒钟就能删掉限时。如果你想要放松规则必须等待 15 分钟到 12 小时或输入解锁码，可以用涟漪安卓版（v0.1.44，免费、无广告、不用账号），它带严格模式、防卸载、受限期间拦截系统设置，以及小窗和分屏遮罩。澎湃 OS 和 MIUI 杀后台较严，装完后需要开自启动、省电策略选无限制并在最近任务里加锁。
+<strong>先说结论：</strong>小米自带的屏幕时间管理对拿着手机的人没有等待期，几秒钟就能删掉限时。如果你想要放松规则必须等待 15 分钟到 12 小时或输入解锁码，可以用涟漪安卓版（v0.1.45，免费、无广告、不用账号），它带严格模式、防卸载、受限期间拦截系统设置，以及小窗和分屏遮罩。澎湃 OS 和 MIUI 杀后台较严，装完后需要开自启动、省电策略选无限制并在最近任务里加锁。
 </div>
 
 <h2>小米手机上几种方案对比</h2>
 <table>
-<thead><tr><th>项目</th><th>小米屏幕时间管理 / 数字健康</th><th>Google Family Link（国际版）</th><th>涟漪安卓版（v0.1.44）</th></tr></thead>
+<thead><tr><th>项目</th><th>小米屏幕时间管理 / 数字健康</th><th>Google Family Link（国际版）</th><th>涟漪安卓版（v0.1.45）</th></tr></thead>
 <tbody>
 <tr><td>费用与账号</td><td>系统自带，免费</td><td>免费，需 Google 账号</td><td>免费，无广告，不用账号，离线运行</td></tr>
 <tr><td>放松限制</td><td>设置里立刻可改或删除</td><td>需家长在自己手机审批</td><td>等 15 分钟到 12 小时（短视频默认 30 分钟）或输入解锁码；严格模式仅认解锁码</td></tr>
@@ -102,7 +133,7 @@
 <p>常见的问题是，大人自己用手机（或者孩子熟悉手机且没装家长远程管控）时，限制太容易解除。时间一到打开设置，把限时调大或关掉就能接着刷，前后不到十秒。</p>
 
 <h2>手机是你自己的</h2>
-<p>涟漪安卓版（v0.1.44，安卓 8.0 及以上）支持给每个应用设每日时长、按时段屏蔽、限制一天打开几次、用一会儿歇一会儿，也可以一键完全锁定（睡前可配助眠白噪音）。软件还会根据本机近 7 天使用习惯给出限额与时段建议，计算只在手机本地进行，不存云端，也不会自动放宽已有规则。</p>
+<p>涟漪安卓版（v0.1.45，安卓 8.0 及以上）支持给每个应用设每日时长、按时段屏蔽、限制一天打开几次、用一会儿歇一会儿，也可以一键完全锁定（睡前可配助眠白噪音）。软件还会根据本机近 7 天使用习惯给出限额与时段建议，计算只在手机本地进行，不存云端，也不会自动放宽已有规则。</p>
 <p>把规则改严马上生效，放松任何规则都要等 15 分钟（短视频类默认 30 分钟，最长可设 12 小时）或者输入解锁码。如果你知道自己会把等待时间熬完，就把解锁码交给信得过的人，再打开严格模式，这样只有解锁码能放松规则。每日时长设成 0 分钟，这个应用一整天都打不开。也可以在 Chrome 里按域名拦截指定网站。</p>
 
 <h2>手机是孩子的</h2>
@@ -132,23 +163,27 @@
 <p>涟漪 iPhone 版目前是 v0.1.5（iOS 16.0 及以上），支持按时段屏蔽选定应用、防卸载、防改时间和解锁码。暂不支持每日时长限额、0 分钟全天禁开、严格模式和打开次数限制。iOS 上如果主要是按天限时，可以先用苹果自带的屏幕使用时间并把密码交给信得过的人。</p>
 
 <h2>常见问题</h2>
-<h3>小米自带的应用限时为什么总管不住？</h3>
-<p>小米屏幕时间管理和数字健康对机主本人没有等待期或独立密码，时间到了点进设置几秒就能改大或删除。</p>
-<h3>澎湃 OS 或 MIUI 后台容易杀应用，要调哪些设置？</h3>
-<p>依次打开自启动、省电策略选无限制、最近任务卡片加锁，并保持无障碍权限开启。</p>
-<h3>小米的小窗、分屏和系统设置能拦住吗？</h3>
-<p>可以。安卓 v0.1.43 起在受限、定时屏蔽、完全锁定和整机休息期间默认拦截系统设置（保留涟漪自身权限引导和恢复跳转放行），并对小窗、悬浮窗和分屏半窗里的受限应用加遮罩并暂停音频。</p>
-<h3>开了防卸载就绝对卸不掉吗？</h3>
-<p>开启严格模式和防卸载（安卓 11+）后，涟漪会启用设备管理器并拦截重置应用偏好设置确认框，一时冲动很难绕过。但安卓安全模式、恢复出厂设置和 ADB 卸载属于系统层操作，所有非 root 拦截软件都拦不住。</p>
 <h3>小米手机一键清理或重启后，涟漪的每日限额会清零吗？</h3>
 <p>从安卓 v0.1.44 起不会。澎湃 OS 或 MIUI 在后台杀掉涟漪、一键清理或手机重启后，当天已用的时间照样计入，限额不会重新变满。无障碍被关掉期间拦截会暂停，重新打开后恢复，所以要保持自启动开启、省电策略设为无限制。</p>
+<h3>小米自带的应用限时为什么总管不住？</h3>
+<p>小米自带屏幕时间管理（国际版为数字健康）对机主本人没有等待期或独立解锁码，时间一到打开设置就能把限额调大或关掉。</p>
+<h3>澎湃 OS 或 MIUI 后台容易杀应用，要调哪些设置？</h3>
+<p>给涟漪开启自启动，省电策略改成无限制，在最近任务列表里给涟漪卡片加锁，并保持无障碍权限开启。从 v0.1.43 起，无障碍重连后会立刻补扫当前窗口。</p>
+<h3>激活设备管理器后，防卸载会自动打开吗？</h3>
+<p>安卓 v0.1.45 起，激活设备管理器成功后会打开「防止一时冲动卸载」。打开后只有等完或用解锁码才能关掉，这样设好的限额更不容易被一时冲动卸载掉。防卸载需要安卓 11 及以上。</p>
+<h3>小米的小窗模式、分屏和系统设置能拦住吗？</h3>
+<p>安卓 v0.1.43 起在受限、定时屏蔽、完全锁定和整机休息期间默认拦截系统设置（保留从涟漪内部进入权限引导、高级保护和无障碍恢复时的临时放行），同时会对小窗、悬浮窗和分屏半窗里的受限应用加遮罩并暂停音频。</p>
+<h3>开了防卸载就绝对卸不掉吗？</h3>
+<p>开启严格模式和防卸载（安卓 11 及以上）后，涟漪会启用设备管理器并拦截重置应用偏好设置确认框，一时冲动很难绕过。但安卓安全模式、恢复出厂设置以及电脑端 ADB 卸载仍可绕过所有非 root 拦截软件。</p>
+<h3>涟漪收费吗？小米应用商店能下吗？</h3>
+<p>涟漪免费、无广告、不用注册账号。因为需要无障碍和设备管理器权限，目前未上架小米应用商店、Google Play 或 F-Droid，需从官网或 GitHub Releases 下载 APK 安装。</p>
 <h3>涟漪收费吗？</h3>
 <p>免费，无广告，不需要注册账号，直接从官网或 GitHub Releases 下载安装即可。</p>
 
 <h2>下载与相关页面</h2>
 <ul>
 <li><a href="https://ripplefocus.github.io/?ref=guides">涟漪官网</a> · <a href="https://ripplefocus.github.io/keep-alive-guide/?ref=guides">后台保活指南</a> · <a href="https://ripplefocus.github.io/faq/?ref=guides">完整 FAQ</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk?ref=guides">最新安卓 APK</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/tag/v0.1.44?ref=guides">v0.1.44 更新说明</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk?ref=guides">最新安卓 APK</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/tag/v0.1.45?ref=guides">v0.1.45 更新说明</a></li>
 <li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa?ref=guides">iPhone v0.1.5 (.ipa)</a></li>
 <li><a href="../xiaomi-app-limits/" lang="en">English version</a> · <a href="../">更多涟漪指南</a></li>
 </ul>
