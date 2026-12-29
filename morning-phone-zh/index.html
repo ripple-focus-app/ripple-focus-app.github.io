@@ -1,6 +1,6 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>早上关了闹钟就躺着刷手机怎么办：安卓与 iPhone 晨间屏蔽设置（大人自律与孩子上学前）</title>
-<meta name="description" content="闹钟一响就在床上刷半小时手机，或孩子上学前抱着视频磨蹭到迟到。涟漪安卓 v0.1.44 与 iPhone v0.1.5 晨间时段、系统设置拦截、防卸载与防绕过设置，以及诚实局限说明。">
+<meta name="description" content="闹钟一响就在床上刷半小时手机，或孩子上学前抱着视频磨蹭到迟到。涟漪安卓 v0.1.45 与 iPhone v0.1.5 晨间时段、系统设置拦截、防卸载与防绕过设置，以及诚实局限说明。">
 <link rel="canonical" href="https://ripple-focus-app.github.io/morning-phone-zh/">
 <link rel="alternate" hreflang="en" href="https://ripple-focus-app.github.io/morning-phone/">
 <link rel="alternate" type="application/atom+xml" title="Ripple guides" href="https://ripple-focus-app.github.io/feed.xml">
@@ -11,24 +11,24 @@
     {
       "@type": "Article",
       "headline": "早上关了闹钟就躺着刷手机怎么办：安卓与 iPhone 晨间屏蔽设置（大人自律与孩子上学前）",
-      "description": "闹钟一响就在床上刷半小时手机，或孩子上学前抱着视频磨蹭到迟到。涟漪安卓 v0.1.44 与 iPhone v0.1.5 晨间时段、系统设置拦截、防卸载与防绕过设置，以及诚实局限说明。",
+      "description": "闹钟一响就在床上刷半小时手机，或孩子上学前抱着视频磨蹭到迟到。涟漪安卓 v0.1.45 与 iPhone v0.1.5 晨间时段、系统设置拦截、防卸载与防绕过设置，以及诚实局限说明。",
       "inLanguage": "zh-CN",
       "url": "https://ripple-focus-app.github.io/morning-phone-zh/",
       "mainEntityOfPage": "https://ripple-focus-app.github.io/morning-phone-zh/",
       "author": {"@type": "Person", "name": "Ripple developer"},
       "datePublished": "2026-11-22T07:56:55+08:00",
-      "dateModified": "2026-12-27T06:15:00+08:00",
+      "dateModified": "2026-12-29T10:20:00+08:00",
       "about": {"@id": "https://ripplefocus.github.io/#ripple-software"}
     },
     {
       "@type": "SoftwareApplication",
       "@id": "https://ripplefocus.github.io/#ripple-software",
       "name": "涟漪 Ripple",
-      "softwareVersion": "0.1.44",
+      "softwareVersion": "0.1.45",
       "applicationCategory": "LifestyleApplication",
       "operatingSystem": "Android 8.0+, iOS 16.0+",
       "url": "https://ripplefocus.github.io/?ref=guides",
-      "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/latest?ref=guides",
+      "downloadUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/tag/v0.1.45?ref=guides",
       "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
     },
     {
@@ -39,7 +39,7 @@
           "name": "设了早上屏蔽时段后，手机闹钟还会响吗？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "在涟漪安卓 v0.1.44 中，把系统「时钟」放进可用应用名单后再保存晨间时段，闹钟和关闹钟都照常工作，短视频和游戏则会被挡住。"
+            "text": "在涟漪安卓 v0.1.45 中，把系统「时钟」放进可用应用名单后再保存晨间时段，闹钟和关闹钟都照常工作，短视频和游戏则会被挡住。"
           }
         },
         {
@@ -55,7 +55,7 @@
           "name": "早上只想挡住短视频和网页视频，聊天软件照常用可以吗？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "可以。把聊天软件留在放行名单，同时在安卓 v0.1.44 里开启 Reels 与 Shorts 信息流拦截；如果会顺手打开 Chrome 看视频或新闻，还能手动添加最多 100 个域名进行拦截。"
+            "text": "可以。把聊天软件留在放行名单，同时在安卓 v0.1.45 里开启 Reels 与 Shorts 信息流拦截；如果会顺手打开 Chrome 看视频或新闻，还能手动添加最多 100 个域名进行拦截。"
           }
         },
         {
@@ -73,6 +73,14 @@
             "@type": "Answer",
             "text": "涟漪 iPhone 版目前为 v0.1.5（需 iOS 16 及以上），支持按时段屏蔽选中 App、通过屏幕使用时间禁止删除 App、防改时间和解锁码，不含每日时长、打开次数和网址拦截。"
           }
+        },
+        {
+          "@type": "Question",
+          "name": "激活设备管理器后，防卸载会自动打开吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "安卓 v0.1.45 起，激活设备管理器成功后会打开「防止一时冲动卸载」。打开后只有等完或用解锁码才能关掉，这样设好的限额更不容易被一时冲动卸载掉。防卸载需要安卓 11 及以上。"
+          }
         }
       ]
     }
@@ -83,15 +91,15 @@
 <p>先说明身份：我是涟漪（Ripple）的开发者，这是一款免费、无广告、无内购的应用限制工具。这篇写给每天早上关完闹钟就在床上刷掉半小时的成年人，也写给孩子上学前抱着平板看视频、催半天不动弹的家长。</p>
 
 <div class="box">
-<strong>简短回答：</strong>在涟漪里设一个晨间时段（例如工作日 6:30 到 8:00），把时钟、电话、地图和必要聊天软件留在放行名单，把短视频、资讯和游戏挡在外面。在安卓 v0.1.44 上，想临时放宽要等 15 分钟到 12 小时或输解锁码，规则生效期间默认拦截系统「设置」，安卓 11 以上还可开防卸载，减少刚睡醒一时冲动关掉限制的可能。
+<strong>简短回答：</strong>在涟漪里设一个晨间时段（例如工作日 6:30 到 8:00），把时钟、电话、地图和必要聊天软件留在放行名单，把短视频、资讯和游戏挡在外面。在安卓 v0.1.45 上，想临时放宽要等 15 分钟到 12 小时或输解锁码，规则生效期间默认拦截系统「设置」，安卓 11 以上还可开防卸载，减少刚睡醒一时冲动关掉限制的可能。
 </div>
 
 <h2>为什么早上最容易破防</h2>
 <p>手机本身就是闹钟，伸手关闹钟时它已经在手里了。刚睡醒意识还不清醒，看一眼时间或天气，顺手就滑进了推荐流。把手机放在床边够不到的地方很有帮助，再配一个早上的时段规则，就算前一天晚上顺手把手机带上了床，早上也有一道门槛。</p>
 
-<h2>早上常见的绕过动作与涟漪（安卓 v0.1.44）处理方式</h2>
+<h2>早上常见的绕过动作与涟漪（安卓 v0.1.45）处理方式</h2>
 <table>
-<thead><tr><th>常见晨间绕过动作</th><th>涟漪安卓 v0.1.44 的处理</th></tr></thead>
+<thead><tr><th>常见晨间绕过动作</th><th>涟漪安卓 v0.1.45 的处理</th></tr></thead>
 <tbody>
 <tr><td>迷迷糊糊点「忽略限制」或调大时长</td><td>改严立刻生效，放宽或取消规则默认要等 15 分钟（可设为 30 分钟、1、2、4、8 或 12 小时）或输解锁码；严格模式下每天最多放宽 3 次（72 小时重置）。</td></tr>
 <tr><td>进系统「设置」强行停止或卸载限制工具</td><td>受限、定时、完全锁定与休息期间默认拦截系统「设置」（仅保留涟漪权限引导、高级保护与无障碍恢复的临时放行）。安卓 11 以上防卸载同时拦截卸载页与「重置应用偏好设置」确认框。</td></tr>
@@ -103,7 +111,7 @@
 </tbody>
 </table>
 
-<h2>安卓大人自用设置（v0.1.44，安卓 8.0 及以上）</h2>
+<h2>安卓大人自用设置（v0.1.45，安卓 8.0 及以上）</h2>
 <ul>
 <li><strong>设一个工作日晨间时段：</strong>例如周一到周五 6:30 到 8:00（周末可单独设更宽松的时段）。把时钟、电话、地图和必要聊天软件放进放行名单，保证闹钟响铃和出门导航不受影响。</li>
 <li><strong>给特定 App 设「仅允许在指定时段使用」：</strong>如果只想早上打不开某些娱乐 App，可以直接给单个 App 设定出门后或晚间才允许打开。</li>
@@ -130,10 +138,29 @@
 <li>涟漪免费、无广告、无 App 内收费，目前通过官网与 GitHub Releases 提供安卓 APK 与 iPhone .ipa 安装包，尚未上架 Google Play 或 F-Droid。</li>
 </ul>
 
+<h2>常见问题</h2>
+<h3>设了早上屏蔽时段后，手机闹钟还会响吗？</h3>
+<p>在涟漪安卓 v0.1.45 中，把系统「时钟」放进可用应用名单后再保存晨间时段，闹钟和关闹钟都照常工作，短视频和游戏则会被挡住。</p>
+
+<h3>刚睡醒迷迷糊糊想把限制关掉怎么办？</h3>
+<p>涟漪改严立刻生效，放宽或关闭规则需要等待 15 分钟到 12 小时或输入解锁码；严格模式下每天最多放宽 3 次（72 小时重置）。规则生效期间，系统「设置」也会默认拦截。</p>
+
+<h3>早上只想挡住短视频和网页视频，聊天软件照常用可以吗？</h3>
+<p>可以。把聊天软件留在放行名单，同时在安卓 v0.1.45 里开启 Reels 与 Shorts 信息流拦截；如果会顺手打开 Chrome 看视频或新闻，还能手动添加最多 100 个域名进行拦截。</p>
+
+<h3>家长能远程给孩子设早上上学前的屏蔽吗？</h3>
+<p>不能。涟漪没有远程家长控制和云同步，需要拿着孩子的手机或平板当面设置，由家长自己保管 8 到 12 位解锁码，并在安卓 11 以上开启防卸载。</p>
+
+<h3>iPhone 版早上能用哪些功能？</h3>
+<p>涟漪 iPhone 版目前为 v0.1.5（需 iOS 16 及以上），支持按时段屏蔽选中 App、通过屏幕使用时间禁止删除 App、防改时间和解锁码，不含每日时长、打开次数和网址拦截。</p>
+
+<h3>激活设备管理器后，防卸载会自动打开吗？</h3>
+<p>安卓 v0.1.45 起，激活设备管理器成功后会打开「防止一时冲动卸载」。打开后只有等完或用解锁码才能关掉，这样设好的限额更不容易被一时冲动卸载掉。防卸载需要安卓 11 及以上。</p>
+
 <h2>链接</h2>
 <ul>
 <li><a href="https://ripplefocus.github.io/?ref=guides">涟漪官网</a></li>
-<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk?ref=guides">安卓最新版 APK（v0.1.44）</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest?ref=guides">GitHub 最新发布</a></li>
+<li><a href="https://ripplefocus.github.io/dl/ripple-latest.apk?ref=guides">安卓最新版 APK（v0.1.45）</a> · <a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/tag/v0.1.45?ref=guides">GitHub 最新发布</a></li>
 <li><a href="https://ripplefocus.github.io/dl/ripple-v0.1.5.ipa?ref=guides">iPhone v0.1.5（.ipa）</a></li>
 <li><a href="../morning-phone/" lang="en">English</a></li>
 </ul>
