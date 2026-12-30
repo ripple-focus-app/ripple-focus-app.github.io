@@ -6,8 +6,26 @@
   <link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
   <link href="https://ripple-focus-app.github.io/"/>
   <id>https://ripple-focus-app.github.io/</id>
-  <updated>2026-12-28T08:30:00+08:00</updated>
+  <updated>2026-12-30T21:05:00+08:00</updated>
   <author><name>Ripple developer</name></author>
+  <entry>
+    <title>Different screen time rules for holidays and makeup workdays on Android</title>
+    <link href="https://ripple-focus-app.github.io/special-days-holiday-screen-time-android/"/>
+    <id>https://ripple-focus-app.github.io/special-days-holiday-screen-time-android/</id>
+    <updated>2026-12-30T21:05:00+08:00</updated>
+  </entry>
+  <entry>
+    <title>Block WeChat Official Accounts, WeChat search or YouTube Shorts while keeping the app on Android</title>
+    <link href="https://ripple-focus-app.github.io/block-parts-of-apps-android/"/>
+    <id>https://ripple-focus-app.github.io/block-parts-of-apps-android/</id>
+    <updated>2026-12-30T21:05:00+08:00</updated>
+  </entry>
+  <entry>
+    <title>Separate shared daily time limits for social media and other app groups on Android</title>
+    <link href="https://ripple-focus-app.github.io/shared-time-limit-app-groups-android/"/>
+    <id>https://ripple-focus-app.github.io/shared-time-limit-app-groups-android/</id>
+    <updated>2026-12-30T21:05:00+08:00</updated>
+  </entry>
   <entry>
     <title>Opal alternative for Android: a free app blocker like Opal with strict mode</title>
     <link href="https://ripple-focus-app.github.io/opal-alternative-android/"/>

@@ -1,0 +1,77 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Separate shared daily time limits for social media and other app groups on Android</title>
+<meta name="description" content="Ripple for Android v0.1.46 lets you give each group of apps its own shared daily time limit. See how tag limits work alongside per-app limits and an overall daily total.">
+<link rel="canonical" href="https://ripple-focus-app.github.io/shared-time-limit-app-groups-android/">
+<link rel="alternate" type="application/atom+xml" title="Ripple guides" href="https://ripple-focus-app.github.io/feed.xml">
+<meta property="og:title" content="Separate shared daily time limits for social media and other app groups on Android">
+<meta property="og:description" content="Ripple for Android v0.1.46 lets you give each group of apps its own shared daily time limit. See how tag limits work alongside per-app limits and an overall daily total.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ripple-focus-app.github.io/shared-time-limit-app-groups-android/">
+<style>body{font:17px/1.6 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;color:#1d2433}a{color:#2563eb}h1{font-size:28px}h2{font-size:21px;margin-top:28px}h3{font-size:17px;margin:18px 0 4px}table{border-collapse:collapse;width:100%;font-size:15px;margin:12px 0}th,td{border:1px solid #d5dbe6;padding:6px 8px;text-align:left;vertical-align:top}th{background:#f1f4f9}.ans{background:#f1f6ff;border-left:4px solid #2563eb;padding:10px 14px;margin:14px 0}.upd{color:#5b6475;font-size:14px}</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","@id":"https://ripple-focus-app.github.io/#ripple","name":"Ripple","alternateName":"涟漪","applicationCategory":"LifestyleApplication","operatingSystem":"Android","softwareVersion":"0.1.46 (Android)","description":"Ripple is a free screen time and app blocking app for Android without advertisements, in-app purchases or an account.","url":"https://ripplefocus.github.io/","downloadUrl":"https://github.com/ripplefocus/ripplefocus.github.io/releases/latest","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Ripple developer"},"inLanguage":["en","zh-CN"]},{"@type":"Article","headline":"How to set a shared time limit for a group of apps on Android","description":"Ripple for Android v0.1.46 lets you give each group of apps its own shared daily time limit. See how tag limits work alongside per-app limits and an overall daily total.","inLanguage":"en","url":"https://ripple-focus-app.github.io/shared-time-limit-app-groups-android/","mainEntityOfPage":"https://ripple-focus-app.github.io/shared-time-limit-app-groups-android/","author":{"@type":"Person","name":"Ripple developer"},"datePublished":"2026-12-30","dateModified":"2026-12-30","about":{"@id":"https://ripple-focus-app.github.io/#ripple"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How can I limit time across multiple apps on Android?","acceptedAnswer":{"@type":"Answer","text":"In Ripple for Android v0.1.46 or later, put the apps under one tag and set a daily time limit for that tag. All time spent in those apps draws from that shared budget."}},{"@type":"Question","name":"Can one app belong to more than one tag?","acceptedAnswer":{"@type":"Answer","text":"No. Each app belongs to only one tag. It can still have its own per-app limit, and it also counts toward the overall daily total."}},{"@type":"Question","name":"Can social media apps and games have separate shared limits?","acceptedAnswer":{"@type":"Answer","text":"Yes. Create one tag for social media and another for games, and give each tag its own daily time. Using up the time in one tag leaves the other tag's time untouched. The other tag is still subject to the overall daily total and to each app's own limits."}},{"@type":"Question","name":"What is the difference between a tag limit and the overall daily total?","acceptedAnswer":{"@type":"Answer","text":"A tag limit covers only the apps you put under that tag. The overall daily total covers all limited apps together. Both apply at the same time, along with any per-app limits."}},{"@type":"Question","name":"Is this available on iPhone?","acceptedAnswer":{"@type":"Answer","text":"This guide covers Ripple for Android v0.1.46. The iPhone version of Ripple is much more limited."}},{"@type":"Question","name":"Is Ripple free, and where do I get it?","acceptedAnswer":{"@type":"Answer","text":"Ripple is free to use without advertisements, in-app purchases or an account. The interface is available in Chinese and English. You can download it from the Ripple website or from GitHub Releases. It is not on Google Play."}}]}]}</script>
+</head>
+<body>
+<h1>How to set a shared time limit for a group of apps on Android</h1>
+<div class="ans"><strong>Short answer:</strong> Since v0.1.46, released on December 30, 2026, Ripple for Android has tag limits. Put several apps under the same tag and they share one daily time budget. You can make separate tags for social media, games and news, and each app belongs to only one tag. Per-app limits, tag limits and the overall daily total all apply at the same time.</div>
+<p class="upd">By the developer of Ripple. Updated 30 December 2026. Covers Ripple for Android v0.1.46.</p>
+<p>I am the developer of Ripple, a free app blocker without advertisements, in-app purchases or an account, so keep that in mind.</p>
+<p>Say you give Instagram 30 minutes and X 30 minutes. Add a couple more social apps and your social media time doubles without you really deciding on it. Putting every app on your phone into a single daily total has its own drawback: a long gaming session can use up the time you wanted for reading the news later.</p>
+
+<h2>Three levels of daily time limits</h2>
+<p>Ripple for Android applies three kinds of daily time limit together:</p>
+<table><thead><tr><th>Limit</th><th>What it covers</th><th>Example</th></tr></thead><tbody>
+<tr><td>Per-app limit</td><td>One individual app</td><td>Instagram: 20 minutes a day</td></tr>
+<tr><td>Tag limit (new in v0.1.46)</td><td>All apps under the same tag</td><td>Social tag (Instagram, X, Reddit): 45 minutes a day</td></tr>
+<tr><td>Overall daily total</td><td>All limited apps combined</td><td>2 hours a day across all limited apps</td></tr>
+</tbody></table>
+<p>Time spent in an app counts toward each limit that covers it. When any one of those limits runs out, that app is blocked, even if the other limits still have time left.</p>
+
+<h2>An example with two tags</h2>
+<p>Suppose you set up your phone like this:</p>
+<table><thead><tr><th>Tag</th><th>Daily budget</th><th>Apps and their own limits</th></tr></thead><tbody>
+<tr><td>Social</td><td>45 minutes</td><td>Instagram (20 minutes), X, Reddit</td></tr>
+<tr><td>Video and games</td><td>60 minutes</td><td>YouTube, TikTok, two mobile games</td></tr>
+<tr><td>Overall daily total</td><td>90 minutes</td><td>All limited apps</td></tr>
+</tbody></table>
+<ul>
+<li>After 20 minutes on Instagram, Instagram is blocked. X and Reddit remain available because the Social tag still has 25 minutes.</li>
+<li>If you then spend 15 minutes on X and 10 minutes on Reddit, the Social tag is used up for the day. Your Video and games tag still has its own 60 minutes.</li>
+<li>If you use the full 45 minutes of Social time and 45 minutes of Video and games time, you reach the overall daily total of 90 minutes. That blocks all limited apps, even though the Video and games tag had 15 minutes left.</li>
+</ul>
+<p>These numbers are only an example. If you want one budget for everything, the <a href="../app-hopping/">guide to the overall shared daily total</a> explains that setup.</p>
+
+<h2>How to choose your groups</h2>
+<ol>
+<li>List the apps you tend to open when you are bored. Apps you switch between for the same reason usually belong in the same tag.</li>
+<li>Create a tag for each group and set its daily time.</li>
+<li>Put each app into one tag. If an app seems to fit two groups, pick the reason you open it most often. For example, if you mostly use YouTube for long videos, put it with your video apps even though it also has short videos.</li>
+<li>Add a per-app limit to any single app that takes up most of a group's time.</li>
+<li>If you also want a ceiling on everything, set the overall daily total.</li>
+</ol>
+<p>Each app can also have its own limit on the number of times you open it, its own allowed time windows, and a wait before opening of 5, 10, 20 or 30 seconds. If you still need part of an app, such as regular YouTube videos, see <a href="../block-parts-of-apps-android/">blocking only certain parts of an app</a>.</p>
+<h2>Keeping your rules in place</h2>
+<p>Tightening a rule in Ripple applies immediately. Loosening one, such as giving yourself more time, turning a rule off or deleting it, requires waiting or entering an unlock code. In strict mode, loosening a rule requires the unlock code. This code is 8 to 12 digits and you can give it to someone else. If the code is lost, you can request to turn off strict mode after 72 hours, then return to Ripple to confirm.</p>
+
+<h2>Questions people ask</h2>
+<h3>How can I limit time across multiple apps on Android?</h3>
+<p>In Ripple for Android v0.1.46 or later, put the apps under one tag and set a daily time limit for that tag. All time spent in those apps draws from that shared budget.</p>
+<h3>Can one app belong to more than one tag?</h3>
+<p>No. Each app belongs to only one tag. It can still have its own per-app limit, and it also counts toward the overall daily total.</p>
+<h3>Can social media apps and games have separate shared limits?</h3>
+<p>Yes. Create one tag for social media and another for games, and give each tag its own daily time. Using up the time in one tag leaves the other tag's time untouched. The other tag is still subject to the overall daily total and to each app's own limits.</p>
+<h3>What is the difference between a tag limit and the overall daily total?</h3>
+<p>A tag limit covers only the apps you put under that tag. The overall daily total covers all limited apps together. Both apply at the same time, along with any per-app limits.</p>
+<h3>Is this available on iPhone?</h3>
+<p>This guide covers Ripple for Android v0.1.46. The iPhone version of Ripple is much more limited.</p>
+<h3>Is Ripple free, and where do I get it?</h3>
+<p>Ripple is free to use without advertisements, in-app purchases or an account. The interface is available in Chinese and English. You can download it from the <a href="https://ripplefocus.github.io/">Ripple website</a> or from GitHub Releases. It is not on Google Play.</p>
+
+<h2>Download Ripple</h2>
+<p>Ripple is free to use without advertisements, in-app purchases or an account. The interface is available in Chinese and English. It is not on Google Play.</p>
+<ul>
+<li><a href="https://ripplefocus.github.io/">Download Ripple for Android from the Ripple website</a></li>
+<li><a href="https://github.com/ripplefocus/ripplefocus.github.io/releases/latest">Ripple releases on GitHub</a></li>
+<li>Related guides: <a href="../app-hopping/">One shared daily total for all limited apps</a> · <a href="../mobile-games/">Limiting mobile games on Android</a> · <a href="../usage-before-limits/">Check your app usage before setting limits</a> · <a href="../block-parts-of-apps-android/">Block only part of an app</a> · <a href="../special-days-holiday-screen-time-android/">Different screen time rules for holidays and makeup workdays</a></li>
+</ul>
+<p><a href="../">More Ripple guides</a></p>
+</body></html>
